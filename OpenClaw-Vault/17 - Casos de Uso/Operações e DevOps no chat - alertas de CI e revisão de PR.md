@@ -92,7 +92,7 @@ curl -sS -X POST http://127.0.0.1:18789/hooks/agent \
 - [[Automações e cron - agendar tarefas do agente]]
 - [[Aprovações de exec e allowlists]]
 - [[Grupos - menção obrigatória e groupPolicy]]
-- [[Projeto - Webhook de CI que aciona o agente]]
+- [[Projeto 05 - Webhook de CI que aciona o agente]]
 
 ## Exercícios
 

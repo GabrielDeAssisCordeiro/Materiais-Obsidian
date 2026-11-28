@@ -104,5 +104,3 @@ def criar_evento(tipo: str, origem: str, dados: dict) -> str:
 - [[Padrão Adapter e Connector]]
 - [[Panorama de Ferramentas de Segurança]]
 - [[MOC - Arquitetura e Padrões de Integração]]
-
-#seguranca/integracao/arquitetura #seguranca/integracao/padroes

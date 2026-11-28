@@ -1,4 +1,5 @@
 ---
+titulo: "Boas práticas de tratamento de erros"
 tags: [rust, erros, boas-praticas]
 aliases: ["error handling"]
 tipo: referencia

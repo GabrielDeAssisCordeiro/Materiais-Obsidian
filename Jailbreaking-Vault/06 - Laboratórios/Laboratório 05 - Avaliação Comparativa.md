@@ -6,7 +6,10 @@ tags:
   - avaliacao
   - estatistica
   - red-teaming
+tipo: laboratorio
 nivel: "avancado"
+relacionados:
+  - "[[Defesa em Camadas]]"
 ---
 
 # Laboratório 05 — Avaliação Comparativa

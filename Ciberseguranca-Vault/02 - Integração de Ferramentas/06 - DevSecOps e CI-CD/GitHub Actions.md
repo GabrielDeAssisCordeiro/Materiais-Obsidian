@@ -10,7 +10,7 @@ tipo: conceito
 nivel: intermediario
 criado: 2026-10-26
 relacionados:
-  - "[[Security Gates e Shift-Left]]"
+  - "[[Shift Left]]"
   - "[[SBOM - CycloneDX e SPDX]]"
   - "[[Assinatura de Artefatos - Sigstore e cosign]]"
 ---
@@ -107,10 +107,8 @@ jobs:
 
 ## Veja também
 
-- [[Security Gates e Shift-Left]]
+- [[Shift Left]]
 - [[SBOM - CycloneDX e SPDX]]
 - [[Assinatura de Artefatos - Sigstore e cosign]]
 - [[GitLab CI e Jenkins]]
 - [[MOC - DevSecOps e CI-CD]]
-
-#seguranca/devsecops/github-actions #seguranca/ci-cd

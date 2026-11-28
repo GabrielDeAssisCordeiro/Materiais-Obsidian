@@ -1,6 +1,7 @@
 ---
 titulo: "Virtual Environments e pip"
 tags: [python, basico, modulos-e-pacotes]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "03 - Funções e Modularização"
@@ -296,5 +297,3 @@ python -m pip install -r requirements.txt
 ---
 
 ⬅️ [[03 - Funções e Modularização/04 - Módulos e Packages|Módulos e Packages]] | ➡️ [[03 - Funções e Modularização/06 - Docstrings|Documentação com Docstrings]]
-
-#python #basico #venv #pip #dependencias #ambientes-virtuais #pypi

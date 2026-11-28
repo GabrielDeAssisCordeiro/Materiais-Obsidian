@@ -1,4 +1,5 @@
 ---
+titulo: "Plugins da comunidade e Restricted Mode"
 tags: [configuracoes, plugins-comunidade, seguranca]
 aliases: [Restricted Mode, Modo restrito, Safe mode]
 tipo: referencia

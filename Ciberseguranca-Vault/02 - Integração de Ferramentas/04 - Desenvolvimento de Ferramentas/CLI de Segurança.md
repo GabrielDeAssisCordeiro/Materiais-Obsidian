@@ -104,5 +104,3 @@ if __name__ == "__main__":
 - [[Logging e Configuração Segura]]
 - [[Ferramentas de Teste de Aplicação - SAST DAST IAST SCA]]
 - [[MOC - Desenvolvimento de Ferramentas]]
-
-#seguranca/desenvolvimento/cli #seguranca/devsecops/automacao

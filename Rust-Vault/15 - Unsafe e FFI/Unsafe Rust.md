@@ -1,4 +1,5 @@
 ---
+titulo: "Unsafe Rust"
 tags: [rust, unsafe]
 aliases: ["unsafe", "unsafe block", "unsafe fn", "static mut", "union"]
 tipo: conceito

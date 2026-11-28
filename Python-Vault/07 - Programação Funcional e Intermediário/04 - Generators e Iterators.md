@@ -1,6 +1,7 @@
 ---
 titulo: "Generators e Iterators"
 tags: [python, intermediario, generators, itertools]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-09
 modulo: "07 - Programação Funcional e Intermediário"
@@ -89,7 +90,6 @@ class Contagem:
         valor = self.atual
         self.atual += 1
         return valor
-
 
 for n in Contagem(1, 3):
     print(n)          # 1 2 3
@@ -226,7 +226,6 @@ print(any(x > 5 for x in range(10)))
 ```python
 from collections.abc import Iterator
 from pathlib import Path
-
 
 def linhas_com_erro(caminho: Path) -> Iterator[str]:
     with caminho.open(encoding="utf-8") as f:
@@ -460,5 +459,3 @@ print(list(pairwise([1, 4, 9, 16])))            # [(1,4), (4,9), (9,16)]
 ---
 
 ⬅️ [[07 - Programação Funcional e Intermediário/03 - Decorators|Decorators]] | ➡️ [[07 - Programação Funcional e Intermediário/05 - Context Managers Avançados|Context Managers Avançados]]
-
-#python #intermediario #generators #iterators #yield #lazy #itertools

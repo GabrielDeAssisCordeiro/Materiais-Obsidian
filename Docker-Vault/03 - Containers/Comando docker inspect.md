@@ -1,4 +1,5 @@
 ---
+titulo: "Comando docker inspect"
 tags:
   - docker
   - containers

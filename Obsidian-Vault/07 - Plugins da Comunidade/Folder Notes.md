@@ -1,4 +1,5 @@
 ---
+titulo: "Folder Notes"
 tags: [plugins-comunidade, plugin]
 aliases: [Folder Notes plugin, Notas de pasta]
 tipo: plugin

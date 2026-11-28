@@ -1,4 +1,5 @@
 ---
+titulo: "Toolchains stable beta nightly"
 tags: [rust, fundamentos, rustup]
 aliases: ["Canais de lançamento", "stable", "nightly"]
 tipo: conceito

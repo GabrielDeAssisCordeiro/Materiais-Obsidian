@@ -1,4 +1,5 @@
 ---
+titulo: "QuickAdd"
 tags: [plugins-comunidade, automacao, captura]
 aliases: [QuickAdd plugin, Captura rápida plugin]
 tipo: plugin

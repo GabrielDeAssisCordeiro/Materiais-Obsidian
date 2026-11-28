@@ -1,4 +1,5 @@
 ---
+titulo: "if let e let else"
 tags: [rust, basico, controle-de-fluxo, pattern-matching]
 aliases: ["if let", "let else", "let chains"]
 tipo: conceito

@@ -1,4 +1,5 @@
 ---
+titulo: "Operadores"
 tags: [rust, basico, operadores]
 aliases: ["aritméticos", "lógicos", "bit a bit"]
 tipo: referencia

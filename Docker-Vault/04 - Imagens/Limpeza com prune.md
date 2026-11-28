@@ -1,4 +1,5 @@
 ---
+titulo: "Limpeza com prune"
 tags:
   - docker
   - imagens

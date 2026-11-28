@@ -1,4 +1,5 @@
 ---
+titulo: "Longform"
 tags: [plugins-comunidade, plugin]
 aliases: [Longform plugin, Escrita longa]
 tipo: plugin

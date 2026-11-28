@@ -1,6 +1,7 @@
 ---
 titulo: "Índice - Python"
 tags: [python, indice, roadmap]
+tipo: indice
 nivel: todos
 criado: 2026-10-05
 python_versao: "3.12+"
@@ -111,20 +112,20 @@ O roadmap, a trilha sugerida com projetos e os níveis de domínio estão em [[T
 #### 09 — Projetos Práticos
 | # | Projeto | Nota do enunciado | Solução |
 |---|---------|-------------------|---------|
-| 1 | Calculadora de linha de comando | [[09 - Projetos Práticos/Projeto 01 - Calculadora CLI\|Projeto 01]] | [[09 - Projetos Práticos/Projeto 01 - Solução\|Solução]] |
-| 2 | Gerenciador de tarefas (To-Do) com arquivos | [[09 - Projetos Práticos/Projeto 02 - To-Do com Arquivos\|Projeto 02]] | [[09 - Projetos Práticos/Projeto 02 - Solução\|Solução]] |
-| 3 | Análise de dados simples com CSV | [[09 - Projetos Práticos/Projeto 03 - Análise de Dados com CSV\|Projeto 03]] | [[09 - Projetos Práticos/Projeto 03 - Solução\|Solução]] |
-| 4 | Web scraper básico | [[09 - Projetos Práticos/Projeto 04 - Web Scraper\|Projeto 04]] | [[09 - Projetos Práticos/Projeto 04 - Solução\|Solução]] |
-| 5 | API REST simples (Flask ou FastAPI) | [[09 - Projetos Práticos/Projeto 05 - API REST\|Projeto 05]] | [[09 - Projetos Práticos/Projeto 05 - Solução\|Solução]] |
-| 6 | Bot de Telegram ou Discord | [[09 - Projetos Práticos/Projeto 06 - Bot\|Projeto 06]] | [[09 - Projetos Práticos/Projeto 06 - Solução\|Solução]] |
-| 7 | Sistema de login + SQLite | [[09 - Projetos Práticos/Projeto 07 - Login com SQLite\|Projeto 07]] | [[09 - Projetos Práticos/Projeto 07 - Solução\|Solução]] |
-| 8 | Projeto final (Dashboard ou full-stack simples) | [[09 - Projetos Práticos/Projeto 08 - Projeto Final\|Projeto 08]] | [[09 - Projetos Práticos/Projeto 08 - Solução\|Solução]] |
+| 1 | Calculadora de linha de comando | [[09 - Projetos/Projeto 01 - Calculadora CLI\|Projeto 01]] | [[09 - Projetos/Projeto 01 - Solução\|Solução]] |
+| 2 | Gerenciador de tarefas (To-Do) com arquivos | [[09 - Projetos/Projeto 02 - To-Do com Arquivos\|Projeto 02]] | [[09 - Projetos/Projeto 02 - Solução\|Solução]] |
+| 3 | Análise de dados simples com CSV | [[09 - Projetos/Projeto 03 - Análise de Dados com CSV\|Projeto 03]] | [[09 - Projetos/Projeto 03 - Solução\|Solução]] |
+| 4 | Web scraper básico | [[09 - Projetos/Projeto 04 - Web Scraper\|Projeto 04]] | [[09 - Projetos/Projeto 04 - Solução\|Solução]] |
+| 5 | API REST simples (Flask ou FastAPI) | [[09 - Projetos/Projeto 05 - API REST\|Projeto 05]] | [[09 - Projetos/Projeto 05 - Solução\|Solução]] |
+| 6 | Bot de Telegram ou Discord | [[09 - Projetos/Projeto 06 - Bot\|Projeto 06]] | [[09 - Projetos/Projeto 06 - Solução\|Solução]] |
+| 7 | Sistema de login + SQLite | [[09 - Projetos/Projeto 07 - Login com SQLite\|Projeto 07]] | [[09 - Projetos/Projeto 07 - Solução\|Solução]] |
+| 8 | Projeto final (Dashboard ou full-stack simples) | [[09 - Projetos/Projeto 08 - Projeto Final\|Projeto 08]] | [[09 - Projetos/Projeto 08 - Solução\|Solução]] |
 
 #### 10 — Recursos e Referências
-- [[10 - Recursos e Referências/01 - Livros Recomendados|Livros recomendados]]
-- [[10 - Recursos e Referências/02 - Sites e Documentação Oficial|Sites e documentação oficial]]
-- [[10 - Recursos e Referências/03 - Canais e Cursos|Canais e cursos]]
-- [[10 - Recursos e Referências/04 - Cheat Sheets|Cheat sheets]]
+- [[10 - Referência/01 - Livros Recomendados|Livros recomendados]]
+- [[10 - Referência/02 - Sites e Documentação Oficial|Sites e documentação oficial]]
+- [[10 - Referência/03 - Canais e Cursos|Canais e cursos]]
+- [[10 - Referência/04 - Cheat Sheets|Cheat sheets]]
 - [[Glossário#Python|Glossário de termos]]
 
 ---
@@ -209,8 +210,8 @@ Python-Vault/
 ├── 06 - Módulos da Biblioteca Padrão Essenciais/
 ├── 07 - Programação Funcional e Intermediário/
 ├── 08 - Avançado/
-├── 09 - Projetos Práticos/
-└── 10 - Recursos e Referências/
+├── 09 - Projetos/
+└── 10 - Referência/
 ```
 
 > [!note] Links "vazios"
@@ -235,10 +236,8 @@ Python-Vault/
 
 ## 🔗 Links rápidos
 - [[Glossário#Python|📖 Glossário]]
-- [[10 - Recursos e Referências/04 - Cheat Sheets|🧾 Cheat Sheets]]
-- [[10 - Recursos e Referências/02 - Sites e Documentação Oficial|🌐 Documentação oficial]]
-- [[09 - Projetos Práticos/Projeto 08 - Projeto Final|🏁 Projeto final]]
+- [[10 - Referência/04 - Cheat Sheets|🧾 Cheat Sheets]]
+- [[10 - Referência/02 - Sites e Documentação Oficial|🌐 Documentação oficial]]
+- [[09 - Projetos/Projeto 08 - Projeto Final|🏁 Projeto final]]
 
 ---
-
-#python #indice #roadmap #mapa-de-conteudo #obsidian

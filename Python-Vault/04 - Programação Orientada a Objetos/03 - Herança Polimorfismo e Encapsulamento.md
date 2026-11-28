@@ -1,6 +1,7 @@
 ---
 titulo: "Herança, Polimorfismo e Encapsulamento"
 tags: [python, intermediario, poo]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "04 - Programação Orientada a Objetos"
@@ -34,16 +35,13 @@ class Animal:
     def emitir_som(self):
         return "..."
 
-
 class Cachorro(Animal):          # Cachorro herda de Animal
     def emitir_som(self):        # sobrescreve (override)
         return "Au au!"
 
-
 class Gato(Animal):
     def emitir_som(self):
         return "Miau!"
-
 
 rex = Cachorro("Rex")
 print(rex.apresentar())   # Eu sou Rex       ← herdado de Animal
@@ -76,7 +74,6 @@ classDiagram
 class Animal:
     def __init__(self, nome):
         self.nome = nome
-
 
 class Cachorro(Animal):
     def __init__(self, nome, raca):
@@ -257,20 +254,17 @@ class Forma(ABC):
     def descrever(self):                       # método concreto herdável
         return f"{type(self).__name__} com área {self.area():.2f}"
 
-
 class Quadrado(Forma):
     def __init__(self, lado):
         self.lado = lado
     def area(self):
         return self.lado ** 2
 
-
 class Circulo(Forma):
     def __init__(self, raio):
         self.raio = raio
     def area(self):
         return 3.14159 * self.raio ** 2
-
 
 Forma()               # ❌ TypeError: Can't instantiate abstract class Forma
 print(Quadrado(3).descrever())     # Quadrado com área 9.00
@@ -418,11 +412,9 @@ class Funcionario(ABC):
     def __repr__(self):
         return f"{type(self).__name__}({self.nome!r})"
 
-
 class Operario(Funcionario):
     def salario(self):
         return self._salario_base
-
 
 class Gerente(Funcionario):
     def __init__(self, nome, salario_base, bonus):
@@ -432,7 +424,6 @@ class Gerente(Funcionario):
     def salario(self):
         return self._salario_base + self.bonus
 
-
 class Vendedor(Funcionario):
     def __init__(self, nome, salario_base, vendas):
         super().__init__(nome, salario_base)
@@ -440,7 +431,6 @@ class Vendedor(Funcionario):
 
     def salario(self):
         return self._salario_base + 0.05 * self.vendas
-
 
 equipe = [
     Operario("Ana", 3000),
@@ -533,5 +523,3 @@ print(f"Folha total: R$ {sum(f.salario() for f in equipe):,.2f}")
 ---
 
 ⬅️ [[04 - Programação Orientada a Objetos/02 - Atributos e Métodos|Atributos e Métodos]] | ➡️ [[04 - Programação Orientada a Objetos/04 - Propriedades e Métodos Mágicos|Propriedades e Métodos Mágicos]]
-
-#python #intermediario #poo #heranca #polimorfismo #encapsulamento #abc #mro

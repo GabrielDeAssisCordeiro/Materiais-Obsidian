@@ -13,7 +13,7 @@ criado: 2026-10-26
 relacionados:
   - "[[Assinatura de Artefatos - Sigstore e cosign]]"
   - "[[SBOM - CycloneDX e SPDX]]"
-  - "[[Security Gates e Shift-Left]]"
+  - "[[Shift Left]]"
 ---
 
 # SLSA
@@ -103,8 +103,6 @@ def proveniencia_ok(stmt: dict, repo_esperado: str) -> bool:
 
 - [[Assinatura de Artefatos - Sigstore e cosign]]
 - [[SBOM - CycloneDX e SPDX]]
-- [[Security Gates e Shift-Left]]
+- [[Shift Left]]
 - [[GitHub Actions]]
 - [[MOC - DevSecOps e CI-CD]]
-
-#seguranca/devsecops/slsa #seguranca/supply-chain

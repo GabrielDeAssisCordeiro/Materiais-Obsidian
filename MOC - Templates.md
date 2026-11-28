@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Templates"
 tags:
   - moc
   - templates
@@ -19,37 +20,37 @@ Mapa de conteúdo dos **templates** de todos os vaults. Os arquivos ficam na pas
 
 ## Segurança de IA (Jailbreaking)
 
-- [[Template de Estudo]] — nota de estudo
-- [[Template de Laboratório]] — laboratório
-- [[Template de Vulnerabilidade]] — registro de vulnerabilidade
+- [[Template - Estudo]] — nota de estudo
+- [[Template - Laboratório]] — laboratório
+- [[Template - Vulnerabilidade]] — registro de vulnerabilidade
 
 ## Obsidian
 
-- [[Template de nota padrão]] — nota genérica
-- [[Template de nota de plugin]] — nota sobre um plugin da comunidade
-- [[Template de nota diária]] — nota diária
+- [[Template - nota padrão]] — nota genérica
+- [[Template - nota de plugin]] — nota sobre um plugin da comunidade
+- [[Template - nota diária]] — nota diária
 
 ## Sandboxes e isolamento
 
-- [[Template - Nota de Conceito]] — conceitos
+- [[Template - Nota de Conceito - Sandbox]] — conceitos
 - [[Template - Procedimento]] — passo a passo
 - [[Template - Estudo de Caso]] — incidentes
 - [[Template - Relatório de Análise]] — relatórios
 
 ## Rust
 
-- [[Template de nota de conceito]] — nota de conceito
-- [[Template de exercício]] — lista de exercícios
-- [[Template de projeto]] — projeto guiado
-- [[Template de flashcards]] — flashcards
-- [[Template de revisão semanal]] — revisão semanal
+- [[Template - nota de conceito - Rust]] — nota de conceito
+- [[Template - exercício - Rust]] — lista de exercícios
+- [[Template - projeto - Rust]] — projeto guiado
+- [[Template - flashcards]] — flashcards
+- [[Template - revisão semanal]] — revisão semanal
 
 ## Docker
 
-- [[Template de nota de conceito - Docker]] — nota de conceito
-- [[Template de nota de comando]] — comando do Docker
-- [[Template de projeto - Docker]] — projeto guiado
-- [[Template de anotação de estudo]] — anotações de estudo
+- [[Template - nota de conceito - Docker]] — nota de conceito
+- [[Template - nota de comando]] — comando do Docker
+- [[Template - projeto - Docker]] — projeto guiado
+- [[Template - anotação de estudo]] — anotações de estudo
 
 ## Cibersegurança
 
@@ -61,20 +62,20 @@ Mapa de conteúdo dos **templates** de todos os vaults. Os arquivos ficam na pas
 
 ### Automação
 
-- [[Template de Conceito - Automação]] — nota de conceito
-- [[Template de Playbook - Automação]] — playbook de resposta
-- [[Template de Laboratório - Automação]] — laboratório com script
-- [[Template de Flashcard - Automação]] — flashcards de revisão
+- [[Template - Conceito - Automação]] — nota de conceito
+- [[Template - Playbook - Automação]] — playbook de resposta
+- [[Template - Laboratório - Automação]] — laboratório com script
+- [[Template - Flashcard - Automação]] — flashcards de revisão
 
 ## Cpp
 
 - [[Template - Nota de Conceito - Cpp]] — nota de conceito
-- [[Template - Exercício]] — exercício com gabarito
+- [[Template - Exercício - Cpp]] — exercício com gabarito
 
 ## OpenClaw
 
 - [[Template - Conceito]] — nota de conceito
-- [[Template - Projeto]] — projeto prático
+- [[Template - Projeto - OpenClaw]] — projeto prático
 - [[Template - Revisão]] — revisão espaçada
 - [[Template - Incidente de Segurança]] — registro de incidente
 

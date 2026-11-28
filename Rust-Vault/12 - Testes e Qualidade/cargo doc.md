@@ -1,4 +1,5 @@
 ---
+titulo: "cargo doc"
 tags: [rust, qualidade, documentacao, cargo]
 aliases: ["cargo doc", "rustdoc", "docs.rs", "intra-doc links"]
 tipo: ferramenta

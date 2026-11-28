@@ -1,4 +1,5 @@
 ---
+titulo: "Arrays"
 tags: [rust, basico, tipos]
 aliases: ["array", "[T; N]"]
 tipo: conceito

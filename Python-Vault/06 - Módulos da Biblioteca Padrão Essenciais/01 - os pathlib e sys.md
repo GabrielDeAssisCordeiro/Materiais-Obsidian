@@ -1,6 +1,7 @@
 ---
 titulo: "os, pathlib e sys"
 tags: [python, intermediario, stdlib, pathlib]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "06 - Módulos da Biblioteca Padrão Essenciais"
@@ -249,7 +250,7 @@ python soma.py 2 3     # sys.argv = ['soma.py', '2', '3']  → 5.0
 > r = args.a + args.b
 > print(round(r) if args.inteiro else r)
 > ```
-> Gera `--help`, valida tipos e mostra erros amigáveis. Usado no [[09 - Projetos Práticos/Projeto 01 - Calculadora CLI|Projeto 01]].
+> Gera `--help`, valida tipos e mostra erros amigáveis. Usado no [[09 - Projetos/Projeto 01 - Calculadora CLI|Projeto 01]].
 
 ### Entrada/saída padrão
 ```python
@@ -427,5 +428,3 @@ if __name__ == "__main__":
 ---
 
 ⬅️ [[05 - Tratamento de Erros e Arquivos/05 - Exercícios de Erros e Arquivos|Exercícios do Módulo 05]] | ➡️ [[06 - Módulos da Biblioteca Padrão Essenciais/02 - datetime e time|datetime e time]]
-
-#python #intermediario #stdlib #os #pathlib #sys #shutil #subprocess

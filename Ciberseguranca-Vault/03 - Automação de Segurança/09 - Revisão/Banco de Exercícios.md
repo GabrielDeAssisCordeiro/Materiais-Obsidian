@@ -10,7 +10,7 @@ nivel: intermediario
 relacionados:
   - "[[MOC - Revisão - Automação]]"
   - "[[Flashcards - Automação]]"
-  - "[[Roteiro de Estudos de 8 Semanas]]"
+  - "[[Roteiro de Estudo - Automação]]"
   - "[[Laboratório Guiado]]"
 ---
 
@@ -26,7 +26,7 @@ Os exercícios exigem **aplicar** o conhecimento: decidir, projetar, escrever e 
 1. Liste dez tarefas do seu dia de segurança e classifique cada uma (automatizar, semiautomatizar, manter manual) com os critérios de [[O que Automatizar e o que Não Automatizar]].
 2. Calcule o ROI de uma automação que economiza 80 horas por mês a R$ 100/h, com custo mensal de R$ 5.000 ([[Métricas - MTTD, MTTR, Falso Positivo e ROI]]).
 3. Avalie a maturidade de três processos da sua organização usando [[Níveis de Maturidade da Automação]] e proponha o próximo passo de cada um.
-4. ⭐ Monte um mapa das suas automações por função do [[Framework NIST CSF]] e identifique as lacunas.
+4. ⭐ Monte um mapa das suas automações por função do [[NIST CSF]] e identifique as lacunas.
 
 ### Arquitetura
 5. Desenhe o fluxo de um alerta do SIEM até um caso no SOAR, incluindo validação do webhook e fila ([[Webhooks, Filas e Integrações]]).
@@ -38,7 +38,7 @@ Os exercícios exigem **aplicar** o conhecimento: decidir, projetar, escrever e 
 9. Escreva um runbook de 8 passos para bloquear um IP malicioso, com verificação e reversão ([[Runbooks]]).
 10. Defina um escore de triagem com quatro fatores e pesos, justificando-os ([[Triagem Automática de Alertas]]).
 11. Projete a escada de contenção para uma conta comprometida de gestor financeiro ([[Playbook de Conta Comprometida]]).
-12. ⭐ Redija o pedido de aprovação ideal para isolar um servidor crítico ([[Human in the Loop - Automação]]).
+12. ⭐ Redija o pedido de aprovação ideal para isolar um servidor crítico ([[Human-in-the-Loop]]).
 
 ### Vulnerabilidades e compliance
 13. Dadas cinco vulnerabilidades fictícias com CVSS, EPSS, KEV e exposição, ordene-as e justifique ([[Priorização com CVSS, EPSS e KEV]]).
@@ -58,8 +58,8 @@ Os exercícios exigem **aplicar** o conhecimento: decidir, projetar, escrever e 
 23. ⭐ Planeje uma emulação autorizada de três técnicas, com critérios de sucesso e limpeza ([[Emulação de Adversário para Validação Defensiva]]).
 
 ### Laboratórios
-24. Estenda o [[Lab - Parsing de Logs]] para detectar sucesso após falhas do mesmo IP.
-25. Adicione ao [[Lab - Bloqueio Automatizado]] um arquivo de auditoria e um desfazer em lote.
+24. Estenda o [[Laboratório 01 - Parsing de Logs]] para detectar sucesso após falhas do mesmo IP.
+25. Adicione ao [[Laboratório 06 - Bloqueio Automatizado]] um arquivo de auditoria e um desfazer em lote.
 26. ⭐ Escreva testes automatizados para `pode_bloquear`, cobrindo IPv6, privados e valores inválidos.
 
 ### IA, governança e legal

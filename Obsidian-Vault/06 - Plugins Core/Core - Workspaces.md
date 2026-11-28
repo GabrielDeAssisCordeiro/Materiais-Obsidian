@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Workspaces"
 tags: [plugins-core, core]
 aliases: []
 tipo: plugin-core

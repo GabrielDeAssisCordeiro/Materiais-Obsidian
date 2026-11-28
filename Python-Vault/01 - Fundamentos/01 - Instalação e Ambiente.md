@@ -1,6 +1,7 @@
 ---
 titulo: "Instalação e Ambiente"
 tags: [python, basico, instalacao, ambiente]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "01 - Fundamentos"
@@ -200,5 +201,3 @@ Veremos isso em detalhes em [[03 - Funções e Modularização/05 - Virtual Envi
 ➡️ [[01 - Fundamentos/02 - Sintaxe Básica e Variáveis|Sintaxe Básica e Variáveis]]
 
 ⬆️ Voltar ao [[Índice - Python|Índice]]
-
-#python #basico #instalacao #ambiente #vscode #repl

@@ -1,4 +1,5 @@
 ---
+titulo: "Panic"
 tags: [rust, erros]
 aliases: ["panic!", "unwrap", "expect", "erros irrecuperáveis", "RUST_BACKTRACE"]
 tipo: conceito

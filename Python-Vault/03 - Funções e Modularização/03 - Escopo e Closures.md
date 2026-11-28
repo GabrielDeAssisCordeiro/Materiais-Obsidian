@@ -1,6 +1,7 @@
 ---
 titulo: "Escopo e Closures"
 tags: [python, basico, funcoes, escopo]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "03 - Funções e Modularização"
@@ -424,5 +425,3 @@ print("x" in globals())   # True
 ---
 
 ⬅️ [[03 - Funções e Modularização/02 - args kwargs e Argumentos Padrão|*args, **kwargs e padrões]] | ➡️ [[03 - Funções e Modularização/04 - Módulos e Packages|Módulos e Packages]]
-
-#python #basico #funcoes #escopo #closures #legb #nonlocal

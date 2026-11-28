@@ -1,4 +1,5 @@
 ---
+titulo: "Bases avançado"
 tags: [avancado, bases]
 aliases: [Bases fórmulas, Filtros e fórmulas em Bases]
 tipo: guia

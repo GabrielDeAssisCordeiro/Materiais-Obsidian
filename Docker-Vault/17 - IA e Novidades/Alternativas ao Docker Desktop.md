@@ -1,10 +1,11 @@
 ---
+titulo: "Alternativas ao Docker Desktop"
 tags:
   - docker
   - ia
   - novidades
 aliases: []
-tipo: comparativo
+tipo: comparacao
 nivel: intermediario
 criado: 2026-10-24
 relacionados:

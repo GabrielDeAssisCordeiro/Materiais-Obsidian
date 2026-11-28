@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Note composer"
 tags: [plugins-core, core]
 aliases: [Note composer, Compositor de notas]
 tipo: plugin-core

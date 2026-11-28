@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Publish"
 tags: [plugins-core, core]
 aliases: []
 tipo: plugin-core

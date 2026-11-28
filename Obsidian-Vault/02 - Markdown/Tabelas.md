@@ -1,4 +1,5 @@
 ---
+titulo: "Tabelas"
 tags: [markdown]
 aliases: [Tabelas Markdown]
 tipo: referencia
@@ -34,7 +35,7 @@ relacionados: ["[[Advanced Tables]]", "[[Sintaxe básica]]", "[[Bases]]"]
 
 ## Veja também
 - [[Sintaxe estendida]]
-- [[Cheat sheet Markdown]]
+- [[Cheat Sheet - Markdown]]
 
 ## Exercício
 Crie uma tabela de três plugins que você quer testar, com coluna de alinhamento à direita para prioridade.

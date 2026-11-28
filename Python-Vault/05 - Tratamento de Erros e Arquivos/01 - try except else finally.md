@@ -1,6 +1,7 @@
 ---
 titulo: "try / except / else / finally"
 tags: [python, intermediario, excecoes, erros]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "05 - Tratamento de Erros e Arquivos"
@@ -518,5 +519,3 @@ except ZeroDivisionError:
 ---
 
 ⬅️ [[04 - Programação Orientada a Objetos/07 - Exercícios de POO|Exercícios de POO]] | ➡️ [[05 - Tratamento de Erros e Arquivos/02 - Exceções Personalizadas|Exceções Personalizadas]]
-
-#python #intermediario #excecoes #try-except #erros #raise #finally

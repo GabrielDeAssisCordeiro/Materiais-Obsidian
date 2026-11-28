@@ -1,4 +1,5 @@
 ---
+titulo: "Future e Poll"
 tags: [rust, async, traits]
 aliases: ["Future", "Poll", "Waker", "máquina de estados"]
 tipo: conceito

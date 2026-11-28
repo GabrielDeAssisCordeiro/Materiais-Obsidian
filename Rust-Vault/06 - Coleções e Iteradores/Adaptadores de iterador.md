@@ -1,4 +1,5 @@
 ---
+titulo: "Adaptadores de iterador"
 tags: [rust, iteradores]
 aliases: ["map", "filter", "enumerate", "zip", "take", "skip", "chain", "flat_map", "rev", "peekable"]
 tipo: referencia

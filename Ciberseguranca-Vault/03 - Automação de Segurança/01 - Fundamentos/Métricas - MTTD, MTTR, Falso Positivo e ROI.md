@@ -76,4 +76,4 @@ flowchart LR
 > 5. Como a queda de alertas pode ser enganosa?
 
 ## Links relacionados
-[[Por que Automatizar Segurança]], [[Níveis de Maturidade da Automação]], [[Framework NIST CSF]], [[Lab - Relatórios Automáticos]].
+[[Por que Automatizar Segurança]], [[Níveis de Maturidade da Automação]], [[NIST CSF]], [[Laboratório 05 - Relatórios Automáticos]].

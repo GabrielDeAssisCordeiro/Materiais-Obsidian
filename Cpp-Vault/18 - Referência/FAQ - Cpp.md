@@ -31,7 +31,7 @@ relacionados: ["[[Glossário#C++]]", "[[Erros Comuns de Iniciantes - Cpp]]", "[[
 > A única diferença técnica é o acesso padrão (`public` em `struct`, `private` em `class`). Convenção: `struct` para dados simples; `class` quando há invariantes e encapsulamento ([[Classes e Structs]]).
 
 > [!question] Quando usar ponteiros? Referências? Smart pointers?
-> Prefira **valores** e **referências**. Use `unique_ptr` quando precisar de heap/polimorfismo com dono único; `shared_ptr` só com posse realmente compartilhada; ponteiro cru para "observar" ([[Cheat Sheet de Smart Pointers]]).
+> Prefira **valores** e **referências**. Use `unique_ptr` quando precisar de heap/polimorfismo com dono único; `shared_ptr` só com posse realmente compartilhada; ponteiro cru para "observar" ([[Cheat Sheet - Smart Pointers]]).
 
 > [!question] `new`/`delete` ainda existem?
 > Sim, mas código moderno raramente os usa diretamente: contêineres e smart pointers cuidam da memória ([[RAII]]).
@@ -60,7 +60,7 @@ relacionados: ["[[Glossário#C++]]", "[[Erros Comuns de Iniciantes - Cpp]]", "[[
 > Leia a **linha** com `getline` e converta (`stoi`/`from_chars`), tratando erros ([[Streams e iostream]]).
 
 > [!question] Como depurar um *segfault*?
-> Compile com `-g -fsanitize=address,undefined`, rode, leia o relatório; confirme com `gdb` (`bt`) — [[Sanitizers]], [[Cheat Sheet de GDB - Cpp]].
+> Compile com `-g -fsanitize=address,undefined`, rode, leia o relatório; confirme com `gdb` (`bt`) — [[Sanitizers]], [[Cheat Sheet - GDB - Cpp]].
 
 > [!question] Por que meu programa funciona em `-O0` e quebra em `-O2`?
 > Quase sempre **comportamento indefinido**: [[Catálogo de Armadilhas e UB]].

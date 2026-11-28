@@ -1,4 +1,5 @@
 ---
+titulo: "Capabilities do Linux"
 tags:
   - fundamentos
   - linux
@@ -65,3 +66,4 @@ Rode `docker run --rm alpine sh -c 'grep Cap /proc/self/status'` com e sem `--ca
 - [[Seccomp]]
 - [[Cgroups]]
 - [[Sandbox por Containers]]
+- [[Capabilities Linux]] — mesmo assunto, visão de Docker

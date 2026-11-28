@@ -1,4 +1,5 @@
 ---
+titulo: "Workspaces - Rust"
 tags: [rust, modulos, cargo]
 aliases: ["monorepo Rust"]
 tipo: conceito

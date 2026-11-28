@@ -1,4 +1,5 @@
 ---
+titulo: "CI com GitHub Actions"
 tags: [rust, qualidade]
 aliases: ["workflow"]
 tipo: procedimento

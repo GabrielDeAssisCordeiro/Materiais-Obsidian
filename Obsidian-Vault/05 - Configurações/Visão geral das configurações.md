@@ -1,4 +1,5 @@
 ---
+titulo: "Visão geral das configurações"
 tags: [configuracoes, referencia]
 aliases: [Settings, Menu de configurações]
 tipo: referencia

@@ -12,7 +12,7 @@ relacionados:
   - "[[MOC - SOC e Resposta a Incidentes]]"
   - "[[Enriquecimento de IOCs]]"
   - "[[Contenção Automatizada]]"
-  - "[[Human in the Loop - Automação]]"
+  - "[[Human-in-the-Loop]]"
 ---
 
 # Playbook de Phishing
@@ -21,7 +21,7 @@ relacionados:
 Automatizar a análise e a resposta a e-mails de phishing reportados ou detectados, com contenção proporcional ao risco. Mapa: [[MOC - SOC e Resposta a Incidentes]].
 
 ## Conceito
-Phishing é o vetor de acesso inicial mais comum (técnica T1566 no [[Framework MITRE ATT&CK]]). O playbook cobre o ciclo: **recebimento, análise, decisão, contenção, erradicação e comunicação**.
+Phishing é o vetor de acesso inicial mais comum (técnica T1566 no [[MITRE ATT&CK]]). O playbook cobre o ciclo: **recebimento, análise, decisão, contenção, erradicação e comunicação**.
 
 **Gatilhos:** botão "reportar phishing", alerta do gateway de e-mail ou regra do [[SIEM]].
 

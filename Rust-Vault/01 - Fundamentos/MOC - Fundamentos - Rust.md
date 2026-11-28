@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Fundamentos - Rust"
 tags: [moc]
 aliases: []
 tipo: moc

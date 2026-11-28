@@ -1,4 +1,5 @@
 ---
+titulo: "Histórico de arquivos e recuperação"
 tags: [funcoes, seguranca]
 aliases: [File recovery, Versões, Snapshots]
 tipo: funcao

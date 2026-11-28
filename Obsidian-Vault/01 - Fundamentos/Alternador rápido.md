@@ -1,4 +1,5 @@
 ---
+titulo: "Alternador rápido"
 tags: [fundamentos, navegacao, atalhos]
 aliases: [Quick Switcher, Abrir nota rápido]
 tipo: funcao

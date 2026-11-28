@@ -1,4 +1,5 @@
 ---
+titulo: "Análise de OOM kill"
 tags:
   - docker
   - observabilidade

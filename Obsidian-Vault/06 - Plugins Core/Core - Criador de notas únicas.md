@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Criador de notas únicas"
 tags: [plugins-core, core]
 aliases: [Unique note creator, Zettel prefixer]
 tipo: plugin-core

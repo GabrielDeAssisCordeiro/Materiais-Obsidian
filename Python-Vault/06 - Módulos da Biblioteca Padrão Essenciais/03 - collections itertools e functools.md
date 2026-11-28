@@ -1,6 +1,7 @@
 ---
 titulo: "collections, itertools e functools"
 tags: [python, intermediario, stdlib, collections, itertools, functools]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "06 - Módulos da Biblioteca Padrão Essenciais"
@@ -489,5 +490,3 @@ print(reduce(operator.add, (p["total"] for p in pedidos)))   # 62.5
 ---
 
 ⬅️ [[06 - Módulos da Biblioteca Padrão Essenciais/02 - datetime e time|datetime e time]] | ➡️ [[06 - Módulos da Biblioteca Padrão Essenciais/04 - re Expressões Regulares|re (Expressões Regulares)]]
-
-#python #intermediario #stdlib #collections #itertools #functools #counter #deque #cache

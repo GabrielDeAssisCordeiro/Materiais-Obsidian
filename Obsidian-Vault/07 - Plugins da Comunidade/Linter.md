@@ -1,4 +1,5 @@
 ---
+titulo: "Linter"
 tags: [plugins-comunidade, plugin]
 aliases: [Linter plugin, Formatar notas automaticamente]
 tipo: plugin

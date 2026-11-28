@@ -1,4 +1,5 @@
 ---
+titulo: "Escolhendo uma coleção"
 tags: [rust, colecoes, comparacao]
 aliases: ["qual coleção usar", "complexidade das coleções"]
 tipo: comparacao

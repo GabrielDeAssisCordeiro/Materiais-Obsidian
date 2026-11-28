@@ -1,4 +1,5 @@
 ---
+titulo: "Style Settings"
 tags: [plugins-comunidade, plugin]
 aliases: [Style Settings plugin, Configurações de estilo]
 tipo: plugin

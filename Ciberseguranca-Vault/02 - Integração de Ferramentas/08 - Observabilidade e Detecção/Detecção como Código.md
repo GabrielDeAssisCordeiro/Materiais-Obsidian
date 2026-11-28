@@ -12,7 +12,7 @@ criado: 2026-10-26
 relacionados:
   - "[[Regras Sigma]]"
   - "[[Testes de Regras de Detecção]]"
-  - "[[Security Gates e Shift-Left]]"
+  - "[[Shift Left]]"
 ---
 
 # Detecção como Código
@@ -126,8 +126,6 @@ jobs:
 
 - [[Regras Sigma]]
 - [[Testes de Regras de Detecção]]
-- [[Security Gates e Shift-Left]]
+- [[Shift Left]]
 - [[Políticas como Código - OPA e Rego]]
 - [[MOC - Observabilidade e Detecção]]
-
-#seguranca/deteccao/detection-as-code #seguranca/devsecops/policy-as-code

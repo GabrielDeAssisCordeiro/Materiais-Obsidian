@@ -1,4 +1,5 @@
 ---
+titulo: "BinaryHeap"
 tags: [rust, colecoes]
 aliases: ["BinaryHeap", "fila de prioridade"]
 tipo: tipo-de-dado

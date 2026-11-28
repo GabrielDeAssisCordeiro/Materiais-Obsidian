@@ -3,7 +3,13 @@ titulo: "Validação de Entradas e Saídas"
 tags:
   - ai-security
   - defesa
+tipo: conceito
 nivel: "intermediario"
+relacionados:
+  - "[[Defesa em Camadas]]"
+  - "[[Segurança de Agentes]]"
+  - "[[Obfuscação e Codificação]]"
+  - "[[Injeção Direta]]"
 ---
 
 # Validação de Entradas e Saídas

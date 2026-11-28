@@ -1,4 +1,5 @@
 ---
+titulo: "Lifetime static"
 tags: [rust, ownership, lifetimes]
 aliases: ["'static", "static lifetime"]
 tipo: conceito

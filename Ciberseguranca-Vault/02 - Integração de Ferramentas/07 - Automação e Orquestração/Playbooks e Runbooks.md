@@ -113,5 +113,3 @@ def executar(playbook: dict, contexto: dict, acoes: dict, aprovar):
 - [[Human-in-the-Loop]]
 - [[Enriquecimento de Alertas e Escalonamento]]
 - [[MOC - Automação e Orquestração]]
-
-#seguranca/automacao/playbooks #seguranca/resposta-incidentes

@@ -1,4 +1,5 @@
 ---
+titulo: "História do Rust"
 tags: [rust, fundamentos]
 aliases: ["Linha do tempo do Rust"]
 tipo: conceito

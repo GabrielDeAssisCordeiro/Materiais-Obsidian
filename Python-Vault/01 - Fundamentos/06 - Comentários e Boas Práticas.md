@@ -1,6 +1,7 @@
 ---
 titulo: "Comentários e Boas Práticas"
 tags: [python, basico, comentarios, boas-praticas]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "01 - Fundamentos"
@@ -266,5 +267,3 @@ Leia **de baixo para cima**: o tipo do erro (`ZeroDivisionError`), a descrição
 ---
 
 ⬅️ [[01 - Fundamentos/05 - Entrada e Saída|Entrada e Saída]] | ➡️ [[01 - Fundamentos/07 - Exercícios de Fundamentos|Exercícios de Fundamentos]]
-
-#python #basico #comentarios #pep8 #boas-praticas #clean-code

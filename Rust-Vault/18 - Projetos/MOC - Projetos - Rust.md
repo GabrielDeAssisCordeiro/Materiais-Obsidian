@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Projetos - Rust"
 tags: [moc]
 aliases: []
 tipo: moc
@@ -13,14 +14,14 @@ Projetos guiados do básico ao avançado, cada um com objetivos, estrutura, cód
 
 ## Notas desta seção
 
-- [[Projeto 1 - Jogo de adivinhação]]
-- [[Projeto 2 - CLI de tarefas]]
-- [[Projeto 3 - Minigrep]]
-- [[Projeto 4 - Calculadora com parser]]
-- [[Projeto 5 - Servidor HTTP com thread pool]]
-- [[Projeto 6 - API REST com banco de dados]]
-- [[Projeto 7 - Chat assíncrono com Tokio]]
-- [[Projeto 8 - Interpretador simples]]
+- [[Projeto 01 - Jogo de adivinhação]]
+- [[Projeto 02 - CLI de tarefas]]
+- [[Projeto 03 - Minigrep]]
+- [[Projeto 04 - Calculadora com parser]]
+- [[Projeto 05 - Servidor HTTP com thread pool]]
+- [[Projeto 06 - API REST com banco de dados]]
+- [[Projeto 07 - Chat assíncrono com Tokio]]
+- [[Projeto 08 - Interpretador simples]]
 
 ## Navegação
 

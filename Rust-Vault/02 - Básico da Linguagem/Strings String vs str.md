@@ -1,4 +1,5 @@
 ---
+titulo: "Strings String vs str"
 tags: [rust, basico, strings]
 aliases: ["&str", "texto"]
 tipo: conceito

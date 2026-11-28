@@ -1,4 +1,5 @@
 ---
+titulo: "Criar Ambientes Python Isolados"
 tags:
   - como-criar
 aliases:

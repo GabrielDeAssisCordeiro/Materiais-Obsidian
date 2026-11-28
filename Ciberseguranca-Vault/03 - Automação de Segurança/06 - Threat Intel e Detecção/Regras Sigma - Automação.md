@@ -12,7 +12,7 @@ nivel: intermediario
 relacionados:
   - "[[MOC - Threat Intel e Detecção]]"
   - "[[Detection as Code]]"
-  - "[[Framework MITRE ATT&CK]]"
+  - "[[MITRE ATT&CK]]"
   - "[[SIEM]]"
 ---
 
@@ -31,7 +31,7 @@ Escrever regras de detecção portáveis em Sigma, com qualidade, metadados e co
 - **`detection`:** blocos de seleção e filtros, com uma `condition` lógica.
 - **`falsepositives`:** situações legítimas conhecidas.
 - **`level`:** severidade (informational a critical).
-- **`tags`:** técnicas do [[Framework MITRE ATT&CK]] (`attack.t1059.001`).
+- **`tags`:** técnicas do [[MITRE ATT&CK]] (`attack.t1059.001`).
 
 **Modificadores de campo:** `contains`, `startswith`, `endswith`, `re`, `all`, entre outros, para expressar a lógica de correspondência.
 

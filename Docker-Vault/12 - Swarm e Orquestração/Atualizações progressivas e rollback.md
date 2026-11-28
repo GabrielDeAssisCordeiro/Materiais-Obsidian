@@ -1,4 +1,5 @@
 ---
+titulo: "Atualizações progressivas e rollback"
 tags:
   - docker
   - swarm

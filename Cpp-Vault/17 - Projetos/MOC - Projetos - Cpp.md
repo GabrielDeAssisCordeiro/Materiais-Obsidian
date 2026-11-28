@@ -15,15 +15,15 @@ Nove projetos completos, **compilados e testados** (g++ 13, `-std=c++20 -Wall -W
 
 | # | Projeto | Nível | Foco |
 |---|---|---|---|
-| 1 | [[Projeto 1 - Calculadora de Expressões]] | Intermediário | Parser, AST, `variant` |
-| 2 | [[Projeto 2 - Gerenciador de Tarefas CLI]] | Iniciante | Arquivos, STL, CLI |
-| 3 | [[Projeto 3 - Biblioteca de Matrizes]] | Avançado | Templates, concepts, `constexpr` |
-| 4 | [[Projeto 4 - Thread Pool]] | Avançado | Concorrência, futures |
-| 5 | [[Projeto 5 - Servidor de Chat TCP]] | Avançado | Sockets POSIX, `poll`, RAII |
-| 6 | [[Projeto 6 - Compressor Huffman]] | Intermediário | Árvores, `priority_queue`, bits |
-| 7 | [[Projeto 7 - Máquina Virtual de Bytecode]] | Avançado | VM, assembler, `enum class` |
-| 8 | [[Projeto 8 - Jogo da Vida]] | Intermediário | Laço de jogo, grade, testes |
-| 9 | [[Projeto 9 - Parser JSON]] | Avançado | `variant` recursivo, parsing |
+| 1 | [[Projeto 01 - Calculadora de Expressões]] | Intermediário | Parser, AST, `variant` |
+| 2 | [[Projeto 02 - Gerenciador de Tarefas CLI]] | Iniciante | Arquivos, STL, CLI |
+| 3 | [[Projeto 03 - Biblioteca de Matrizes]] | Avançado | Templates, concepts, `constexpr` |
+| 4 | [[Projeto 04 - Thread Pool]] | Avançado | Concorrência, futures |
+| 5 | [[Projeto 05 - Servidor de Chat TCP]] | Avançado | Sockets POSIX, `poll`, RAII |
+| 6 | [[Projeto 06 - Compressor Huffman]] | Intermediário | Árvores, `priority_queue`, bits |
+| 7 | [[Projeto 07 - Máquina Virtual de Bytecode]] | Avançado | VM, assembler, `enum class` |
+| 8 | [[Projeto 08 - Jogo da Vida]] | Intermediário | Laço de jogo, grade, testes |
+| 9 | [[Projeto 09 - Parser JSON]] | Avançado | `variant` recursivo, parsing |
 
 ## Como trabalhar cada projeto
 

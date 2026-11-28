@@ -1,6 +1,7 @@
 ---
 titulo: "Tuplas (tuple)"
 tags: [python, basico, estruturas-de-dados]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "02 - Controle de Fluxo e Estruturas de Dados"
@@ -301,5 +302,3 @@ alunos.sort(key=lambda a: (-a[1], a[0]))
 ---
 
 ⬅️ [[02 - Controle de Fluxo e Estruturas de Dados/03 - Listas|Listas]] | ➡️ [[02 - Controle de Fluxo e Estruturas de Dados/05 - Sets|Sets]]
-
-#python #basico #tuplas #estruturas-de-dados #unpacking #namedtuple

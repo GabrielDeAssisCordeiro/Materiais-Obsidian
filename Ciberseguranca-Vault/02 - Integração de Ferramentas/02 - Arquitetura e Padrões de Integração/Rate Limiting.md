@@ -99,5 +99,3 @@ limite.aguardar()  # chame antes de cada requisição
 - [[Padrões de Integração - Point-to-Point Hub-and-Spoke e Event-Driven]]
 - [[Idempotência]]
 - [[MOC - Arquitetura e Padrões de Integração]]
-
-#seguranca/integracao/rate-limit #seguranca/api/protecao

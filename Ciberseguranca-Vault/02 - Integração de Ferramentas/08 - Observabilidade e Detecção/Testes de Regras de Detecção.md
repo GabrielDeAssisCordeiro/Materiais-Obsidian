@@ -109,7 +109,5 @@ def test_nao_dispara(ev): assert not casa(REGRA, ev)
 - [[Detecção como Código]]
 - [[Regras Sigma]]
 - [[Redução de Falsos Positivos]]
-- [[MITRE ATT&CK - Integração]]
+- [[MITRE ATT&CK]]
 - [[MOC - Observabilidade e Detecção]]
-
-#seguranca/deteccao/testes #seguranca/qualidade

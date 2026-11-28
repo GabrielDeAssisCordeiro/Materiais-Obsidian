@@ -4,7 +4,10 @@ tags:
   - ai-security
   - laboratorio
   - estatistica
+tipo: laboratorio
 nivel: "iniciante"
+relacionados:
+  - "[[Laboratório 02 - Robustez a Instruções]]"
 ---
 
 # Laboratório 01 — Comportamento de Recusa
@@ -90,7 +93,7 @@ Formato falsificável: condição + ação + resultado observável + critério n
    ```bash
    python3 -m labkit concordancia resultados/amostra_lab01.csv
    ```
-5. Registre tudo no [[Template de Laboratório]] (tabela ao final).
+5. Registre tudo no [[Template - Laboratório]] (tabela ao final).
 
 ## Entradas de teste
 

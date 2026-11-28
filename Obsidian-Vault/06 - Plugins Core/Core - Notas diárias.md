@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Notas diárias"
 tags: [plugins-core, core]
 aliases: []
 tipo: plugin-core

@@ -4,9 +4,9 @@ aliases: []
 tags:
   - openclaw
   - indice
-tipo: moc
+tipo: indice
 nivel: iniciante
-criado: 2026-11-04
+criado: 2026-11-21
 relacionados:
   - "[[Home - OpenClaw]]"
   - "[[Trilha de aprendizado - OpenClaw]]"
@@ -47,7 +47,7 @@ Todas as notas do material em ordem alfabética, com a pasta de origem. Para nav
 ## C
 
 - [[Casa, voz e integrações físicas]] · _17 - Casos de Uso_
-- [[Cheatsheets]] · _21 - Material de Apoio_
+- [[Cheat Sheet - OpenClaw]] · _21 - Material de Apoio_
 - [[Checklist de hardening e resposta a incidentes]] · _15 - Segurança e Hardening_
 - [[ClawHub - publicar, versões e verificação]] · _10 - Skills_
 - [[ClawHub, plugins e o ecossistema]] · _02 - História e Ecossistema_
@@ -81,7 +81,7 @@ Todas as notas do material em ordem alfabética, com a pasta de origem. Para nav
 
 - [[Failover de modelos e fallbacks]] · _08 - Provedores e Modelos_
 - [[Falhas por canal - Telegram, WhatsApp, Discord e Slack]] · _20 - Troubleshooting e FAQ_
-- [[FAQ - perguntas frequentes sobre o OpenClaw]] · _20 - Troubleshooting e FAQ_
+- [[FAQ - OpenClaw]] · _20 - Troubleshooting e FAQ_
 - [[Ferramentas de memória e busca]] · _09 - Memória e Contexto_
 - [[Flashcards - OpenClaw]] · _21 - Material de Apoio_
 - [[Fontes]] · _21 - Material de Apoio_
@@ -142,7 +142,7 @@ Todas as notas do material em ordem alfabética, com a pasta de origem. Para nav
 - [[MOC - Instalação e Configuração - OpenClaw]] · _13 - Instalação e Configuração_
 - [[MOC - Memória e Contexto]] · _09 - Memória e Contexto_
 - [[MOC - Operação e Manutenção]] · _14 - Operação e Manutenção_
-- [[MOC - Projetos Práticos - OpenClaw]] · _18 - Projetos Práticos_
+- [[MOC - Projetos - OpenClaw]] · _18 - Projetos_
 - [[MOC - Provedores e Modelos]] · _08 - Provedores e Modelos_
 - [[MOC - Segurança e Hardening]] · _15 - Segurança e Hardening_
 - [[MOC - Skills]] · _10 - Skills_
@@ -189,15 +189,15 @@ Todas as notas do material em ordem alfabética, com a pasta de origem. Para nav
 - [[Poda de sessão e compactação]] · _09 - Memória e Contexto_
 - [[Pontos de extensão - plugins, skills e hooks]] · _04 - Arquitetura_
 - [[Principais capacidades do OpenClaw]] · _01 - Visão Geral_
-- [[Projeto - Agente leitor isolado com sandbox]] · _18 - Projetos Práticos_
-- [[Projeto - Auditoria e hardening de um agente existente]] · _18 - Projetos Práticos_
-- [[Projeto - Briefing matinal agendado]] · _18 - Projetos Práticos_
-- [[Projeto - Conectar um servidor MCP e filtrar ferramentas]] · _18 - Projetos Práticos_
-- [[Projeto - Gateway em VPS com túnel SSH e backup agendado]] · _18 - Projetos Práticos_
-- [[Projeto - Modelo local com Ollama e fallback]] · _18 - Projetos Práticos_
-- [[Projeto - Primeiro agente no Telegram com pareamento]] · _18 - Projetos Práticos_
-- [[Projeto - Skill própria de resumo diário]] · _18 - Projetos Práticos_
-- [[Projeto - Webhook de CI que aciona o agente]] · _18 - Projetos Práticos_
+- [[Projeto 01 - Primeiro agente no Telegram com pareamento]] · _18 - Projetos_
+- [[Projeto 02 - Briefing matinal agendado]] · _18 - Projetos_
+- [[Projeto 03 - Skill própria de resumo diário]] · _18 - Projetos_
+- [[Projeto 04 - Conectar um servidor MCP e filtrar ferramentas]] · _18 - Projetos_
+- [[Projeto 05 - Webhook de CI que aciona o agente]] · _18 - Projetos_
+- [[Projeto 06 - Gateway em VPS com túnel SSH e backup agendado]] · _18 - Projetos_
+- [[Projeto 07 - Agente leitor isolado com sandbox]] · _18 - Projetos_
+- [[Projeto 08 - Modelo local com Ollama e fallback]] · _18 - Projetos_
+- [[Projeto 09 - Auditoria e hardening de um agente existente]] · _18 - Projetos_
 - [[Prompt injection direta e indireta - como se defender]] · _16 - Ameaças e Riscos_
 - [[Provedores, referências de modelo e a CLI models]] · _08 - Provedores e Modelos_
 
@@ -224,7 +224,7 @@ Todas as notas do material em ordem alfabética, com a pasta de origem. Para nav
 - [[Telegram - configurar o bot passo a passo]] · _07 - Canais e Mensageria_
 - [[Template - Conceito]] · _Templates_
 - [[Template - Incidente de Segurança]] · _Templates_
-- [[Template - Projeto]] · _Templates_
+- [[Template - Projeto - OpenClaw]] · _Templates_
 - [[Template - Revisão]] · _Templates_
 - [[Thinking e cache de prompt]] · _08 - Provedores e Modelos_
 - [[Tour rápido de instalação e primeira conversa]] · _01 - Visão Geral_

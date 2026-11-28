@@ -1,4 +1,5 @@
 ---
+titulo: "Implementando Iterator"
 tags: [rust, iteradores, traits]
 aliases: ["impl Iterator", "IntoIterator", "iterador próprio"]
 tipo: procedimento

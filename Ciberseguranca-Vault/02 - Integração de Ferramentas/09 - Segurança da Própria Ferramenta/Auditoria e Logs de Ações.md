@@ -125,5 +125,3 @@ def verificar(caminho: str) -> bool:
 - [[LGPD e Privacidade]]
 - [[Integração com SIEM - Splunk Elastic e Wazuh]]
 - [[MOC - Segurança da Própria Ferramenta]]
-
-#seguranca/ferramenta/auditoria #seguranca/governanca/logs

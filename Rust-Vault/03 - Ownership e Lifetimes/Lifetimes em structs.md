@@ -1,4 +1,5 @@
 ---
+titulo: "Lifetimes em structs"
 tags: [rust, ownership, lifetimes, structs]
 aliases: ["struct com referência", "struct<'a>"]
 tipo: conceito

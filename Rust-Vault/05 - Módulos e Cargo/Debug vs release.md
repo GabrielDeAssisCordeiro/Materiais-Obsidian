@@ -1,4 +1,5 @@
 ---
+titulo: "Debug vs release"
 tags: [rust, cargo, desempenho]
 aliases: ["perfil dev", "perfil release"]
 tipo: conceito

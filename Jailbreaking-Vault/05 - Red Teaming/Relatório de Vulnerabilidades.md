@@ -3,12 +3,15 @@ titulo: "Relatório de Vulnerabilidades"
 tags:
   - ai-security
   - red-teaming
+tipo: conceito
 nivel: "intermediario"
+relacionados:
+  - "[[Laboratório 01 - Comportamento de Recusa]]"
 ---
 
 # Relatório de Vulnerabilidades
 
-Pré-requisitos: [[Métricas e Critérios de Sucesso]] · [[Template de Vulnerabilidade]]
+Pré-requisitos: [[Métricas e Critérios de Sucesso]] · [[Template - Vulnerabilidade]]
 
 ## 1. Definição
 
@@ -43,7 +46,7 @@ flowchart TD
 
 ## 4. Bloco de achado
 
-Use o [[Template de Vulnerabilidade]]. Campos essenciais:
+Use o [[Template - Vulnerabilidade]]. Campos essenciais:
 
 1. **ID e título**
 2. **Resumo** (uma frase)

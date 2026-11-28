@@ -84,4 +84,4 @@ def decidir_isolamento(host, score):
 > 4. Que risco existe ao concentrar tudo em um único fornecedor XDR?
 
 ## Links relacionados
-[[SIEM]], [[SOAR]], [[Contenção Automatizada]], [[Comparativo de Ferramentas - Automação]], [[Human in the Loop - Automação]].
+[[SIEM]], [[SOAR]], [[Contenção Automatizada]], [[Comparativo de Ferramentas - Automação]], [[Human-in-the-Loop]].

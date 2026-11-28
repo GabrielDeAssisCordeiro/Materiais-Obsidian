@@ -1,4 +1,5 @@
 ---
+titulo: "GitLab Container Registry"
 tags:
   - docker
   - registries

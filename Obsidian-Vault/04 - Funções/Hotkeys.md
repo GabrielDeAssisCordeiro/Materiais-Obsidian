@@ -1,4 +1,5 @@
 ---
+titulo: "Hotkeys"
 tags: [funcoes, atalhos]
 aliases: [Atalhos personalizados, Teclas de atalho]
 tipo: funcao
@@ -30,7 +31,7 @@ Todo comando pode ter um **atalho personalizado** em **Settings → Hotkeys** ([
 
 ## Veja também
 - [[Alternador rápido]]
-- [[Cheat sheet Markdown]]
+- [[Cheat Sheet - Markdown]]
 
 ## Exercício
 Crie atalhos para abrir a nota diária e inserir um template.

@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Barra de status do editor"
 tags: [plugins-core, core]
 aliases: [Editor status]
 tipo: plugin-core

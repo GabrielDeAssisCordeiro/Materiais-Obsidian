@@ -1,4 +1,5 @@
 ---
+titulo: "Gerenciamento de Segredos e Credenciais"
 tags:
   - seguranca
 aliases:
@@ -38,3 +39,5 @@ Rode `docker inspect` em um container com variável de ambiente e veja o valor e
 - [[Caso - CI e CD]]
 - [[Sandbox para Código Gerado por IA]]
 - [[MOC - Cuidados e Segurança]]
+- [[Gestão de Segredos]] — mesmo assunto, visão de Cibersegurança
+- [[Gerenciamento de segredos]] — mesmo assunto, visão de Docker

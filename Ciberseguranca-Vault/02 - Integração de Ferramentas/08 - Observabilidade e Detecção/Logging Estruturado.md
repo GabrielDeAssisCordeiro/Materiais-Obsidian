@@ -106,5 +106,3 @@ log.info("ticket_criado", extra={"campos": {"ticket": "SEC-12", "resultado": "su
 - [[Normalização de Dados - OCSF ECS CEF STIX e TAXII]]
 - [[Auditoria e Logs de Ações]]
 - [[MOC - Observabilidade e Detecção]]
-
-#seguranca/observabilidade/logs #seguranca/deteccao/telemetria

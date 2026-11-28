@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Explorador de arquivos"
 tags: [plugins-core, core]
 aliases: [Explorador de arquivos, File explorer]
 tipo: plugin-core

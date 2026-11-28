@@ -1,4 +1,5 @@
 ---
+titulo: "Barra de ações no mobile"
 tags: [mobile, interface]
 aliases: [Mobile toolbar, Barra de ferramentas mobile, Quick action]
 tipo: guia

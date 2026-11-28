@@ -33,7 +33,7 @@ relacionados:
 | Iniciante | Quem nunca usou agentes de IA | [[MOC - Visão Geral\|01]], [[MOC - História e Ecossistema\|02]], [[MOC - Fundamentos de Agentes de IA\|03]], [[MOC - Casos de Uso - OpenClaw\|17]] |
 | Operador | Quem vai instalar e manter | [[MOC - Instalação e Configuração - OpenClaw\|13]], [[MOC - Gateway\|05]], [[MOC - Operação e Manutenção\|14]], [[MOC - Troubleshooting e FAQ\|20]] |
 | Segurança | Quem precisa proteger o ambiente | [[MOC - Segurança e Hardening\|15]], [[MOC - Ameaças e Riscos\|16]], [[MOC - Arquitetura\|04]] |
-| Desenvolvedor de skills | Quem cria extensões | [[MOC - Skills\|10]], [[MOC - Ferramentas e MCP\|11]], [[MOC - Automação e Agendamento\|12]], [[MOC - Projetos Práticos - OpenClaw\|18]] |
+| Desenvolvedor de skills | Quem cria extensões | [[MOC - Skills\|10]], [[MOC - Ferramentas e MCP\|11]], [[MOC - Automação e Agendamento\|12]], [[MOC - Projetos - OpenClaw\|18]] |
 
 Detalhes e ordem de leitura em [[Trilha de aprendizado - OpenClaw]].
 
@@ -58,14 +58,14 @@ Detalhes e ordem de leitura em [[Trilha de aprendizado - OpenClaw]].
 | 15 | [[MOC - Segurança e Hardening\|Segurança e Hardening]] | Modelo de confiança, auditoria, isolamento, mínimo privilégio, segredos, checklist e resposta a incidentes. |
 | 16 | [[MOC - Ameaças e Riscos\|Ameaças e Riscos]] | Skills maliciosas, prompt injection indireto, exposição do Gateway e permissões excessivas, com foco em defesa. |
 | 17 | [[MOC - Casos de Uso - OpenClaw\|Casos de Uso]] | Cenários reais de uso pessoal e de equipe. |
-| 18 | [[MOC - Projetos Práticos - OpenClaw\|Projetos Práticos]] | Projetos passo a passo com objetivo, pré-requisitos, validação e extensões. |
+| 18 | [[MOC - Projetos - OpenClaw\|Projetos Práticos]] | Projetos passo a passo com objetivo, pré-requisitos, validação e extensões. |
 | 19 | [[MOC - Comparações\|Comparações]] | OpenClaw frente a chatbots, Claude Code, AutoGPT e agentes em nuvem. |
 | 20 | [[MOC - Troubleshooting e FAQ\|Troubleshooting e FAQ]] | Diagnóstico de problemas, perguntas frequentes e glossário. |
 
 ## Outros
 
 - [[MOC - Anexos|Canvas]]: três quadros visuais (arquitetura, trilha de estudos e defesa em camadas).
-- [[Glossário#OpenClaw]], [[Cheatsheets]] e [[Flashcards - OpenClaw]]: consulta e revisão.
+- [[Glossário#OpenClaw]], [[Cheat Sheet - OpenClaw]] e [[Flashcards - OpenClaw]]: consulta e revisão.
 - Templates: ver [[MOC - Templates]].
 - Fontes consultadas: [[Fontes]].
 

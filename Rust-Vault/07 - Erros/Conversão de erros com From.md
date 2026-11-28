@@ -1,4 +1,5 @@
 ---
+titulo: "Conversão de erros com From"
 tags: [rust, erros, traits]
 aliases: ["From para erros", "map_err", "conversão de erros"]
 tipo: conceito

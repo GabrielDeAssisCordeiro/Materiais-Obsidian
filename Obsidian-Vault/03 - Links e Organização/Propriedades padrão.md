@@ -1,4 +1,5 @@
 ---
+titulo: "Propriedades padrão"
 tags: [properties, referencia]
 aliases: [Properties padrão, tags aliases cssclasses]
 tipo: referencia

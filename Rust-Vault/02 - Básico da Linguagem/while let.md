@@ -1,4 +1,5 @@
 ---
+titulo: "while let"
 tags: [rust, basico, controle-de-fluxo, pattern-matching]
 aliases: ["while let"]
 tipo: conceito

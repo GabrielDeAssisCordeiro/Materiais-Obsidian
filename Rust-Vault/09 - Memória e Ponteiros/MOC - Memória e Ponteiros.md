@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Memória e Ponteiros"
 tags: [moc]
 aliases: ["Memória e Ponteiros"]
 tipo: moc

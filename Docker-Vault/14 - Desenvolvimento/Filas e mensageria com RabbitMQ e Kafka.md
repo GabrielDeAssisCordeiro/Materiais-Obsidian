@@ -1,4 +1,5 @@
 ---
+titulo: "Filas e mensageria com RabbitMQ e Kafka"
 tags:
   - docker
   - desenvolvimento

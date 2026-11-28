@@ -1,10 +1,11 @@
 ---
+titulo: "Consultas Dataview"
 tags: [avancado, dataview, consultas]
 aliases: [DQL, Dataview Query Language, Consultas]
 tipo: guia
 nivel: avancado
 criado: 2026-10-23
-relacionados: ["[[Dataview]]", "[[DataviewJS]]", "[[Cheat sheet Dataview]]"]
+relacionados: ["[[Dataview]]", "[[DataviewJS]]", "[[Cheat Sheet - Dataview]]"]
 ---
 
 # Consultas Dataview
@@ -69,7 +70,7 @@ GROUP BY nivel
 > Para tabelas e listas simples, considere [[Bases avançado]].
 
 ## Veja também
-- [[Cheat sheet Dataview]]
+- [[Cheat Sheet - Dataview]]
 - [[DataviewJS]]
 
 ## Exercício

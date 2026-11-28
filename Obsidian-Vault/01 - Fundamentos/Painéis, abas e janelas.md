@@ -1,4 +1,5 @@
 ---
+titulo: "Painéis, abas e janelas"
 tags: [fundamentos, interface, navegacao]
 aliases: [Abas, Painéis, Split, Janelas pop-out]
 tipo: conceito

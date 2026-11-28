@@ -1,4 +1,5 @@
 ---
+titulo: "Callouts"
 tags: [markdown]
 aliases: [Admonitions nativos, Blocos de destaque]
 tipo: referencia
@@ -47,7 +48,7 @@ Crie tipos novos com CSS ([[Snippets CSS]]). O plugin [[Admonition]] oferece out
 
 ## Veja também
 - [[Sintaxe estendida]]
-- [[Cheat sheet Markdown]]
+- [[Cheat Sheet - Markdown]]
 
 ## Exercício
 Crie um callout dobrável do tipo `question` com uma pergunta e a resposta dentro.

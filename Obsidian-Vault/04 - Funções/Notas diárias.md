@@ -1,4 +1,5 @@
 ---
+titulo: "Notas diárias"
 tags: [funcoes, diario]
 aliases: [Nota do dia]
 tipo: funcao

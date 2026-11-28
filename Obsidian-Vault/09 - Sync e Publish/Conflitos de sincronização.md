@@ -1,4 +1,5 @@
 ---
+titulo: "Conflitos de sincronização"
 tags: [sync]
 aliases: [Conflitos, Cópias duplicadas, Conflict files]
 tipo: guia

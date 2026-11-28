@@ -1,4 +1,5 @@
 ---
+titulo: "Deref e AsRef"
 tags: [rust, traits, ponteiros]
 aliases: ["Deref", "DerefMut", "AsRef", "deref coercion"]
 tipo: conceito

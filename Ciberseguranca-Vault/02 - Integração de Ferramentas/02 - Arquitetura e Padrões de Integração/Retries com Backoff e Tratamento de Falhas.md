@@ -99,5 +99,3 @@ def chamar_com_retry(url: str, tentativas: int = 5, base: float = 1.0):
 - [[Filas e Streaming - Kafka e RabbitMQ]]
 - [[Padrões de Integração - Point-to-Point Hub-and-Spoke e Event-Driven]]
 - [[MOC - Arquitetura e Padrões de Integração]]
-
-#seguranca/integracao/retry #seguranca/integracao/confiabilidade

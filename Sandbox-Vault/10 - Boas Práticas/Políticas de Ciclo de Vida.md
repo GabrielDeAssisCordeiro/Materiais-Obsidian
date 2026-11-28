@@ -1,4 +1,5 @@
 ---
+titulo: "Políticas de Ciclo de Vida"
 tags:
   - boas-praticas
   - arquitetura

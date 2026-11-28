@@ -10,7 +10,7 @@ tipo: conceito
 nivel: iniciante
 criado: 2026-10-26
 relacionados:
-  - "[[Security Gates e Shift-Left]]"
+  - "[[Shift Left]]"
   - "[[Integração com Gestão de Segredos - Vault e gitleaks]]"
   - "[[GitHub Actions]]"
 ---
@@ -102,10 +102,8 @@ pre-commit run --all-files
 
 ## Veja também
 
-- [[Security Gates e Shift-Left]]
+- [[Shift Left]]
 - [[Integração com Gestão de Segredos - Vault e gitleaks]]
 - [[GitHub Actions]]
 - [[GitLab CI e Jenkins]]
 - [[MOC - DevSecOps e CI-CD]]
-
-#seguranca/devsecops/pre-commit #seguranca/devsecops/shift-left

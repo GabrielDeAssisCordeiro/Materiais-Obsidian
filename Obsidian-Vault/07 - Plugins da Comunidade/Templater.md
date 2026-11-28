@@ -1,4 +1,5 @@
 ---
+titulo: "Templater"
 tags: [plugins-comunidade, templates, automacao]
 aliases: [Templater plugin, Templates avançados]
 tipo: plugin

@@ -1,4 +1,5 @@
 ---
+titulo: "Comentários e notas de rodapé"
 tags: [markdown, comentarios]
 aliases: [Comentários, Footnotes, Notas de rodapé]
 tipo: referencia
@@ -40,7 +41,7 @@ Também há a forma inline: `^[nota escrita no próprio texto]`.
 
 ## Veja também
 - [[Sintaxe estendida]]
-- [[Cheat sheet Markdown]]
+- [[Cheat Sheet - Markdown]]
 
 ## Exercício
 Escreva um parágrafo com duas notas de rodapé e um comentário oculto; confirme o comportamento em Reading view.

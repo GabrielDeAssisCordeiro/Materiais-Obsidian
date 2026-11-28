@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Referência - Rust"
 tags: [moc]
 aliases: []
 tipo: moc
@@ -14,11 +15,11 @@ Material de consulta rápida: glossário, cheat sheets, erros do compilador, FAQ
 ## Notas desta seção
 
 - [[Glossário#Rust]]
-- [[Cheat sheet de sintaxe]]
-- [[Cheat sheet de ownership]]
-- [[Cheat sheet de traits]]
-- [[Cheat sheet de iteradores]]
-- [[Cheat sheet de Cargo]]
+- [[Cheat Sheet - sintaxe]]
+- [[Cheat Sheet - ownership]]
+- [[Cheat Sheet - traits]]
+- [[Cheat Sheet - iteradores]]
+- [[Cheat Sheet - Cargo]]
 - [[Tabela de erros do compilador]]
 - [[Erros comuns de iniciantes]]
 - [[FAQ - Rust]]

@@ -1,4 +1,5 @@
 ---
+titulo: "Fn, FnMut e FnOnce"
 tags: [rust, closures, traits]
 aliases: ["Fn", "FnMut", "FnOnce", "traits de closure"]
 tipo: conceito

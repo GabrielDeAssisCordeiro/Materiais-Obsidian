@@ -1,4 +1,5 @@
 ---
+titulo: "Compose vs Swarm vs Kubernetes"
 tags:
   - docker
   - swarm
@@ -7,7 +8,7 @@ tags:
   - comparativo
 aliases:
   - Compose vs Swarm vs K8s
-tipo: comparativo
+tipo: comparacao
 nivel: intermediario
 criado: 2026-10-24
 relacionados:

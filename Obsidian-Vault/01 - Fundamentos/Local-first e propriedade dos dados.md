@@ -1,4 +1,5 @@
 ---
+titulo: "Local-first e propriedade dos dados"
 tags: [fundamentos]
 aliases: [Local-first, Dados locais]
 tipo: conceito

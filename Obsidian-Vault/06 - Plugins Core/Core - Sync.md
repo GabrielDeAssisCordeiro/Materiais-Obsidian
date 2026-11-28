@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Sync"
 tags: [plugins-core, core]
 aliases: []
 tipo: plugin-core

@@ -1,4 +1,5 @@
 ---
+titulo: "Hipervisores Tipo 1 e Tipo 2"
 tags:
   - tipos
 aliases:
@@ -31,3 +32,4 @@ Veja [[Sandbox por Virtualização Completa]].
 - [[Sandbox por Virtualização Completa]]
 - [[Sandbox por MicroVMs]]
 - [[Criar Sandbox com VMs]]
+- [[Hypervisors]] — mesmo assunto, visão de Sistemas Operacionais

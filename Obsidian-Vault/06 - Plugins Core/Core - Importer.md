@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Importer"
 tags: [plugins-core, core]
 aliases: [Importador]
 tipo: plugin-core

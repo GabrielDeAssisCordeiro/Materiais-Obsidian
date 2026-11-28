@@ -1,11 +1,12 @@
 ---
+titulo: "Escolha da imagem base"
 tags:
   - docker
   - imagens
   - distroless
   - comparativo
 aliases: []
-tipo: comparativo
+tipo: comparacao
 nivel: intermediario
 criado: 2026-10-24
 relacionados:

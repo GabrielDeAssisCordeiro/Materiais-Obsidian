@@ -1,4 +1,5 @@
 ---
+titulo: "Podman, containerd e nerdctl"
 tags:
   - docker
   - ia
@@ -7,7 +8,7 @@ tags:
   - containerd
   - comparativo
 aliases: []
-tipo: comparativo
+tipo: comparacao
 nivel: intermediario
 criado: 2026-10-24
 relacionados:

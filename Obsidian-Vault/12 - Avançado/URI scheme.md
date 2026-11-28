@@ -1,4 +1,5 @@
 ---
+titulo: "URI scheme"
 tags: [avancado, automacao]
 aliases: [Obsidian URI, obsidian://]
 tipo: referencia

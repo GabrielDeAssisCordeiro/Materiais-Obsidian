@@ -11,7 +11,7 @@ nivel: intermediario
 criado: 2026-10-26
 relacionados:
   - "[[MOC - Integração de Ferramentas]]"
-  - "[[Security Gates e Shift-Left]]"
+  - "[[Shift Left]]"
   - "[[MOC - Integração com Ferramentas de Segurança]]"
 ---
 
@@ -31,7 +31,7 @@ Comece pelos gates, passe pelas plataformas de CI e conclua com cadeia de suprim
 
 ## Notas
 
-- [[Security Gates e Shift-Left]] — Shift-left e gates bloqueantes calibrados.
+- [[Shift Left]] — Shift-left e gates bloqueantes calibrados.
 - [[GitHub Actions]] — Workflows seguros, permissões e SARIF.
 - [[GitLab CI e Jenkins]] — Templates de segurança e Jenkinsfile endurecido.
 - [[Pré-commit Hooks]] — Verificações locais antes do commit.

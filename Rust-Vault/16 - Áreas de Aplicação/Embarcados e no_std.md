@@ -1,4 +1,5 @@
 ---
+titulo: "Embarcados e no_std"
 tags: [rust, areas, no_std]
 aliases: ["no_std", "embedded", "microcontrolador", "embassy", "embedded-hal", "core", "alloc"]
 tipo: conceito

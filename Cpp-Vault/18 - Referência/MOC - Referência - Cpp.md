@@ -15,12 +15,12 @@ Material de **consulta rápida**: glossário, folhas de cola, tabelas de erro, F
 
 ## Folhas de cola (*cheat sheets*)
 
-- [[Cheat Sheet de Sintaxe - Cpp]]
-- [[Cheat Sheet da STL]]
-- [[Cheat Sheet de Templates]]
-- [[Cheat Sheet de Smart Pointers]]
-- [[Cheat Sheet de CMake]]
-- [[Cheat Sheet de GDB - Cpp]]
+- [[Cheat Sheet - Sintaxe - Cpp]]
+- [[Cheat Sheet - STL]]
+- [[Cheat Sheet - Templates]]
+- [[Cheat Sheet - Smart Pointers]]
+- [[Cheat Sheet - CMake]]
+- [[Cheat Sheet - GDB - Cpp]]
 
 ## Diagnóstico e armadilhas
 

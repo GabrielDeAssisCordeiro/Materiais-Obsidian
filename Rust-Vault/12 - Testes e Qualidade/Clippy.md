@@ -1,4 +1,5 @@
 ---
+titulo: "Clippy"
 tags: [rust, qualidade]
 aliases: ["clippy", "cargo clippy", "lints"]
 tipo: ferramenta

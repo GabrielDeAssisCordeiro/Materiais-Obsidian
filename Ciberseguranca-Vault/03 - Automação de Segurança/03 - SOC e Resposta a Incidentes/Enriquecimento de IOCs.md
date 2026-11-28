@@ -12,7 +12,7 @@ relacionados:
   - "[[MOC - SOC e Resposta a Incidentes]]"
   - "[[Triagem Automática de Alertas]]"
   - "[[Feeds de Inteligência de Ameaças]]"
-  - "[[Lab - Enriquecimento de IOCs]]"
+  - "[[Laboratório 02 - Enriquecimento de IOCs]]"
 ---
 
 # Enriquecimento de IOCs
@@ -63,7 +63,7 @@ def veredito(respostas: list[dict]) -> dict:
     return {"rotulo": rotulo, "confianca": round(conf, 2), "fontes": total}
 ```
 
-Veja a implementação completa em [[Lab - Enriquecimento de IOCs]].
+Veja a implementação completa em [[Laboratório 02 - Enriquecimento de IOCs]].
 
 ## Boas práticas
 - Registre a fonte e o horário de cada consulta para auditoria.

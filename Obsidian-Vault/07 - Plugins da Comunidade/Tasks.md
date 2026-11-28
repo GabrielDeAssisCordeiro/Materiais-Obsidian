@@ -1,4 +1,5 @@
 ---
+titulo: "Tasks"
 tags: [plugins-comunidade, produtividade]
 aliases: [Tasks plugin, Gestão de tarefas]
 tipo: plugin

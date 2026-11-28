@@ -1,4 +1,5 @@
 ---
+titulo: "Closures"
 tags: [rust, closures, funcoes]
 aliases: ["closure", "lambda", "função anônima"]
 tipo: conceito

@@ -1,4 +1,5 @@
 ---
+titulo: "build.rs"
 tags: [rust, cargo]
 aliases: ["build.rs", "script de build", "OUT_DIR", "cargo::rerun-if-changed"]
 tipo: conceito

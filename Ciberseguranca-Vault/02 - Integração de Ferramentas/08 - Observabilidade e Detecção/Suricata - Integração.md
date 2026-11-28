@@ -106,5 +106,3 @@ def alertas(caminho: str):
 - [[Ferramentas de Detecção e Resposta - EDR SIEM SOAR]]
 - [[Integração com Threat Intelligence - MISP OpenCTI e VirusTotal]]
 - [[MOC - Observabilidade e Detecção]]
-
-#seguranca/deteccao/suricata #seguranca/deteccao/rede

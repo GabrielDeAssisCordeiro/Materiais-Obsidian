@@ -1,4 +1,5 @@
 ---
+titulo: "Tuplas"
 tags: [rust, basico, tipos]
 aliases: ["tipo unitário"]
 tipo: conceito

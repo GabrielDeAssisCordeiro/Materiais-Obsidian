@@ -1,4 +1,5 @@
 ---
+titulo: "Canais mpsc"
 tags: [rust, concorrencia, canais]
 aliases: ["mpsc", "channel", "Sender", "Receiver", "passagem de mensagens"]
 tipo: conceito

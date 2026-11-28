@@ -1,4 +1,5 @@
 ---
+titulo: "From e Into"
 tags: [rust, traits, conversao]
 aliases: ["From", "Into", "TryFrom", "TryInto", "conversões"]
 tipo: conceito

@@ -1,4 +1,5 @@
 ---
+titulo: "Funções"
 tags: [rust, basico, funcoes]
 aliases: ["retorno", "parâmetros"]
 tipo: conceito

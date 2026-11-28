@@ -1,4 +1,5 @@
 ---
+titulo: "Dataview"
 tags: [plugins-comunidade, dataview, consultas]
 aliases: [Dataview plugin]
 tipo: plugin
@@ -49,7 +50,7 @@ Inline: `` `= this.file.name` ``
 
 ## Veja também
 - [[Consultas Dataview]]
-- [[Cheat sheet Dataview]]
+- [[Cheat Sheet - Dataview]]
 - [[Nomenclatura de propriedades]]
 
 ## Exercício

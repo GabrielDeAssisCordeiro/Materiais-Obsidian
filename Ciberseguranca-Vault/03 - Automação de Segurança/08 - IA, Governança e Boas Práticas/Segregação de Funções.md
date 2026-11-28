@@ -11,7 +11,7 @@ nivel: intermediario
 relacionados:
   - "[[MOC - IA, Governança e Boas Práticas]]"
   - "[[Governança da Automação]]"
-  - "[[Human in the Loop - Automação]]"
+  - "[[Human-in-the-Loop]]"
   - "[[Segurança em Pipelines CI-CD]]"
 ---
 
@@ -26,7 +26,7 @@ A **segregação de funções** (separation of duties) divide etapas sensíveis 
 **Aplicações típicas em automação de segurança:**
 
 - **Desenvolvimento versus aprovação:** quem escreve um playbook não o promove sozinho a produção; um revisor aprova ([[Segurança em Pipelines CI-CD]]).
-- **Solicitação versus aprovação de ações de alto impacto:** o analista que dispara o isolamento de um servidor crítico exige a aprovação de outro, ou do plantonista sênior ([[Human in the Loop - Automação]]).
+- **Solicitação versus aprovação de ações de alto impacto:** o analista que dispara o isolamento de um servidor crítico exige a aprovação de outro, ou do plantonista sênior ([[Human-in-the-Loop]]).
 - **Operação versus auditoria:** quem opera as automações não é dono dos registros de auditoria nem pode apagá-los ([[Trilha de Auditoria]]).
 - **Administração do cofre versus uso dos segredos:** administradores do cofre não leem os segredos de produção por padrão ([[Gestão de Segredos]]).
 - **Quem constrói a detecção versus quem a valida:** reduz vieses ([[Testes de Detecção]]).

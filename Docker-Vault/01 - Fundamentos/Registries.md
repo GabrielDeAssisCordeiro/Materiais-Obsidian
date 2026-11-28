@@ -1,4 +1,5 @@
 ---
+titulo: "Registries"
 tags:
   - docker
   - fundamentos

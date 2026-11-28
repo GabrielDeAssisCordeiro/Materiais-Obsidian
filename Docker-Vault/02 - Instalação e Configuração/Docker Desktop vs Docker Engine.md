@@ -1,10 +1,11 @@
 ---
+titulo: "Docker Desktop vs Docker Engine"
 tags:
   - docker
   - instalacao
   - comparativo
 aliases: []
-tipo: comparativo
+tipo: comparacao
 nivel: iniciante
 criado: 2026-10-24
 relacionados:

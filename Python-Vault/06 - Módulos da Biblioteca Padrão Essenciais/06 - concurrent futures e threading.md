@@ -1,6 +1,7 @@
 ---
 titulo: "concurrent.futures e threading"
 tags: [python, intermediario, stdlib, concorrencia]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "06 - Módulos da Biblioteca Padrão Essenciais"
@@ -504,5 +505,3 @@ O tempo total fica próximo ao do site **mais lento**, e não à soma de todos.
 ---
 
 ⬅️ [[06 - Módulos da Biblioteca Padrão Essenciais/05 - json csv e pickle|json, csv e pickle]] | ➡️ [[06 - Módulos da Biblioteca Padrão Essenciais/07 - logging|logging]]
-
-#python #intermediario #stdlib #concorrencia #threading #concurrent-futures #gil

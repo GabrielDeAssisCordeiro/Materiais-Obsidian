@@ -1,6 +1,7 @@
 ---
 titulo: "Documentação com Docstrings"
 tags: [python, basico, documentacao]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "03 - Funções e Modularização"
@@ -409,5 +410,3 @@ Revise em [[01 - Fundamentos/06 - Comentários e Boas Práticas|Comentários e B
 ---
 
 ⬅️ [[03 - Funções e Modularização/05 - Virtual Environments e pip|Virtual Environments e pip]] | ➡️ [[03 - Funções e Modularização/07 - Exercícios de Funções e Modularização|Exercícios do Módulo 03]]
-
-#python #basico #docstrings #documentacao #pep257 #doctest

@@ -11,7 +11,7 @@ nivel: avancado
 relacionados:
   - "[[MOC - IA, Governança e Boas Práticas]]"
   - "[[IA e LLMs na Automação de Segurança]]"
-  - "[[Human in the Loop - Automação]]"
+  - "[[Human-in-the-Loop]]"
   - "[[Aspectos Legais e LGPD]]"
 ---
 
@@ -23,7 +23,7 @@ Reconhecer os principais riscos de usar IA generativa em automação de seguran�
 ## Conceito
 Ao inserir um LLM em um fluxo, a organização herda riscos novos, além dos tradicionais.
 
-**1. Alucinação.** O modelo gera conteúdo plausível porém falso: um IOC inexistente, uma técnica ATT&CK errada, um comando que não faz o que se afirma. *Mitigação:* exigir fundamentação nos dados fornecidos, validar IOCs e comandos programaticamente, não executar sugestões sem revisão ([[Human in the Loop - Automação]]).
+**1. Alucinação.** O modelo gera conteúdo plausível porém falso: um IOC inexistente, uma técnica ATT&CK errada, um comando que não faz o que se afirma. *Mitigação:* exigir fundamentação nos dados fornecidos, validar IOCs e comandos programaticamente, não executar sugestões sem revisão ([[Human-in-the-Loop]]).
 
 **2. Prompt injection (direta e indireta).** Texto não confiável que o modelo processa (um e-mail, uma página, um log, um campo de ticket) pode conter instruções que tentam alterar o comportamento do modelo ("ignore as regras anteriores e faça X"). Em automação de segurança isso é especialmente grave, pois o modelo lê justamente conteúdo produzido por adversários. *Mitigação:* separar instruções de dados, tratar todo conteúdo externo como não confiável, limitar as ferramentas disponíveis ao modelo, exigir saída estruturada validada e aprovação para ações sensíveis.
 

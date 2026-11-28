@@ -1,4 +1,5 @@
 ---
+titulo: "O que é Rust"
 tags: [rust, fundamentos]
 aliases: ["Rust", "Linguagem Rust"]
 tipo: conceito

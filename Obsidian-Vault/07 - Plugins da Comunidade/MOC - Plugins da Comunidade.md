@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Plugins da Comunidade"
 tags:
   - moc
   - plugins-comunidade

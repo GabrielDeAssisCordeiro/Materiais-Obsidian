@@ -31,7 +31,7 @@ Este MOC lista todas as notas da pasta **20 - Troubleshooting e FAQ**, cada uma 
 - [[Nodes e navegador falhando - sintomas e correções]]: Permissões, aprovações e CDP.
 - [[Erros de modelo, contexto cheio e custo alto]]: models status, /context, /compact e /usage.
 - [[Como pedir ajuda sem vazar segredos]]: Pacote de suporte com mascaramento e revisão.
-- [[FAQ - perguntas frequentes sobre o OpenClaw]]: Respostas curtas com ponteiros para as notas.
+- [[FAQ - OpenClaw]]: Respostas curtas com ponteiros para as notas.
 
 ### Complementos em outras pastas
 
@@ -41,7 +41,7 @@ Este MOC lista todas as notas da pasta **20 - Troubleshooting e FAQ**, cada uma 
 ### Anexos
 
 - [[Glossário#OpenClaw]]: termos do vault.
-- [[Cheatsheets]]: comandos por tarefa.
+- [[Cheat Sheet - OpenClaw]]: comandos por tarefa.
 - [[Flashcards - OpenClaw]]: revisão espaçada.
 
 ## Navegação

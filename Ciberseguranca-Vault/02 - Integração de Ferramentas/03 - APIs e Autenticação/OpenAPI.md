@@ -106,5 +106,3 @@ components:
 - [[GraphQL e gRPC]]
 - [[OWASP Top 10 - Integração]]
 - [[MOC - APIs e Autenticação]]
-
-#seguranca/api/openapi #seguranca/desenvolvimento/contratos

@@ -1,4 +1,5 @@
 ---
+titulo: "Gerenciamento de segredos"
 tags:
   - docker
   - seguranca
@@ -67,3 +68,5 @@ Audite um repositório seu com `gitleaks` e uma imagem com `trufflehog`. Para ca
 - [[Secrets e configs do Swarm]]
 - [[Princípio do menor privilégio - Docker]]
 - [[MOC - Segurança]]
+- [[Gestão de Segredos]] — mesmo assunto, visão de Cibersegurança
+- [[Gerenciamento de Segredos e Credenciais]] — mesmo assunto, visão de Sandbox

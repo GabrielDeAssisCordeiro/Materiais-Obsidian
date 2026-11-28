@@ -1,4 +1,5 @@
 ---
+titulo: "Assinatura de imagens com Cosign e Content Trust"
 tags:
   - docker
   - seguranca

@@ -79,4 +79,4 @@ def tratar_bucket_publico(bucket, excecoes):
 > 4. Como tratar exceções de forma segura?
 
 ## Links relacionados
-[[Infrastructure as Code]], [[Compliance as Code]], [[Políticas como Código com OPA]], [[Auditoria Contínua]], [[Framework CIS Controls]].
+[[Infrastructure as Code]], [[Compliance as Code]], [[Políticas como Código com OPA]], [[Auditoria Contínua]], [[CIS Controls]].

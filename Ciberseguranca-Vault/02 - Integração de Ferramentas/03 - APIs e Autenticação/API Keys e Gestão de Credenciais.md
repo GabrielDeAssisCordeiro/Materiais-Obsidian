@@ -99,5 +99,3 @@ log.info("Chave carregada: %s", mascarar(carregar_chave()))
 - [[mTLS]]
 - [[OWASP ASVS]]
 - [[MOC - APIs e Autenticação]]
-
-#seguranca/api/credenciais #seguranca/segredos

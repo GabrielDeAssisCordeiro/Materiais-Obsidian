@@ -1,4 +1,5 @@
 ---
+titulo: "Sincronizar com iCloud"
 tags: [sync]
 aliases: [iCloud, Sincronizar pelo iCloud]
 tipo: guia

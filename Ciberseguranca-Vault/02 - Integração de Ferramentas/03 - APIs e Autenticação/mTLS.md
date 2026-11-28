@@ -100,5 +100,3 @@ openssl req -x509 -newkey rsa:2048 -nodes -keyout cliente.key \
 - [[GraphQL e gRPC]]
 - [[Modelo CIA e Princípios de Segurança]]
 - [[MOC - APIs e Autenticação]]
-
-#seguranca/api/mtls #seguranca/autenticacao/tls

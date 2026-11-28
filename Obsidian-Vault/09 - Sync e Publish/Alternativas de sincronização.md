@@ -1,4 +1,5 @@
 ---
+titulo: "Alternativas de sincronização"
 tags: [sync]
 aliases: [Outras formas de sincronizar, Dropbox, OneDrive, Quartz]
 tipo: guia

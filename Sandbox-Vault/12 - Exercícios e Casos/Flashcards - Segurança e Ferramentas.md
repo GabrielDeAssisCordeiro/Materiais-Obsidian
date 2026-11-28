@@ -1,8 +1,9 @@
 ---
+titulo: "Flashcards - Segurança e Ferramentas"
 tags:
   - exercicios
 aliases: []
-tipo: flashcards
+tipo: revisao
 nivel: intermediario
 criado: 2026-10-24
 relacionados:

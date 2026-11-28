@@ -1,4 +1,5 @@
 ---
+titulo: "Sandbox de Rede"
 tags:
   - tipos
 aliases:

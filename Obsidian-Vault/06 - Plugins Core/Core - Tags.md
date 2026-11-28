@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Tags"
 tags: [plugins-core, core]
 aliases: [Tag pane, Painel de tags]
 tipo: plugin-core

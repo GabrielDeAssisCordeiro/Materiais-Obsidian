@@ -1,4 +1,5 @@
 ---
+titulo: "GitOps introdução"
 tags:
   - docker
   - cicd

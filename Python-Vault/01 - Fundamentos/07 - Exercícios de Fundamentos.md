@@ -1,6 +1,7 @@
 ---
 titulo: "Exercícios de Fundamentos"
 tags: [python, basico, exercicios, pratica]
+tipo: exercicio
 nivel: iniciante
 criado: 2026-10-05
 modulo: "01 - Fundamentos"
@@ -303,5 +304,3 @@ Exercícios progressivos para fixar o **Módulo 01**. Tente resolver **sozinho(a
 ➡️ [[02 - Controle de Fluxo e Estruturas de Dados/01 - if elif else e match case|Módulo 02: Controle de Fluxo e Estruturas de Dados]]
 
 ⬅️ [[01 - Fundamentos/06 - Comentários e Boas Práticas|Comentários e Boas Práticas]] · ⬆️ [[Índice - Python|Índice]]
-
-#python #basico #exercicios #pratica #fundamentos

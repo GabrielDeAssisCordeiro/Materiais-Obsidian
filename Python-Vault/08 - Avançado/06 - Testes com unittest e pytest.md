@@ -1,6 +1,7 @@
 ---
 titulo: "Testes: unittest e pytest"
 tags: [python, avancado, ferramentas-python]
+tipo: conceito
 nivel: avancado
 criado: 2026-10-09
 modulo: "08 - Avançado"
@@ -320,5 +321,3 @@ pytest --cov=meu_pacote --cov-report=html
 ---
 
 ⬅️ [[08 - Avançado/05 - Performance e Profiling|Performance e Profiling]] | ➡️ [[08 - Avançado/07 - Packaging e Distribuição|Packaging e Distribuição]]
-
-#python #avancado #testes #unittest #pytest #tdd #mock

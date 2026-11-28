@@ -1,4 +1,5 @@
 ---
+titulo: "Web viewer"
 tags: [funcoes]
 aliases: [Navegador integrado, Visualizador web]
 tipo: funcao

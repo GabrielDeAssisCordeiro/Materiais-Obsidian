@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Referência - Docker"
 tags:
   - docker
   - moc
@@ -15,7 +16,7 @@ relacionados:
 Material de consulta rápida: glossário, cheat sheets, tabela de erros comuns, FAQ, antipadrões, comparativos e flashcards.
 
 > [!tip] Como usar
-> Mantenha o [[Cheat sheet de comandos Docker]] e o [[Erros comuns e soluções]] à mão enquanto estuda e pratica. Revise os [[Flashcards de Docker]] semanalmente.
+> Mantenha o [[Cheat Sheet - comandos Docker]] e o [[Erros comuns e soluções]] à mão enquanto estuda e pratica. Revise os [[Flashcards - Docker]] semanalmente.
 
 > [!info] Navegação
 > Volte para [[Home - Docker]] a qualquer momento.
@@ -23,18 +24,18 @@ Material de consulta rápida: glossário, cheat sheets, tabela de erros comuns, 
 ## Notas desta seção
 
 - [[Glossário#Docker]] — Termos essenciais com links
-- [[Cheat sheet de comandos Docker]] — Containers, imagens, buildx e diagnóstico
-- [[Cheat sheet de Dockerfile]] — Instruções, esqueleto e lembretes
-- [[Cheat sheet de Docker Compose]] — Comandos, modelo completo e interpolação
-- [[Cheat sheet de redes Docker]] — Comandos, drivers, regras de ouro e diagnóstico
-- [[Cheat sheet de volumes Docker]] — Comandos, tipos e backup
-- [[Cheat sheet de limpeza Docker]] — prune por tipo e níveis de risco
+- [[Cheat Sheet - comandos Docker]] — Containers, imagens, buildx e diagnóstico
+- [[Cheat Sheet - Dockerfile]] — Instruções, esqueleto e lembretes
+- [[Cheat Sheet - Docker Compose]] — Comandos, modelo completo e interpolação
+- [[Cheat Sheet - redes Docker]] — Comandos, drivers, regras de ouro e diagnóstico
+- [[Cheat Sheet - volumes Docker]] — Comandos, tipos e backup
+- [[Cheat Sheet - limpeza Docker]] — prune por tipo e níveis de risco
 - [[Erros comuns e soluções]] — Tabela de mensagens de erro, causas e correções
-- [[FAQ Docker]] — Perguntas frequentes com links
+- [[FAQ - Docker]] — Perguntas frequentes com links
 - [[Antipadrões Docker]] — O que não fazer, por quê e a correção
 - [[Docker vs Podman]] — Tabela comparativa e quando escolher
 - [[Comparativos rápidos]] — Hub dos comparativos mais cobrados
-- [[Flashcards de Docker]] — Cartões pergunta::resposta para revisão
+- [[Flashcards - Docker]] — Cartões pergunta::resposta para revisão
 
 ## Veja também
 

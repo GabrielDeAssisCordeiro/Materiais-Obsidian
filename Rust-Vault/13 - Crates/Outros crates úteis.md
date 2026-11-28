@@ -1,4 +1,5 @@
 ---
+titulo: "Outros crates úteis"
 tags: [rust, crates, referencia]
 aliases: ["crates populares", "ecossistema Rust"]
 tipo: referencia

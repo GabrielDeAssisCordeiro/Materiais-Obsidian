@@ -12,7 +12,7 @@ criado: 2026-10-26
 relacionados:
   - "[[Políticas como Código - OPA e Rego]]"
   - "[[Ferramentas de Postura e Proteção - CSPM WAF Scanners e Segredos]]"
-  - "[[Security Gates e Shift-Left]]"
+  - "[[Shift Left]]"
 ---
 
 # IaC Scanning - Checkov e tfsec
@@ -105,8 +105,6 @@ trivy config --severity HIGH,CRITICAL --exit-code 1 infra/
 
 - [[Políticas como Código - OPA e Rego]]
 - [[Ferramentas de Postura e Proteção - CSPM WAF Scanners e Segredos]]
-- [[Security Gates e Shift-Left]]
+- [[Shift Left]]
 - [[SBOM - CycloneDX e SPDX]]
 - [[MOC - DevSecOps e CI-CD]]
-
-#seguranca/devsecops/iac #seguranca/nuvem/iac-scanning

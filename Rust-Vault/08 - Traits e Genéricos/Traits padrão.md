@@ -1,4 +1,5 @@
 ---
+titulo: "Traits padrão"
 tags: [rust, traits, std]
 aliases: ["Debug", "Display", "PartialEq", "Eq", "PartialOrd", "Ord", "Hash"]
 tipo: referencia

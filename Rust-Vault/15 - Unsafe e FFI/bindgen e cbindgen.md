@@ -1,4 +1,5 @@
 ---
+titulo: "bindgen e cbindgen"
 tags: [rust, unsafe, ffi, crates]
 aliases: ["bindgen", "cbindgen", "gerar bindings"]
 tipo: ferramenta

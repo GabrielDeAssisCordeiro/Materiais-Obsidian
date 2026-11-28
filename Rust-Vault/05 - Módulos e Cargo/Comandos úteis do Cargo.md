@@ -1,4 +1,5 @@
 ---
+titulo: "Comandos úteis do Cargo"
 tags: [rust, cargo, ferramentas]
 aliases: ["cargo add", "cargo update", "cargo tree", "cargo audit", "cargo deny", "cargo expand"]
 tipo: referencia

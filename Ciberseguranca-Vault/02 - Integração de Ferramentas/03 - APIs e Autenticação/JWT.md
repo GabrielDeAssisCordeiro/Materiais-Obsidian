@@ -94,5 +94,3 @@ def validar(token: str, chave_publica: str) -> dict:
 - [[API Keys e Gestão de Credenciais]]
 - [[mTLS]]
 - [[MOC - APIs e Autenticação]]
-
-#seguranca/api/jwt #seguranca/autenticacao/tokens

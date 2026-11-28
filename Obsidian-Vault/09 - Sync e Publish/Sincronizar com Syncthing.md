@@ -1,4 +1,5 @@
 ---
+titulo: "Sincronizar com Syncthing"
 tags: [sync]
 aliases: [Syncthing, Sincronização P2P]
 tipo: guia

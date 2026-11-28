@@ -1,4 +1,5 @@
 ---
+titulo: "Armadilhas do async"
 tags: [rust, async, erros, boas-praticas]
 aliases: ["async pitfalls", "bloqueio no runtime", "Mutex através de await", "cancel safety"]
 tipo: referencia

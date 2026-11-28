@@ -1,4 +1,5 @@
 ---
+titulo: "Infraestrutura como Código"
 tags:
   - devops
   - dev
@@ -74,3 +75,4 @@ Crie e destrua dois workspaces e observe que os containers não colidem.
 - [[Preview Environments]]
 - [[Ambientes de Staging e Promoção]]
 - [[MOC - Dev e DevOps]]
+- [[Infrastructure as Code]] — mesmo assunto, visão de Cibersegurança

@@ -1,4 +1,5 @@
 ---
+titulo: "Graph view"
 tags: [funcoes]
 aliases: [Grafo, Visão de grafo, Graph]
 tipo: funcao

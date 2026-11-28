@@ -1,4 +1,5 @@
 ---
+titulo: "Operador de interrogação"
 tags: [rust, erros, result]
 aliases: ["?", "operador ?", "propagação de erros", "try operator"]
 tipo: conceito

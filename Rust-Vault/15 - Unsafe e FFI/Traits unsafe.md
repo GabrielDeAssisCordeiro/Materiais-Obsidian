@@ -1,4 +1,5 @@
 ---
+titulo: "Traits unsafe"
 tags: [rust, unsafe, traits]
 aliases: ["unsafe trait", "unsafe impl"]
 tipo: conceito

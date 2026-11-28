@@ -63,7 +63,7 @@ endif()
 ## Veja também
 
 - [[Valgrind]]
-- [[Depuração com GDB LLDB e Visual Studio]]
+- [[Depuração com GDB, LLDB e Visual Studio]]
 - [[Comportamento Indefinido e Não Especificado]]
 - [[Fuzzing]]
 - [[Vazamentos e Dangling Pointers]]

@@ -1,4 +1,5 @@
 ---
+titulo: "Configurações de Plugins core"
 tags: [configuracoes, plugins-core]
 aliases: [Settings Core plugins, Ativar plugins nativos]
 tipo: referencia

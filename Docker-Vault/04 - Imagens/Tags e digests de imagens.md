@@ -1,4 +1,5 @@
 ---
+titulo: "Tags e digests de imagens"
 tags:
   - docker
   - imagens

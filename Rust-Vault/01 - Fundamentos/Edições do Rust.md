@@ -1,4 +1,5 @@
 ---
+titulo: "Edições do Rust"
 tags: [rust, fundamentos]
 aliases: ["Edition 2024", "Edição 2021", "editions"]
 tipo: conceito

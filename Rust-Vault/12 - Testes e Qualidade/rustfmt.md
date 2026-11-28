@@ -1,4 +1,5 @@
 ---
+titulo: "rustfmt"
 tags: [rust, qualidade, formatacao]
 aliases: ["rustfmt", "cargo fmt", "rustfmt.toml"]
 tipo: ferramenta

@@ -1,4 +1,5 @@
 ---
+titulo: "Índice - Rust"
 tags: [rust, inicio, indice]
 aliases: []
 tipo: indice
@@ -300,25 +301,25 @@ Todas as notas do material, por pasta e em ordem alfabética. Para navegar por t
 
 [[MOC - Projetos - Rust]]
 
-- [[Projeto 1 - Jogo de adivinhação]]
-- [[Projeto 2 - CLI de tarefas]]
-- [[Projeto 3 - Minigrep]]
-- [[Projeto 4 - Calculadora com parser]]
-- [[Projeto 5 - Servidor HTTP com thread pool]]
-- [[Projeto 6 - API REST com banco de dados]]
-- [[Projeto 7 - Chat assíncrono com Tokio]]
-- [[Projeto 8 - Interpretador simples]]
+- [[Projeto 01 - Jogo de adivinhação]]
+- [[Projeto 02 - CLI de tarefas]]
+- [[Projeto 03 - Minigrep]]
+- [[Projeto 04 - Calculadora com parser]]
+- [[Projeto 05 - Servidor HTTP com thread pool]]
+- [[Projeto 06 - API REST com banco de dados]]
+- [[Projeto 07 - Chat assíncrono com Tokio]]
+- [[Projeto 08 - Interpretador simples]]
 
 ### 19 - Referência
 
 [[MOC - Referência - Rust]]
 
 - [[Glossário#Rust]]
-- [[Cheat sheet de sintaxe]]
-- [[Cheat sheet de ownership]]
-- [[Cheat sheet de traits]]
-- [[Cheat sheet de iteradores]]
-- [[Cheat sheet de Cargo]]
+- [[Cheat Sheet - sintaxe]]
+- [[Cheat Sheet - ownership]]
+- [[Cheat Sheet - traits]]
+- [[Cheat Sheet - iteradores]]
+- [[Cheat Sheet - Cargo]]
 - [[Tabela de erros do compilador]]
 - [[Erros comuns de iniciantes]]
 - [[FAQ - Rust]]
@@ -335,15 +336,15 @@ Todas as notas do material, por pasta e em ordem alfabética. Para navegar por t
 - [[Exercícios de coleções e iteradores]]
 - [[Exercícios de erros, traits e genéricos]]
 - [[Exercícios de concorrência]]
-- [[Flashcards de fundamentos e ownership]]
-- [[Flashcards de traits, erros e concorrência]]
-- [[Flashcards de Cargo, async e avançado]]
+- [[Flashcards - fundamentos e ownership]]
+- [[Flashcards - traits, erros e concorrência]]
+- [[Flashcards - Cargo, async e avançado]]
 
-### 21 - Checklists e Roteiros
+### 21 - Material de Apoio
 
-[[MOC - Checklists e Roteiros]]
+[[MOC - Material de Apoio - Rust]]
 
-- [[Roteiro por semanas]]
+- [[Roteiro de Estudo - Rust]]
 - [[Checklist de progresso]]
 - [[Checklist de revisão de código]]
 - [[Checklist para publicar um crate]]
@@ -353,11 +354,11 @@ Todas as notas do material, por pasta e em ordem alfabética. Para navegar por t
 
 [[MOC - Templates]]
 
-- [[Template de nota de conceito]]
-- [[Template de exercício]]
-- [[Template de projeto]]
-- [[Template de flashcards]]
-- [[Template de revisão semanal]]
+- [[Template - nota de conceito - Rust]]
+- [[Template - exercício - Rust]]
+- [[Template - projeto - Rust]]
+- [[Template - flashcards]]
+- [[Template - revisão semanal]]
 
 ### 00 - Início
 
@@ -369,13 +370,13 @@ Todas as notas do material, por pasta e em ordem alfabética. Para navegar por t
 
 **B** — [[Backend web com Rust]] · [[Benchmarks com criterion]] · [[bevy]] · [[BinaryHeap]] · [[bindgen e cbindgen]] · [[Blockchain com Rust]] · [[Boas práticas de tratamento de erros]] · [[Borrowing e referências]] · [[Box]] · [[Box dyn Error]] · [[BTreeMap]] · [[build.rs]] · [[Builder]]
 
-**C** — [[Canais assíncronos]] · [[Canais mpsc]] · [[Cargo básico]] · [[cargo doc]] · [[cargo test]] · [[Cargo.toml e dependências]] · [[Casos de uso do Rust]] · [[Cell e RefCell]] · [[Cheat sheet de Cargo]] · [[Cheat sheet de iteradores]] · [[Cheat sheet de ownership]] · [[Cheat sheet de sintaxe]] · [[Cheat sheet de traits]] · [[Checklist de novo projeto]] · [[Checklist de progresso]] · [[Checklist de revisão de código]] · [[Checklist para publicar um crate]] · [[chrono e time]] · [[CI com GitHub Actions]] · [[Ciência de dados com Rust]] · [[clap]] · [[CLI com Rust]] · [[Clippy]] · [[Closures]] · [[Cobertura de testes]] · [[Comandos úteis do Cargo]] · [[Combinadores de Option e Result]] · [[Comentários e doc comments]] · [[Conceitos equivalentes em outras linguagens]] · [[Concorrência sem medo]] · [[Condvar e Barrier]] · [[Const generics]] · [[Constantes e statics]] · [[Consumidores de iterador]] · [[Conversão de erros com From]] · [[Conversão entre tipos]] · [[Crossbeam]] · [[cxx e PyO3]]
+**C** — [[Canais assíncronos]] · [[Canais mpsc]] · [[Cargo básico]] · [[cargo doc]] · [[cargo test]] · [[Cargo.toml e dependências]] · [[Casos de uso do Rust]] · [[Cell e RefCell]] · [[Cheat Sheet - Cargo]] · [[Cheat Sheet - iteradores]] · [[Cheat Sheet - ownership]] · [[Cheat Sheet - sintaxe]] · [[Cheat Sheet - traits]] · [[Checklist de novo projeto]] · [[Checklist de progresso]] · [[Checklist de revisão de código]] · [[Checklist para publicar um crate]] · [[chrono e time]] · [[CI com GitHub Actions]] · [[Ciência de dados com Rust]] · [[clap]] · [[CLI com Rust]] · [[Clippy]] · [[Closures]] · [[Cobertura de testes]] · [[Comandos úteis do Cargo]] · [[Combinadores de Option e Result]] · [[Comentários e doc comments]] · [[Conceitos equivalentes em outras linguagens]] · [[Concorrência sem medo]] · [[Condvar e Barrier]] · [[Const generics]] · [[Constantes e statics]] · [[Consumidores de iterador]] · [[Conversão de erros com From]] · [[Conversão entre tipos]] · [[Crossbeam]] · [[cxx e PyO3]]
 
 **D** — [[Data races]] · [[Debug vs release]] · [[Default]] · [[Deref e AsRef]] · [[derive]] · [[Desestruturação]] · [[Doc tests]] · [[Drop e RAII]]
 
 **E** — [[Editores e rust-analyzer]] · [[Edições do Rust]] · [[Elisão de lifetimes]] · [[Embarcados e no_std]] · [[Entrada e saída no console]] · [[Enums]] · [[Erros comuns de iniciantes]] · [[Erros comuns do borrow checker]] · [[Erros customizados]] · [[Escolhendo e avaliando crates]] · [[Escolhendo ponteiro inteligente]] · [[Escolhendo uma coleção]] · [[Estrutura de projetos binário e biblioteca]] · [[Estruturas aninhadas e modelagem]] · [[Executores e runtimes]] · [[Exercícios de coleções e iteradores]] · [[Exercícios de concorrência]] · [[Exercícios de erros, traits e genéricos]] · [[Exercícios de fundamentos]] · [[Exercícios de ownership]] · [[Exercícios de tipos e pattern matching]] · [[Expressões vs instruções]]
 
-**F** — [[FAQ - Rust]] · [[Features de Cargo]] · [[FFI com C e C++]] · [[Filosofia do Rust]] · [[Flashcards de Cargo, async e avançado]] · [[Flashcards de fundamentos e ownership]] · [[Flashcards de traits, erros e concorrência]] · [[Fn, FnMut e FnOnce]] · [[Formatação com println]] · [[From e Into]] · [[Funções]] · [[Future e Poll]]
+**F** — [[FAQ - Rust]] · [[Features de Cargo]] · [[FFI com C e C++]] · [[Filosofia do Rust]] · [[Flashcards - Cargo, async e avançado]] · [[Flashcards - fundamentos e ownership]] · [[Flashcards - traits, erros e concorrência]] · [[Fn, FnMut e FnOnce]] · [[Formatação com println]] · [[From e Into]] · [[Funções]] · [[Future e Poll]]
 
 **G** — [[GATs]] · [[Genéricos]] · [[Glossário#Rust]]
 
@@ -393,15 +394,15 @@ Todas as notas do material, por pasta e em ordem alfabética. Para navegar por t
 
 **O** — [[O que é Rust]] · [[Object safety]] · [[Operador de interrogação]] · [[Operadores]] · [[Option e Result]] · [[Ordenação e busca]] · [[Orphan rule]] · [[Otimização de desempenho]] · [[Outros crates úteis]] · [[Overflow aritmético]] · [[Ownership e regras]]
 
-**P** — [[Packages, crates e módulos]] · [[Panic]] · [[Pattern matching avançado]] · [[Perfilamento]] · [[PhantomData]] · [[Pin]] · [[Pipeline de compilação]] · [[Primeiro programa Hello World]] · [[Projeto 1 - Jogo de adivinhação]] · [[Projeto 2 - CLI de tarefas]] · [[Projeto 3 - Minigrep]] · [[Projeto 4 - Calculadora com parser]] · [[Projeto 5 - Servidor HTTP com thread pool]] · [[Projeto 6 - API REST com banco de dados]] · [[Projeto 7 - Chat assíncrono com Tokio]] · [[Projeto 8 - Interpretador simples]] · [[Property-based testing com proptest]] · [[Publicar no crates.io]]
+**P** — [[Packages, crates e módulos]] · [[Panic]] · [[Pattern matching avançado]] · [[Perfilamento]] · [[PhantomData]] · [[Pin]] · [[Pipeline de compilação]] · [[Primeiro programa Hello World]] · [[Projeto 01 - Jogo de adivinhação]] · [[Projeto 02 - CLI de tarefas]] · [[Projeto 03 - Minigrep]] · [[Projeto 04 - Calculadora com parser]] · [[Projeto 05 - Servidor HTTP com thread pool]] · [[Projeto 06 - API REST com banco de dados]] · [[Projeto 07 - Chat assíncrono com Tokio]] · [[Projeto 08 - Interpretador simples]] · [[Property-based testing com proptest]] · [[Publicar no crates.io]]
 
 **Q** — [[Quando usar e evitar macros]]
 
-**R** — [[rand]] · [[Ranges]] · [[ratatui]] · [[Raw pointers]] · [[Rayon]] · [[Rc]] · [[Re-exports com pub use]] · [[regex]] · [[Regras do borrow checker]] · [[Release profile LTO e codegen]] · [[reqwest]] · [[Roteiro por semanas]] · [[Rust API Guidelines]] · [[Rust vs C, C++, Go, Python e Java]] · [[rustfmt]]
+**R** — [[rand]] · [[Ranges]] · [[ratatui]] · [[Raw pointers]] · [[Rayon]] · [[Rc]] · [[Re-exports com pub use]] · [[regex]] · [[Regras do borrow checker]] · [[Release profile LTO e codegen]] · [[reqwest]] · [[Roteiro de Estudo - Rust]] · [[Rust API Guidelines]] · [[Rust vs C, C++, Go, Python e Java]] · [[rustfmt]]
 
 **S** — [[Send e Sync]] · [[serde e serde_json]] · [[Shadowing]] · [[SIMD e vetorização]] · [[Sistemas operacionais em Rust]] · [[Slices]] · [[Sobrecarga de operadores]] · [[sqlx e diesel]] · [[Stack, heap e layout de memória]] · [[Streams]] · [[Strings String vs str]] · [[Structs]] · [[Structs tupla e unit]] · [[Supertraits]] · [[syn e quote]]
 
-**T** — [[Tabela de erros do compilador]] · [[Targets e cross-compilation]] · [[tauri]] · [[Template de exercício]] · [[Template de flashcards]] · [[Template de nota de conceito]] · [[Template de projeto]] · [[Template de revisão semanal]] · [[Testes de integração]] · [[Testes unitários]] · [[thiserror e anyhow]] · [[Threads]] · [[Tipos associados]] · [[Tipos escalares]] · [[Tokio]] · [[Toolchains stable beta nightly]] · [[tracing]] · [[Trait bounds e where]] · [[Traits]] · [[Traits avançadas]] · [[Traits padrão]] · [[Traits unsafe]] · [[Trilha de aprendizado - Rust]] · [[Tuplas]] · [[Typestate]]
+**T** — [[Tabela de erros do compilador]] · [[Targets e cross-compilation]] · [[tauri]] · [[Template - exercício - Rust]] · [[Template - flashcards]] · [[Template - nota de conceito - Rust]] · [[Template - projeto - Rust]] · [[Template - revisão semanal]] · [[Testes de integração]] · [[Testes unitários]] · [[thiserror e anyhow]] · [[Threads]] · [[Tipos associados]] · [[Tipos escalares]] · [[Tokio]] · [[Toolchains stable beta nightly]] · [[tracing]] · [[Trait bounds e where]] · [[Traits]] · [[Traits avançadas]] · [[Traits padrão]] · [[Traits unsafe]] · [[Trilha de aprendizado - Rust]] · [[Tuplas]] · [[Typestate]]
 
 **U** — [[Unsafe Rust]] · [[use e caminhos]]
 

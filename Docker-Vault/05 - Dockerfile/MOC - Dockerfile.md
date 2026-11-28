@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Dockerfile"
 tags:
   - docker
   - moc
@@ -33,7 +34,7 @@ Todas as instruções do Dockerfile, cache de camadas, `.dockerignore`, multi-st
 - [[Instruções WORKDIR e USER]] — Diretório de trabalho e usuário não-root
 - [[Instruções EXPOSE e VOLUME]] — Documentar portas e declarar volumes
 - [[Instrução HEALTHCHECK]] — Healthcheck embutido na imagem
-- [[Instruções LABEL, SHELL, STOPSIGNAL e ONBUILD]] — Metadados, shell, sinal de parada e gatilhos
+- [[Instruções LABEL SHELL STOPSIGNAL e ONBUILD]] — Metadados, shell, sinal de parada e gatilhos
 - [[Arquivo .dockerignore]] — Reduzir o contexto e evitar vazamentos
 - [[Cache de camadas e ordem das instruções]] — Estratégia de ordenação para aproveitar o cache
 - [[Multi-stage builds]] — Estágios de build e execução (diagrama)

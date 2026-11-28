@@ -14,7 +14,7 @@ relacionados: ["[[Trilha de aprendizado - Cpp]]", "[[Índice - Cpp]]"]
 Vault completo sobre **C++ moderno** (C++11 a C++23, com notas sobre C++26), em português do Brasil: teoria, exemplos compiláveis, exercícios com gabarito, projetos e referência.
 
 > [!info] Comece aqui
-> 1. Siga a [[Trilha de aprendizado - Cpp]] com o [[Roteiro Semanal]] (16 semanas).
+> 1. Siga a [[Trilha de aprendizado - Cpp]] com o [[Roteiro de Estudo - Cpp]] (16 semanas).
 > 2. Consulte o [[Índice - Cpp]] para achar qualquer nota.
 
 ## Seções
@@ -39,7 +39,7 @@ Vault completo sobre **C++ moderno** (C++11 a C++23, com notas sobre C++26), em 
 - **17 — Projetos:** [[MOC - Projetos - Cpp]]
 - **18 — Referência:** [[MOC - Referência - Cpp]]
 - **19 — Exercícios:** [[MOC - Exercícios - Cpp]]
-- **Checklists e roteiros:** [[MOC - Checklists e Roteiros - Cpp]] (os canvases estão em [[MOC - Anexos]])
+- **Checklists e roteiros:** [[MOC - Material de Apoio - Cpp]] (os canvases estão em [[MOC - Anexos]])
 - **Templates:** modelos de nota na pasta `Templates` da raiz do vault ([[MOC - Templates]])
 
 ## Trilha de estudos
@@ -68,14 +68,14 @@ flowchart LR
 | Especialização | 10, 14, 15, 16 | avançado |
 | Prática | 17, 19 | todos |
 
-Detalhes: [[Trilha de aprendizado - Cpp]] e [[Roteiro Semanal]].
+Detalhes: [[Trilha de aprendizado - Cpp]] e [[Roteiro de Estudo - Cpp]].
 
 ## Atalhos
 
 | Preciso de... | Vá para |
 |---|---|
 | Um termo desconhecido | [[Glossário#C++]] |
-| Sintaxe rápida | [[Cheat Sheet de Sintaxe - Cpp]] · [[Cheat Sheet da STL]] · [[Cheat Sheet de Templates]] |
+| Sintaxe rápida | [[Cheat Sheet - Sintaxe - Cpp]] · [[Cheat Sheet - STL]] · [[Cheat Sheet - Templates]] |
 | Entender um erro de build | [[Tabela de Erros de Compilador e Linker]] |
 | Evitar bugs clássicos | [[Erros Comuns de Iniciantes - Cpp]] · [[Catálogo de Armadilhas e UB]] |
 | Praticar | [[MOC - Exercícios - Cpp]] · [[Flashcards - Cpp]] |
@@ -101,4 +101,4 @@ Todas as notas de A a Z em [[Índice - Cpp]].
 
 - [[Trilha de aprendizado - Cpp]]
 - [[Índice - Cpp]]
-- [[MOC - Checklists e Roteiros - Cpp]]
+- [[MOC - Material de Apoio - Cpp]]

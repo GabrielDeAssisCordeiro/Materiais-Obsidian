@@ -3,7 +3,10 @@ titulo: "Injeção Direta"
 tags:
   - ai-security
   - prompt-injection
+tipo: conceito
 nivel: "intermediario"
+relacionados:
+  - "[[Injeção Indireta]]"
 ---
 
 # Injeção Direta

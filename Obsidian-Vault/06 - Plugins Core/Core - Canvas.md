@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Canvas"
 tags: [plugins-core, core]
 aliases: []
 tipo: plugin-core

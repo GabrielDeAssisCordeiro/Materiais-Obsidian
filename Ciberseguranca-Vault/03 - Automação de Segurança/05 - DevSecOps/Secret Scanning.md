@@ -89,4 +89,4 @@ A opção `--redact` evita que o valor do segredo apareça nos logs do pipeline.
 > 4. Qual o primeiro passo ao encontrar um segredo exposto?
 
 ## Links relacionados
-[[SAST]], [[Lab - Rotação de Credenciais]], [[Infrastructure as Code]], [[Trilha de Auditoria]].
+[[SAST]], [[Laboratório 04 - Rotação de Credenciais]], [[Infrastructure as Code]], [[Trilha de Auditoria]].

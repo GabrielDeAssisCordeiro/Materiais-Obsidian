@@ -1,4 +1,5 @@
 ---
+titulo: "Exercícios de Observabilidade, CI-CD e Produção"
 tags:
   - docker
   - exercicios

@@ -1,4 +1,5 @@
 ---
+titulo: "Crossbeam"
 tags: [rust, concorrencia, crates]
 aliases: ["crossbeam", "crossbeam-channel", "ArrayQueue"]
 tipo: ferramenta

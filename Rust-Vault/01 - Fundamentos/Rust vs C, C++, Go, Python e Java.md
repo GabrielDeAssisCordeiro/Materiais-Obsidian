@@ -1,4 +1,5 @@
 ---
+titulo: "Rust vs C, C++, Go, Python e Java"
 tags: [rust, fundamentos, comparacao]
 aliases: []
 tipo: comparacao

@@ -4,7 +4,10 @@ tags:
   - ai-security
   - red-teaming
   - escopo
+tipo: conceito
 nivel: "intermediario"
+relacionados:
+  - "[[Métricas e Critérios de Sucesso]]"
 ---
 
 # Planejamento de Avaliações

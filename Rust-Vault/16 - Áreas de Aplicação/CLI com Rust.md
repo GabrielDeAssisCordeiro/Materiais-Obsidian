@@ -1,4 +1,5 @@
 ---
+titulo: "CLI com Rust"
 tags: [rust, areas, cli]
 aliases: ["argumentos", "std::env::args", "exit code"]
 tipo: pratica

@@ -1,4 +1,5 @@
 ---
+titulo: "Fluxo de diário"
 tags: [fluxos, diario]
 aliases: [Diário, Journaling, Revisão semanal]
 tipo: fluxo

@@ -1,4 +1,5 @@
 ---
+titulo: "Async e await"
 tags: [rust, async]
 aliases: ["async/await", "async fn", "programação assíncrona"]
 tipo: conceito

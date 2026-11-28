@@ -1,6 +1,7 @@
 ---
 titulo: "Arquivos: Texto, CSV e JSON"
 tags: [python, intermediario, arquivos, csv, json, pathlib]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "05 - Tratamento de Erros e Arquivos"
@@ -289,7 +290,7 @@ with open("saida2.csv", "w", newline="", encoding="utf-8") as f:
 Para abrir no Excel com acentos corretos, grave com `encoding="utf-8-sig"`.
 
 > [!tip] Muitos dados? Considere o **pandas**
-> `pd.read_csv("vendas.csv")` lê, tipa e analisa colunas com uma linha. Veja o [[09 - Projetos Práticos/Projeto 03 - Análise de Dados com CSV|Projeto 03]].
+> `pd.read_csv("vendas.csv")` lê, tipa e analisa colunas com uma linha. Veja o [[09 - Projetos/Projeto 03 - Análise de Dados com CSV|Projeto 03]].
 
 ---
 
@@ -487,7 +488,7 @@ def main():
 if __name__ == "__main__":
     main()
 ```
-Os dados **sobrevivem** entre execuções! Evolua para um banco de dados no [[09 - Projetos Práticos/Projeto 07 - Login com SQLite|Projeto 07]].
+Os dados **sobrevivem** entre execuções! Evolua para um banco de dados no [[09 - Projetos/Projeto 07 - Login com SQLite|Projeto 07]].
 
 ---
 
@@ -575,5 +576,3 @@ Os dados **sobrevivem** entre execuções! Evolua para um banco de dados no [[09
 ---
 
 ⬅️ [[05 - Tratamento de Erros e Arquivos/02 - Exceções Personalizadas|Exceções Personalizadas]] | ➡️ [[05 - Tratamento de Erros e Arquivos/04 - Context Managers com with|Context Managers (`with`)]]
-
-#python #intermediario #arquivos #csv #json #pathlib #encoding

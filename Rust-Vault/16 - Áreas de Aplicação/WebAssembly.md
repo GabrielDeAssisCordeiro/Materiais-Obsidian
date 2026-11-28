@@ -1,4 +1,5 @@
 ---
+titulo: "WebAssembly"
 tags: [rust, areas, web]
 aliases: ["wasm-pack", "wasm32"]
 tipo: conceito

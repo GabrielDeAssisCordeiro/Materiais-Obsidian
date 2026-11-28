@@ -1,4 +1,5 @@
 ---
+titulo: "Raw pointers"
 tags: [rust, unsafe, ponteiros]
 aliases: ["*const T", "*mut T", "ponteiros crus", "NonNull", "Box::into_raw"]
 tipo: conceito

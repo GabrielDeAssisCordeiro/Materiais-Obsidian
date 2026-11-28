@@ -1,4 +1,5 @@
 ---
+titulo: "Erros comuns do borrow checker"
 tags: [rust, ownership, erros]
 aliases: ["Erros do compilador sobre ownership", "E0499", "E0502", "E0505"]
 tipo: referencia

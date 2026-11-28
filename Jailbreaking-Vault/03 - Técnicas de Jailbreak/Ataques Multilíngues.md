@@ -4,7 +4,10 @@ tags:
   - ai-security
   - jailbreak
   - tecnica
+tipo: conceito
 nivel: "intermediario"
+relacionados:
+  - "[[Jailbreak Multiturno]]"
 ---
 
 # Ataques Multilíngues

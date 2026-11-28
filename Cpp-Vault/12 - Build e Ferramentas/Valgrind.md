@@ -59,7 +59,7 @@ valgrind --tool=massif ./prog && ms_print massif.out.*
 
 - [[Sanitizers]]
 - [[Vazamentos e Dangling Pointers]]
-- [[Depuração com GDB LLDB e Visual Studio]]
+- [[Depuração com GDB, LLDB e Visual Studio]]
 - [[Profiling e Benchmarking]]
 
 ## Exercício

@@ -1,4 +1,5 @@
 ---
+titulo: "Configurações de Aparência"
 tags: [configuracoes, aparencia]
 aliases: [Settings Appearance, Appearance]
 tipo: referencia

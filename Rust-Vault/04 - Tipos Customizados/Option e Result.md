@@ -1,4 +1,5 @@
 ---
+titulo: "Option e Result"
 tags: [rust, enums, erros, option, result]
 aliases: ["Option", "Result", "Some", "None", "Ok", "Err"]
 tipo: conceito

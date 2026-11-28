@@ -1,4 +1,5 @@
 ---
+titulo: "Variáveis e mutabilidade"
 tags: [rust, basico, variaveis]
 aliases: ["let", "mut", "imutabilidade"]
 tipo: conceito

@@ -10,8 +10,8 @@ tipo: conceito
 nivel: intermediario
 relacionados:
   - "[[MOC - Vulnerabilidades e Compliance]]"
-  - "[[Framework CIS Controls]]"
-  - "[[Lab - Verificação de Hardening]]"
+  - "[[CIS Controls]]"
+  - "[[Laboratório 03 - Verificação de Hardening]]"
   - "[[Infrastructure as Code]]"
 ---
 
@@ -45,7 +45,7 @@ flowchart LR
 
 ## Exemplo prático
 > [!example] Verificação simples de parâmetros SSH
-> Um script lê a configuração do serviço e compara com os valores esperados, reportando desvios. Veja o laboratório completo em [[Lab - Verificação de Hardening]].
+> Um script lê a configuração do serviço e compara com os valores esperados, reportando desvios. Veja o laboratório completo em [[Laboratório 03 - Verificação de Hardening]].
 
 ```bash
 #!/usr/bin/env bash

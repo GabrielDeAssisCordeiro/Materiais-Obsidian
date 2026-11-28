@@ -96,4 +96,4 @@ def get_com_retry(caminho, tentativas=4):
 > 5. Por que fixar a versão da API?
 
 ## Links relacionados
-[[Webhooks, Filas e Integrações]], [[Infrastructure as Code]], [[Lab - Enriquecimento de IOCs]], [[Enriquecimento de IOCs]].
+[[Webhooks, Filas e Integrações]], [[Infrastructure as Code]], [[Laboratório 02 - Enriquecimento de IOCs]], [[Enriquecimento de IOCs]].

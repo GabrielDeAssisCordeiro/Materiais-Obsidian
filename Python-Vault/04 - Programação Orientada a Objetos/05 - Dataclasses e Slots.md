@@ -1,6 +1,7 @@
 ---
 titulo: "Dataclasses e Slots"
 tags: [python, intermediario, poo]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "04 - Programação Orientada a Objetos"
@@ -40,7 +41,6 @@ class Ponto:
     x: float
     y: float
     z: float = 0.0
-
 
 p = Ponto(1.5, 2.0)
 print(p)                         # Ponto(x=1.5, y=2.0, z=0.0)
@@ -402,7 +402,6 @@ class Produto:
         if self.preco < 0:
             raise ValueError("Preço negativo")
 
-
 @dataclass
 class Inventario:
     itens: dict[str, int] = field(default_factory=dict)
@@ -412,7 +411,6 @@ class Inventario:
 
     def total(self, catalogo: dict[str, Produto]) -> float:
         return sum(catalogo[sku].preco * q for sku, q in self.itens.items())
-
 
 cafe = Produto("CAF-01", "Café 500g", 18.9)
 pao = Produto("PAO-01", "Pão", 1.5)
@@ -493,5 +491,3 @@ print(json.dumps(asdict(cafe), ensure_ascii=False))
 ---
 
 ⬅️ [[04 - Programação Orientada a Objetos/04 - Propriedades e Métodos Mágicos|Propriedades e Métodos Mágicos]] | ➡️ [[04 - Programação Orientada a Objetos/06 - Design Patterns Básicos|Design Patterns Básicos]]
-
-#python #intermediario #poo #dataclasses #slots #imutabilidade

@@ -1,6 +1,7 @@
 ---
 titulo: "json, csv e pickle"
 tags: [python, intermediario, stdlib, json, csv]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "06 - Módulos da Biblioteca Padrão Essenciais"
@@ -248,7 +249,7 @@ with open("saida.csv", "w", newline="", encoding="utf-8-sig") as f:   # BOM p/ a
 > df = pd.read_csv("vendas.csv", sep=";", decimal=",", thousands=".", encoding="utf-8-sig")
 > print(df.groupby("vendedor")["valor"].sum())
 > ```
-> Para ler/escrever e processar, o `csv` basta; para **análise** (filtros, agrupamentos, estatísticas), o pandas é a ferramenta certa ([[09 - Projetos Práticos/Projeto 03 - Análise de Dados com CSV|Projeto 03]]).
+> Para ler/escrever e processar, o `csv` basta; para **análise** (filtros, agrupamentos, estatísticas), o pandas é a ferramenta certa ([[09 - Projetos/Projeto 03 - Análise de Dados com CSV|Projeto 03]]).
 
 ---
 
@@ -336,7 +337,7 @@ class Conexao:
 |-------------|-------------|
 | `json` | Dados simples, interoperabilidade, **segurança** |
 | `shelve` | "Dicionário persistente" em disco (usa pickle por baixo) |
-| `sqlite3` | Dados estruturados, consultas ([[09 - Projetos Práticos/Projeto 07 - Login com SQLite\|Projeto 07]]) |
+| `sqlite3` | Dados estruturados, consultas ([[09 - Projetos/Projeto 07 - Login com SQLite\|Projeto 07]]) |
 | `marshal` | Interno do Python (bytecode); **não** use para dados |
 | `dataclasses.asdict` + JSON | Objetos de dados |
 | `msgpack`, `protobuf`, `parquet` | Desempenho/esquema/grandes volumes (terceiros) |
@@ -520,5 +521,3 @@ Fonte de verdade em **JSON** (seguro e legível); `pickle` só para caches tempo
 ---
 
 ⬅️ [[06 - Módulos da Biblioteca Padrão Essenciais/04 - re Expressões Regulares|re (Expressões Regulares)]] | ➡️ [[06 - Módulos da Biblioteca Padrão Essenciais/06 - concurrent futures e threading|concurrent.futures e threading]]
-
-#python #intermediario #stdlib #json #csv #pickle #serializacao #toml

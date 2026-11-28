@@ -1,4 +1,5 @@
 ---
+titulo: "Move, Copy e Clone"
 tags: [rust, ownership]
 aliases: ["move", "Copy", "Clone"]
 tipo: conceito

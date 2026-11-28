@@ -1,4 +1,5 @@
 ---
+titulo: "match"
 tags: [rust, basico, controle-de-fluxo, pattern-matching]
 aliases: ["pattern matching", "casamento de padrões"]
 tipo: conceito

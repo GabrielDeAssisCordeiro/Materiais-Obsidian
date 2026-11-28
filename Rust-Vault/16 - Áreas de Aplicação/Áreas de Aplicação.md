@@ -1,4 +1,5 @@
 ---
+titulo: "Áreas de Aplicação"
 tags: [rust, areas]
 aliases: ["Onde usar Rust", "domínios de aplicação"]
 tipo: visao-geral

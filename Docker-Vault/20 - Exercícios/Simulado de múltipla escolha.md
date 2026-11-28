@@ -1,4 +1,5 @@
 ---
+titulo: "Simulado de múltipla escolha"
 tags:
   - docker
   - exercicios
@@ -8,7 +9,7 @@ nivel: intermediario
 criado: 2026-10-24
 relacionados:
   - "[[Glossário#Docker]]"
-  - "[[Flashcards de Docker]]"
+  - "[[Flashcards - Docker]]"
   - "[[Livros, cursos e certificações]]"
 ---
 
@@ -107,6 +108,6 @@ Vinte questões no estilo de provas de certificação. Responda e confira o gaba
 ## Veja também
 
 - [[Glossário#Docker]]
-- [[Flashcards de Docker]]
+- [[Flashcards - Docker]]
 - [[Livros, cursos e certificações]]
 - [[MOC - Exercícios - Docker]]

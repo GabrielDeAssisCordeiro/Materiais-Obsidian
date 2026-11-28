@@ -1,4 +1,5 @@
 ---
+titulo: "Exercícios de Containers e Imagens"
 tags:
   - docker
   - exercicios
@@ -13,7 +14,7 @@ relacionados:
   - "[[Comando docker inspect]]"
   - "[[Tags e digests de imagens]]"
   - "[[Limpeza com prune]]"
-  - "[[Cheat sheet de comandos Docker]]"
+  - "[[Cheat Sheet - comandos Docker]]"
 ---
 
 # Exercícios de Containers e Imagens
@@ -83,5 +84,5 @@ Limpeza: `docker rm -f site falha; docker rmi lab/alpine:v1 lab/alpine:estavel`.
 - [[Comando docker inspect]]
 - [[Tags e digests de imagens]]
 - [[Limpeza com prune]]
-- [[Cheat sheet de comandos Docker]]
+- [[Cheat Sheet - comandos Docker]]
 - [[MOC - Exercícios - Docker]]

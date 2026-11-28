@@ -1,10 +1,11 @@
 ---
+titulo: "Exercícios de concorrência"
 tags: [rust, exercicios, concorrencia]
 aliases: []
 tipo: exercicio
 nivel: intermediario
 criado: 2026-10-24
-relacionados: ["[[Threads]]", "[[Canais mpsc]]", "[[Mutex e RwLock]]", "[[Atômicos]]", "[[Exercícios de erros, traits e genéricos]]", "[[Flashcards de fundamentos e ownership]]"]
+relacionados: ["[[Threads]]", "[[Canais mpsc]]", "[[Mutex e RwLock]]", "[[Atômicos]]", "[[Exercícios de erros, traits e genéricos]]", "[[Flashcards - fundamentos e ownership]]"]
 ---
 
 # Exercícios de concorrência
@@ -149,4 +150,4 @@ fn main() {
 - [[Mutex e RwLock]]
 - [[Atômicos]]
 - [[Exercícios de erros, traits e genéricos]]
-- [[Flashcards de fundamentos e ownership]]
+- [[Flashcards - fundamentos e ownership]]

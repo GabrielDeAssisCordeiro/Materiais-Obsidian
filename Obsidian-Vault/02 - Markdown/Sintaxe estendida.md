@@ -1,4 +1,5 @@
 ---
+titulo: "Sintaxe estendida"
 tags: [markdown, sintaxe]
 aliases: [Obsidian Flavored Markdown, Extensões do Obsidian]
 tipo: referencia
@@ -40,7 +41,7 @@ Veja [[Properties]] e [[Sintaxe YAML do frontmatter]].
 
 ## Veja também
 - [[Sintaxe básica]]
-- [[Cheat sheet Markdown]]
+- [[Cheat Sheet - Markdown]]
 
 ## Exercício
 Escreva uma nota que use ao menos 5 recursos da tabela acima.

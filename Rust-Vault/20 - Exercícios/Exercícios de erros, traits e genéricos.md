@@ -1,4 +1,5 @@
 ---
+titulo: "Exercícios de erros, traits e genéricos"
 tags: [rust, exercicios, erros, traits, genericos]
 aliases: ["Exercícios de traits"]
 tipo: exercicio
@@ -17,7 +18,7 @@ relacionados: ["[[Erros customizados]]", "[[Traits]]", "[[Genéricos]]", "[[Sobr
 4. **Operadores e `Display`.** Crie `Matriz2` (2×2 de `i32`) com `Add` e `Display`.
 5. **Tipo genérico.** Implemente `Pilha<T>` com `push`, `pop`, `topo` e `tamanho`.
 
-Notas relacionadas: [[Erros customizados]], [[Conversão de erros com From]], [[Traits]], [[impl Trait e dyn Trait]], [[Genéricos]], [[Sobrecarga de operadores]], [[Cheat sheet de traits]].
+Notas relacionadas: [[Erros customizados]], [[Conversão de erros com From]], [[Traits]], [[impl Trait e dyn Trait]], [[Genéricos]], [[Sobrecarga de operadores]], [[Cheat Sheet - traits]].
 
 ## Gabarito
 

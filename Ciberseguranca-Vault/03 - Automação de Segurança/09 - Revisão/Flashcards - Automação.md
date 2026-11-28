@@ -12,7 +12,7 @@ relacionados:
   - "[[MOC - Revisão - Automação]]"
   - "[[Glossário#Cibersegurança]]"
   - "[[Banco de Exercícios]]"
-  - "[[Template de Flashcard - Automação]]"
+  - "[[Template - Flashcard - Automação]]"
 ---
 
 # Flashcards - Automação
@@ -21,7 +21,7 @@ relacionados:
 Fixar conceitos centrais por recordação ativa e repetição espaçada, usando cartões de uma linha no formato `pergunta::resposta`, compatível com o plugin Spaced Repetition do Obsidian. Mapa: [[MOC - Revisão - Automação]].
 
 ## Conceito
-A recordação ativa (tentar lembrar antes de ver a resposta) e a repetição espaçada (revisar em intervalos crescentes) são as técnicas de estudo com melhor evidência. Cada cartão testa **um fato**. Para criar novos cartões, use o [[Template de Flashcard - Automação]]. Para definições formais, consulte o [[Glossário#Cibersegurança]].
+A recordação ativa (tentar lembrar antes de ver a resposta) e a repetição espaçada (revisar em intervalos crescentes) são as técnicas de estudo com melhor evidência. Cada cartão testa **um fato**. Para criar novos cartões, use o [[Template - Flashcard - Automação]]. Para definições formais, consulte o [[Glossário#Cibersegurança]].
 
 Para ativar, instale o plugin Spaced Repetition e adicione a tag `#flashcards` às notas desejadas; este arquivo já a possui.
 
@@ -112,7 +112,7 @@ Pseudonimização equivale a anonimização?::Não; o dado continua pessoal se a
 - Faça sessões curtas e diárias em vez de maratonas.
 - Escreva seus próprios cartões a partir das perguntas "Para revisar" de cada nota.
 - Reformule cartões que você acerta sem pensar, tornando-os mais exigentes.
-- Combine com o [[Roteiro de Estudos de 8 Semanas]].
+- Combine com o [[Roteiro de Estudo - Automação]].
 
 ## Erros comuns
 - Cartões com várias ideias, que não permitem avaliação objetiva.

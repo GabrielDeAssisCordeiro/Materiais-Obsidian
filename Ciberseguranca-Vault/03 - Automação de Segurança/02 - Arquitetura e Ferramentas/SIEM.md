@@ -65,7 +65,7 @@ actions:
 - Versione regras e teste-as ([[Testes de Detecção]]).
 - Defina retenção por criticidade para controlar custo.
 - Monitore a saúde da coleta; fonte silenciosa é ponto cego.
-- Mapeie regras ao [[Framework MITRE ATT&CK]].
+- Mapeie regras ao [[MITRE ATT&CK]].
 
 ## Erros comuns
 - Ingerir tudo sem critério, gerando custo e ruído.

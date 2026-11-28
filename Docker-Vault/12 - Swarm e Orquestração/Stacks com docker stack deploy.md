@@ -1,4 +1,5 @@
 ---
+titulo: "Stacks com docker stack deploy"
 tags:
   - docker
   - swarm

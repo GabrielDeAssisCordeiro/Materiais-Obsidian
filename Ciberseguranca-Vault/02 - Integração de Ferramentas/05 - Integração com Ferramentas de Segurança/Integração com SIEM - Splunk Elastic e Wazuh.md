@@ -124,5 +124,3 @@ curl -s -k -H "Authorization: Bearer $TOKEN" "https://wazuh.local:55000/agents?l
 - [[Webhooks e Polling]]
 - [[Integração com Scanners - Nessus OpenVAS Trivy e Nuclei]]
 - [[MOC - Integração com Ferramentas de Segurança]]
-
-#seguranca/integracao/siem #seguranca/integracao/splunk #seguranca/integracao/elastic

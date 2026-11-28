@@ -1,4 +1,5 @@
 ---
+titulo: "Macros básicas"
 tags: [rust, basico, macros]
 aliases: ["println!", "format!", "vec!", "dbg!", "assert!"]
 tipo: conceito

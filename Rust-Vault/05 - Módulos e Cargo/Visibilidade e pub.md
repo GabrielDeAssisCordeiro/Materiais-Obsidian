@@ -1,4 +1,5 @@
 ---
+titulo: "Visibilidade e pub"
 tags: [rust, modulos]
 aliases: ["pub", "pub(crate)", "pub(super)"]
 tipo: conceito

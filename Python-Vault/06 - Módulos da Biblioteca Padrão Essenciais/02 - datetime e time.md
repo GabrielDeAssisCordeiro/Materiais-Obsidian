@@ -1,6 +1,7 @@
 ---
 titulo: "datetime e time"
 tags: [python, intermediario, stdlib]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "06 - Módulos da Biblioteca Padrão Essenciais"
@@ -394,5 +395,3 @@ Mais em [[05 - Tratamento de Erros e Arquivos/03 - Arquivos Texto CSV e JSON#Tip
 ---
 
 ⬅️ [[06 - Módulos da Biblioteca Padrão Essenciais/01 - os pathlib e sys|os, pathlib e sys]] | ➡️ [[06 - Módulos da Biblioteca Padrão Essenciais/03 - collections itertools e functools|collections, itertools e functools]]
-
-#python #intermediario #stdlib #datetime #time #zoneinfo #timedelta

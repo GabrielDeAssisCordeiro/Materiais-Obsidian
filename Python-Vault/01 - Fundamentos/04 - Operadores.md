@@ -1,6 +1,7 @@
 ---
 titulo: "Operadores"
 tags: [python, basico, sintaxe]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "01 - Fundamentos"
@@ -299,5 +300,3 @@ Veja mais em [[02 - Controle de Fluxo e Estruturas de Dados/03 - Listas|Listas]]
 ---
 
 ⬅️ [[01 - Fundamentos/03 - Tipos de Dados Primitivos|Tipos de Dados Primitivos]] | ➡️ [[01 - Fundamentos/05 - Entrada e Saída|Entrada e Saída]]
-
-#python #basico #operadores #aritmetica #logica #comparacao

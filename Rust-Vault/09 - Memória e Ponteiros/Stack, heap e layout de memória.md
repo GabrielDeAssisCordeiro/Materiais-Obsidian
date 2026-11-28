@@ -1,4 +1,5 @@
 ---
+titulo: "Stack, heap e layout de memória"
 tags: [rust, memoria, stack]
 aliases: ["layout", "size_of"]
 tipo: conceito

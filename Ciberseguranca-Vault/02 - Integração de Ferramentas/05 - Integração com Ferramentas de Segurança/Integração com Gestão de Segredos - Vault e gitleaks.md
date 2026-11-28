@@ -107,5 +107,3 @@ gitleaks detect --source . --redact --report-format json --report-path gl.json
 - [[Integração com SAST e SCA - Semgrep SonarQube Dependabot e Snyk]]
 - [[Integração com Ticketing - Jira e GitHub Issues]]
 - [[MOC - Integração com Ferramentas de Segurança]]
-
-#seguranca/integracao/segredos #seguranca/integracao/vault #seguranca/integracao/gitleaks

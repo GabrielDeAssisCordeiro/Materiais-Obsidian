@@ -13,7 +13,7 @@ relacionados:
   - "[[MOC - Threat Intel e Detecção]]"
   - "[[Detection as Code]]"
   - "[[Feeds de Inteligência de Ameaças]]"
-  - "[[Framework MITRE ATT&CK]]"
+  - "[[MITRE ATT&CK]]"
 ---
 
 # Threat Hunting Automatizado
@@ -22,7 +22,7 @@ relacionados:
 Estruturar a caça a ameaças como processo hipótese-dados-resultado e automatizar suas partes repetíveis, transformando achados em detecções permanentes. Mapa: [[MOC - Threat Intel e Detecção]].
 
 ## Conceito
-O **threat hunting** é a busca proativa por atividade maliciosa que escapou das detecções existentes. Diferente da resposta a alertas, parte de uma **hipótese**, normalmente derivada de inteligência ([[Feeds de Inteligência de Ameaças]]) ou de uma técnica do [[Framework MITRE ATT&CK]] ("se um adversário usasse esta técnica, que rastros deixaria nos nossos dados?").
+O **threat hunting** é a busca proativa por atividade maliciosa que escapou das detecções existentes. Diferente da resposta a alertas, parte de uma **hipótese**, normalmente derivada de inteligência ([[Feeds de Inteligência de Ameaças]]) ou de uma técnica do [[MITRE ATT&CK]] ("se um adversário usasse esta técnica, que rastros deixaria nos nossos dados?").
 
 **Ciclo de uma caça:**
 
@@ -95,4 +95,4 @@ O resultado é um ponto de partida para investigação, e não um veredito: muit
 > 4. Por que operacionalizar a consulta bem-sucedida?
 
 ## Links relacionados
-[[Emulação de Adversário para Validação Defensiva]], [[SIEM]], [[Regras Sigma - Automação]], [[Lab - Parsing de Logs]].
+[[Emulação de Adversário para Validação Defensiva]], [[SIEM]], [[Regras Sigma - Automação]], [[Laboratório 01 - Parsing de Logs]].

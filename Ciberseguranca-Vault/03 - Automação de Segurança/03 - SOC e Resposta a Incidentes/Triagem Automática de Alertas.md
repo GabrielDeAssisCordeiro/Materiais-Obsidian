@@ -41,7 +41,7 @@ flowchart TD
     F -- Alto --> I[Playbook de resposta]
 ```
 
-O escore pode ser uma soma ponderada de sinais: severidade da regra, criticidade do ativo, reputação do indicador, histórico do usuário e técnica do [[Framework MITRE ATT&CK]]. É importante que seja **explicável**: o analista deve ver por que o alerta recebeu aquela nota.
+O escore pode ser uma soma ponderada de sinais: severidade da regra, criticidade do ativo, reputação do indicador, histórico do usuário e técnica do [[MITRE ATT&CK]]. É importante que seja **explicável**: o analista deve ver por que o alerta recebeu aquela nota.
 
 ## Exemplo prático
 > [!example] Pontuação ponderada
@@ -82,4 +82,4 @@ print(escore({"severidade": 7, "criticidade_ativo": 9,
 > 4. Qual a diferença entre suprimir e corrigir a regra?
 
 ## Links relacionados
-[[SOAR]], [[Human in the Loop - Automação]], [[Playbook de Phishing]], [[Runbooks]], [[Contenção Automatizada]].
+[[SOAR]], [[Human-in-the-Loop]], [[Playbook de Phishing]], [[Runbooks]], [[Contenção Automatizada]].

@@ -1,4 +1,5 @@
 ---
+titulo: "Omnisearch"
 tags: [plugins-comunidade, plugin]
 aliases: [Omnisearch plugin, Busca aproximada]
 tipo: plugin

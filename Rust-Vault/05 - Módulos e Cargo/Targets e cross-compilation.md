@@ -1,4 +1,5 @@
 ---
+titulo: "Targets e cross-compilation"
 tags: [rust, cargo, rustup]
 aliases: ["rustup target", "musl"]
 tipo: procedimento

@@ -1,4 +1,5 @@
 ---
+titulo: "Random note"
 tags: [funcoes]
 aliases: [Nota aleatória]
 tipo: funcao

@@ -19,7 +19,7 @@ tags:
 > [!abstract] Glossário unificado
 > Um único glossário para todos os vaults, com os termos agrupados por assunto e, dentro de cada assunto, por tópico e em ordem alfabética. Cada definição aponta para a nota que explica o conceito. Termos que existem em mais de um assunto (por exemplo, *Menor privilégio*, *Mock*, *Syscall*) aparecem em cada um, com a definição do contexto.
 
-**Assuntos:** [[#Assembly (x86-64 e ARM)|Assembly]] · [[#Python|Python]] · [[#Rust|Rust]] · [[#C++|C++]] · [[#Sistemas Operacionais|Sistemas Operacionais]] · [[#Obsidian|Obsidian]] · [[#OpenClaw|OpenClaw]] · [[#Docker|Docker]] · [[#Sandboxes e isolamento|Sandboxes e isolamento]] · [[#Segurança de IA (jailbreaking e prompt injection)|Segurança de IA]] · [[#Cibersegurança|Cibersegurança]]
+**Assuntos:** [[#Assembly (x86-64 e ARM)|Assembly]] · [[#Python|Python]] · [[#Rust|Rust]] · [[#C++|C++]] · [[#Sistemas Operacionais|Sistemas Operacionais]] · [[#Obsidian|Obsidian]] · [[#OpenClaw|OpenClaw]] · [[#Docker|Docker]] · [[#Sandboxes e isolamento|Sandboxes e isolamento]] · [[#Jailbreaking|Jailbreaking]] · [[#Cibersegurança|Cibersegurança]]
 
 ## Assembly (x86-64 e ARM)
 
@@ -29,29 +29,29 @@ Voltar ao índice: [[Índice - Assembly]].
 
 | Termo | Definição |
 |---|---|
-| **AAPCS64 / AAPCS32** | convenção de chamada de procedimentos da Arm (64 e 32 bits) → [[Cheat Sheet de Calling Conventions]], [[08 - ARM e AArch64]] |
+| **AAPCS64 / AAPCS32** | convenção de chamada de procedimentos da Arm (64 e 32 bits) → [[Cheat Sheet - Calling Conventions]], [[08 - ARM e AArch64]] |
 | **AArch64** | modo de 64 bits da arquitetura Arm (A64) → [[08 - ARM e AArch64]] |
 | **Acumulador** | registrador (ou variável) que acumula um resultado; em SIMD, vários acumuladores quebram cadeias de dependência → [[09 - Otimização, SIMD e Performance]] |
 | **ALU** | unidade lógica e aritmética → [[01 - Fundamentos de Arquitetura e Assembly]] |
 | **Atômica (operação)** | indivisível para outras CPUs (`lock`, `xchg`, `ldadd`) → [[07 - Assembly Avançado (x86-x64)]], [[08 - ARM e AArch64]] |
 | **Barramento** (*bus*) | caminho de dados/endereços/controle entre CPU, memória e periféricos → [[01 - Fundamentos de Arquitetura e Assembly]] |
 | **Big-endian** | byte mais significativo no endereço mais baixo → [[02 - Registradores e Memória]] |
-| **BMI** | *Bit Manipulation Instructions* (`andn`, `bextr`, `pext`, `pdep`, `tzcnt`) → [[Cheat Sheet de Instruções]] |
+| **BMI** | *Bit Manipulation Instructions* (`andn`, `bextr`, `pext`, `pdep`, `tzcnt`) → [[Cheat Sheet - Instruções]] |
 | **CISC / RISC** | *Complex / Reduced Instruction Set Computer* → [[01 - Fundamentos de Arquitetura e Assembly]], [[08 - ARM e AArch64]] |
 | **Código de máquina** | os bytes que a CPU executa → [[01 - Fundamentos de Arquitetura e Assembly]] |
 | **cpuid** | instrução que informa os recursos da CPU → [[07 - Assembly Avançado (x86-x64)]] |
-| **DF** (*direction flag*) | sentido das instruções de string → [[Cheat Sheet de Instruções]] |
-| **EFLAGS / RFLAGS** | registrador de flags → [[Cheat Sheet de Instruções]] |
+| **DF** (*direction flag*) | sentido das instruções de string → [[Cheat Sheet - Instruções]] |
+| **EFLAGS / RFLAGS** | registrador de flags → [[Cheat Sheet - Instruções]] |
 | **Endereço efetivo** | endereço calculado por `base + índice*escala + deslocamento` → [[02 - Registradores e Memória]] |
 | **Endianness** | ordem dos bytes de um valor em memória → [[02 - Registradores e Memória]] |
 | **errno** | código de erro; syscalls devolvem `-errno` em `rax` → [[05 - Entrada-Saída e System Calls]] |
 | **Exceção** | evento síncrono da CPU (`#DE`, `#GP`, `#PF`) → [[07 - Assembly Avançado (x86-x64)]] |
 | **Fetch-decode-execute** | ciclo de busca, decodificação e execução → [[01 - Fundamentos de Arquitetura e Assembly]] |
-| **Flags** | bits de estado (ZF, CF, SF, OF, PF, DF) → [[Cheat Sheet de Instruções]] |
+| **Flags** | bits de estado (ZF, CF, SF, OF, PF, DF) → [[Cheat Sheet - Instruções]] |
 | **Imediato** | valor constante codificado na instrução → [[02 - Registradores e Memória]] |
 | **Interrupção** | evento assíncrono (dispositivo, temporizador) que desvia a CPU → [[07 - Assembly Avançado (x86-x64)]] |
 | **ISA** | *Instruction Set Architecture*: o contrato entre software e processador → [[01 - Fundamentos de Arquitetura e Assembly]] |
-| **LEA** | *load effective address*: calcula endereço sem acessar memória → [[Cheat Sheet de Instruções]] |
+| **LEA** | *load effective address*: calcula endereço sem acessar memória → [[Cheat Sheet - Instruções]] |
 | **Little-endian** | byte menos significativo no menor endereço (x86, AArch64 típico) → [[02 - Registradores e Memória]] |
 | **Load/store** | arquitetura em que só instruções de carga/escrita acessam memória (ARM) → [[08 - ARM e AArch64]] |
 | **LR** | *link register* (`x30`/`r14`), guarda o endereço de retorno em ARM → [[08 - ARM e AArch64]] |
@@ -60,28 +60,28 @@ Voltar ao índice: [[Índice - Assembly]].
 | **Opcode** | parte da instrução que indica a operação → [[01 - Fundamentos de Arquitetura e Assembly]] |
 | **Overflow (OF)** | estouro de aritmética **com sinal** → [[03 - Instruções Básicas e Controle de Fluxo]] |
 | **PC / RIP** | contador de programa: endereço da próxima instrução → [[01 - Fundamentos de Arquitetura e Assembly]] |
-| **popcnt** | conta bits 1 → [[Cheat Sheet de Instruções]] |
+| **popcnt** | conta bits 1 → [[Cheat Sheet - Instruções]] |
 | **Registrador** | memória interna da CPU, a mais rápida → [[02 - Registradores e Memória]] |
-| **REP** | prefixo que repete instruções de string → [[Cheat Sheet de Instruções]] |
+| **REP** | prefixo que repete instruções de string → [[Cheat Sheet - Instruções]] |
 | **RIP-relative** | endereçamento relativo ao contador de programa → [[07 - Assembly Avançado (x86-x64)]] |
-| **SIGSEGV / SIGFPE** | sinais de acesso inválido à memória / erro aritmético → [[Cheat Sheet de GDB]] |
+| **SIGSEGV / SIGFPE** | sinais de acesso inválido à memória / erro aritmético → [[Cheat Sheet - GDB]] |
 | **Syscall** | pedido de serviço ao kernel → [[05 - Entrada-Saída e System Calls]] |
 | **Thumb** | conjunto compacto de instruções (16/32 bits) da Arm → [[08 - ARM e AArch64]] |
 | **Word / palavra** | unidade natural de dados (x86: 16 bits historicamente; ARM: 32 bits) → [[02 - Registradores e Memória]] |
 | **Zeragem** (`xor r, r`) | idioma que zera um registrador sem dependência → [[09 - Otimização, SIMD e Performance]] |
-| **Zero flag (ZF)** | ligada quando o resultado é zero → [[Cheat Sheet de Instruções]] |
+| **Zero flag (ZF)** | ligada quando o resultado é zero → [[Cheat Sheet - Instruções]] |
 
 ### Sintaxe, montadores e depuração
 
 | Termo | Definição |
 |---|---|
 | **AT&T (sintaxe)** | sintaxe do GAS: origem primeiro, `%reg`, `$imm` → [[01 - Fundamentos de Arquitetura e Assembly]] |
-| **Breakpoint** | ponto de parada do depurador (`int3`, 0xCC) → [[Cheat Sheet de GDB]] |
+| **Breakpoint** | ponto de parada do depurador (`int3`, 0xCC) → [[Cheat Sheet - GDB]] |
 | **CFI** (DWARF) | informações de quadro de chamada para desenrolar a pilha → [[07 - Assembly Avançado (x86-x64)]] |
 | **Cross-compilation** | compilar para outra arquitetura → [[08 - ARM e AArch64]] |
-| **DWARF** | formato de informações de depuração → [[Cheat Sheet de GDB]] |
+| **DWARF** | formato de informações de depuração → [[Cheat Sheet - GDB]] |
 | **GAS** | GNU Assembler (`as`) → [[01 - Fundamentos de Arquitetura e Assembly]] |
-| **GDB** | depurador do projeto GNU → [[Cheat Sheet de GDB]] |
+| **GDB** | depurador do projeto GNU → [[Cheat Sheet - GDB]] |
 | **Intel (sintaxe)** | destino primeiro: `mov rax, rbx` → [[01 - Fundamentos de Arquitetura e Assembly]] |
 | **Linker (ligador)** | junta objetos e resolve símbolos (`ld`) → [[05 - Entrada-Saída e System Calls]] |
 | **llvm-mca** | simulador de pipeline → [[09 - Otimização, SIMD e Performance]] |
@@ -112,18 +112,18 @@ Voltar ao índice: [[Índice - Assembly]].
 | Termo | Definição |
 |---|---|
 | **ABI** (*Application Binary Interface*) | contrato binário: convenção de chamada, layout de dados, formato de objetos, nomes de símbolos → [[04 - Procedimentos, Stack e Calling Conventions]] |
-| **Callee-saved** | registradores que a **função chamada** precisa preservar → [[Cheat Sheet de Calling Conventions]] |
-| **Caller-saved** | registradores que a **chamadora** deve salvar se precisar deles → [[Cheat Sheet de Calling Conventions]] |
-| **cdecl / stdcall / fastcall** | convenções de chamada de 32 bits → [[Cheat Sheet de Calling Conventions]] |
+| **Callee-saved** | registradores que a **função chamada** precisa preservar → [[Cheat Sheet - Calling Conventions]] |
+| **Caller-saved** | registradores que a **chamadora** deve salvar se precisar deles → [[Cheat Sheet - Calling Conventions]] |
+| **cdecl / stdcall / fastcall** | convenções de chamada de 32 bits → [[Cheat Sheet - Calling Conventions]] |
 | **Epílogo** | final de uma função (restaurar pilha e registradores; `ret`) → [[04 - Procedimentos, Stack e Calling Conventions]] |
 | **Frame / quadro de pilha** (*stack frame*) | região da pilha de uma chamada → [[04 - Procedimentos, Stack e Calling Conventions]] |
 | **Frame pointer** | registrador (`rbp`/`x29`) que aponta para o quadro da função → [[04 - Procedimentos, Stack e Calling Conventions]] |
 | **Prólogo** | início de uma função (criar o quadro, salvar registradores) → [[04 - Procedimentos, Stack e Calling Conventions]] |
-| **Red zone** | 128 bytes abaixo de `rsp` que folhas podem usar (System V) → [[Cheat Sheet de Calling Conventions]] |
+| **Red zone** | 128 bytes abaixo de `rsp` que folhas podem usar (System V) → [[Cheat Sheet - Calling Conventions]] |
 | **Ret / retorno** | desempilha o endereço e salta → [[04 - Procedimentos, Stack e Calling Conventions]] |
-| **Shadow space** | 32 bytes que o chamador reserva no Windows x64 → [[Cheat Sheet de Calling Conventions]] |
+| **Shadow space** | 32 bytes que o chamador reserva no Windows x64 → [[Cheat Sheet - Calling Conventions]] |
 | **Tail call** | chamada final trocada por salto → [[04 - Procedimentos, Stack e Calling Conventions]] |
-| **Variádica** | função com número variável de argumentos (`printf`) → [[Cheat Sheet de Calling Conventions]] |
+| **Variádica** | função com número variável de argumentos (`printf`) → [[Cheat Sheet - Calling Conventions]] |
 
 ### Segurança de memória
 
@@ -131,7 +131,7 @@ Voltar ao índice: [[Índice - Assembly]].
 |---|---|
 | **Buffer overflow** | escrita além do fim de um buffer → [[04 - Procedimentos, Stack e Calling Conventions]] |
 | **CET** | tecnologia de controle de fluxo da Intel (*shadow stack*, `endbr64`) → [[07 - Assembly Avançado (x86-x64)]] |
-| **ROP** | *return-oriented programming*, técnica de exploração → [[11 - Recursos e Referências]] |
+| **ROP** | *return-oriented programming*, técnica de exploração → [[11 - Referência]] |
 | **SEH** | *Structured Exception Handling* do Windows → [[07 - Assembly Avançado (x86-x64)]] |
 
 ### Desempenho e microarquitetura
@@ -185,7 +185,7 @@ Voltar ao índice: [[Índice - Assembly]].
 | **x87** | unidade de ponto flutuante clássica (`st0`-`st7`) → [[07 - Assembly Avançado (x86-x64)]] |
 | **XMM / YMM / ZMM** | registradores SIMD de 128 / 256 / 512 bits → [[07 - Assembly Avançado (x86-x64)]] |
 
-**Veja também:** [[Cheat Sheet de Instruções]] · [[Cheat Sheet de Calling Conventions]] · [[Cheat Sheet de GDB]] · [[11 - Recursos e Referências]]
+**Veja também:** [[Cheat Sheet - Instruções]] · [[Cheat Sheet - Calling Conventions]] · [[Cheat Sheet - GDB]] · [[11 - Referência]]
 
 
 ## Python
@@ -292,7 +292,7 @@ Voltar ao índice: [[Índice - Python]].
 | **Linter** | Ferramenta que aponta erros e problemas de estilo sem executar o código (ex.: Ruff, Flake8). |
 | **Mock** | Objeto falso usado em testes. → [[08 - Avançado/06 - Testes com unittest e pytest\|Testes]] |
 | **Módulo / Pacote** | Arquivo `.py` / diretório de módulos. |
-| **PEP** | *Python Enhancement Proposal*: documento de proposta/padrão da linguagem. → [[10 - Recursos e Referências/02 - Sites e Documentação Oficial\|PEPs]] |
+| **PEP** | *Python Enhancement Proposal*: documento de proposta/padrão da linguagem. → [[10 - Referência/02 - Sites e Documentação Oficial\|PEPs]] |
 | **pip** | Instalador de pacotes (PyPI). → [[03 - Funções e Modularização/05 - Virtual Environments e pip\|pip]] |
 | **PyPI** | *Python Package Index*, repositório público de pacotes. |
 | **Type hint** | Anotação de tipo, verificada por ferramentas externas. → [[07 - Programação Funcional e Intermediário/06 - Type Hints e typing\|Type Hints]] |
@@ -300,7 +300,7 @@ Voltar ao índice: [[Índice - Python]].
 | **Virtualenv / pyproject.toml** | Ferramental de ambientes e metadados do projeto. → [[08 - Avançado/07 - Packaging e Distribuição\|Packaging]] |
 | **Wheel (`.whl`)** | Formato binário de distribuição de pacotes. |
 
-**Veja também:** [[10 - Recursos e Referências/04 - Cheat Sheets|Cheat Sheets]] · [[09 - Projetos Práticos/Projeto 08 - Projeto Final|Projeto final]]
+**Veja também:** [[10 - Referência/04 - Cheat Sheets|Cheat Sheets]] · [[09 - Projetos/Projeto 08 - Projeto Final|Projeto final]]
 
 
 ## Rust
@@ -400,7 +400,7 @@ Voltar ao índice: [[Índice - Rust]].
 | **FFI** | Interface com código de outras linguagens → [[FFI com C e C++]] |
 | **unsafe** | Bloco em que você garante manualmente invariantes → [[Unsafe Rust]] |
 
-**Veja também:** [[Cheat sheet de sintaxe]] · [[Tabela de erros do compilador]] · [[FAQ - Rust]]
+**Veja também:** [[Cheat Sheet - sintaxe]] · [[Tabela de erros do compilador]] · [[FAQ - Rust]]
 
 ## C++
 
@@ -493,7 +493,7 @@ Voltar ao índice: [[Home - Cpp]].
 | **UB** | Comportamento indefinido → [[Comportamento Indefinido e Não Especificado]] |
 | **vtable** | Tabela de funções virtuais → [[vtable]] |
 
-**Veja também:** [[Cheat Sheet de Sintaxe - Cpp]] · [[Cheat Sheet da STL]] · [[Comportamento Indefinido e Não Especificado]]
+**Veja também:** [[Cheat Sheet - Sintaxe - Cpp]] · [[Cheat Sheet - STL]] · [[Comportamento Indefinido e Não Especificado]]
 
 ## Sistemas Operacionais
 
@@ -577,7 +577,7 @@ Voltar ao índice: [[Índice - SO]].
 | Termo | Definição |
 |---|---|
 | **ASLR** | Aleatorização do layout de endereços para dificultar exploração ([[ASLR - Address Space Layout Randomization]]) |
-| **cgroups** | Limitação e contabilização de recursos ([[cgroups - SO]]) |
+| **cgroups** | Limitação e contabilização de recursos ([[Cgroups - SO]]) |
 | **DEP/NX** | Impede execução em páginas de dados ([[DEP, NX e Mitigações de Exploração]]) |
 | **Namespace** | Isolamento de visão de recursos ([[Namespaces do Linux - SO]]) |
 | **Sandbox** | Ambiente restrito de execução ([[Sandboxing]]) |
@@ -632,7 +632,7 @@ Voltar ao índice: [[Índice - Obsidian]].
 | **PKM** | gestão de conhecimento pessoal |
 | **Zettelkasten** | método de fichas conectadas ([[Zettelkasten]]) |
 
-**Veja também:** [[FAQ]] · [[Cheat sheet Markdown]]
+**Veja também:** [[FAQ - Obsidian]] · [[Cheat Sheet - Markdown]]
 
 
 ## OpenClaw
@@ -719,7 +719,7 @@ Voltar ao índice: [[Home - OpenClaw]].
 | **Sandbox** | Isolamento (Docker, SSH, OpenShell) da execução de ferramentas; desligado por padrão → [[Isolamento com sandbox - modos, escopo e backends]] |
 | **Typosquatting** | Nome parecido com o de um pacote legítimo para enganar instalações → [[Skills e plugins maliciosos - o caso ClawHavoc]] |
 
-**Veja também:** [[Cheatsheets]] · [[Flashcards - OpenClaw]] · [[Fontes]]
+**Veja também:** [[Cheat Sheet - OpenClaw]] · [[Flashcards - OpenClaw]] · [[Fontes]]
 
 ## Docker
 
@@ -812,7 +812,7 @@ Voltar ao índice: [[Índice - Docker]].
 | **Seccomp** | Filtro de syscalls. Veja [[Seccomp - Docker]] |
 | **Secret** | Dado sensível entregue de forma controlada. Veja [[Gerenciamento de segredos]] |
 
-**Veja também:** [[Cheat sheet de comandos Docker]] · [[Erros comuns e soluções]] · [[FAQ Docker]]
+**Veja também:** [[Cheat Sheet - comandos Docker]] · [[Erros comuns e soluções]] · [[FAQ - Docker]]
 
 ## Sandboxes e isolamento
 
@@ -882,10 +882,10 @@ Voltar ao índice: [[Índice - Sandbox]].
 | Pseudonimização | Troca de identificadores reversível → [[Sandbox de Dados]] |
 | SBOM | Lista de componentes de software → [[Cadeia de Suprimentos de Software]] |
 
-**Veja também:** [[MOC - Referência - Sandbox]] · [[Cheat Sheet - Isolamento no Linux]] · [[FAQ de Sandboxes]]
+**Veja também:** [[MOC - Referência - Sandbox]] · [[Cheat Sheet - Isolamento no Linux]] · [[FAQ - Sandbox]]
 
 
-## Segurança de IA (jailbreaking e prompt injection)
+## Jailbreaking
 
 Voltar ao índice: [[Índice - Jailbreaking]].
 
@@ -953,10 +953,10 @@ Termos de Arsenal, Integração e Automação num só lugar. Quando o mesmo term
 | Termo | Definição |
 |---|---|
 | **ASVS** | Application Security Verification Standard da OWASP: requisitos verificáveis em três níveis. → [[OWASP ASVS]] · [[OWASP Top 10 - Integração]] |
-| **ATT&CK** | **Integração:** Base de conhecimento MITRE de táticas e técnicas de adversários. → [[MITRE ATT&CK - Integração]] · [[Modelagem de Ameaças - STRIDE e PASTA]]<br>**Automação:** Base de conhecimento de táticas e técnicas de adversários → [[Framework MITRE ATT&CK]]<br>**Arsenal:** Base de conhecimento pública que cataloga táticas, técnicas e procedimentos (TTPs) reais usados por adversários. → [[MITRE ATT&CK]] |
+| **ATT&CK** | **Integração:** Base de conhecimento MITRE de táticas e técnicas de adversários. → [[MITRE ATT&CK]] · [[Modelagem de Ameaças - STRIDE e PASTA]]<br>**Automação:** Base de conhecimento de táticas e técnicas de adversários → [[MITRE ATT&CK]]<br>**Arsenal:** Base de conhecimento pública que cataloga táticas, técnicas e procedimentos (TTPs) reais usados por adversários. → [[MITRE ATT&CK]] |
 | **Cadeia de Ataque (Cyber Kill Chain)** | Modelo que descreve as etapas sequenciais típicas de um ataque cibernético, da fase de reconhecimento à ação final sobre o objetivo. → [[Cadeia de Ataque - Cyber Kill Chain]] |
 | **CIA** | **Integração:** Tríade Confidencialidade, Integridade e Disponibilidade. → [[Modelo CIA e Princípios de Segurança]] · [[SDLC e SSDLC]]<br>**Arsenal:** Os três pilares fundamentais da segurança da informação: Confidencialidade, Integridade e Disponibilidade. → [[CIA Triad]] |
-| **CIS Controls** | **Integração:** Conjunto priorizado de salvaguardas defensivas do Center for Internet Security. → [[CIS Controls]] · [[NIST CSF]]<br>**Automação:** Conjunto priorizado de 18 controles defensivos → [[Framework CIS Controls]] |
+| **CIS Controls** | **Integração:** Conjunto priorizado de salvaguardas defensivas do Center for Internet Security. → [[CIS Controls]] · [[NIST CSF]]<br>**Automação:** Conjunto priorizado de 18 controles defensivos → [[CIS Controls]] |
 | **CVE** | Identificador público de uma vulnerabilidade conhecida. → [[Integração com Scanners - Nessus OpenVAS Trivy e Nuclei]] · [[Integração com SAST e SCA - Semgrep SonarQube Dependabot e Snyk]] |
 | **CVSS** | **Integração:** Sistema de pontuação de severidade de vulnerabilidades. → [[Integração com Scanners - Nessus OpenVAS Trivy e Nuclei]] · [[Enriquecimento de Alertas e Escalonamento]]<br>**Automação:** Pontuação de severidade técnica de vulnerabilidades (0 a 10) → [[Priorização com CVSS, EPSS e KEV]] |
 | **CWE** | Catálogo de tipos de fraquezas de software. → [[OWASP Top 10 - Integração]] · [[Ferramentas de Teste de Aplicação - SAST DAST IAST SCA]] |
@@ -969,7 +969,7 @@ Termos de Arsenal, Integração e Automação num só lugar. Quando o mesmo term
 | **MTTD** | Tempo médio de detecção de um incidente. → [[Métricas - MTTD e MTTR]] · [[Ferramentas de Detecção e Resposta - EDR SIEM SOAR]] |
 | MTTD / MTTA / MTTR | Tempo médio para detectar / reconhecer / responder → [[Métricas - MTTD, MTTR, Falso Positivo e ROI]] |
 | **MTTR** | Tempo médio de resposta, resolução ou recuperação (defina a variante). → [[Métricas - MTTD e MTTR]] · [[Automação de Resposta a Incidentes]] |
-| **NIST CSF** | **Integração:** Framework de cibersegurança do NIST com as funções Govern, Identify, Protect, Detect, Respond e Recover. → [[NIST CSF]] · [[CIS Controls]]<br>**Arsenal:** Framework voluntário do governo americano para gestão de risco de cibersegurança em nível organizacional. → [[NIST Cybersecurity Framework]] |
+| **NIST CSF** | **Integração:** Framework de cibersegurança do NIST com as funções Govern, Identify, Protect, Detect, Respond e Recover. → [[NIST CSF]] · [[CIS Controls]]<br>**Arsenal:** Framework voluntário do governo americano para gestão de risco de cibersegurança em nível organizacional. → [[NIST CSF]] |
 | **OWASP Top 10** | **Integração:** Lista de riscos críticos de aplicações web. → [[OWASP Top 10 - Integração]] · [[OWASP ASVS]]<br>**Arsenal:** Lista consolidada periodicamente dos dez riscos de segurança mais críticos em aplicações web. → [[OWASP Top 10]] |
 | **TLP** | **Integração:** Traffic Light Protocol: define como a informação pode ser compartilhada. → [[Integração com Threat Intelligence - MISP OpenCTI e VirusTotal]] · [[Enriquecimento de Alertas e Escalonamento]]<br>**Automação:** Protocolo de marcação de sensibilidade da informação → [[Feeds de Inteligência de Ameaças]] |
 
@@ -997,7 +997,7 @@ Termos de Arsenal, Integração e Automação num só lugar. Quando o mesmo term
 | **Alert fatigue** | Desgaste causado por excesso de alertas, que leva a ignorá-los, inclusive os verdadeiros. → [[Redução de Falsos Positivos]] · [[Enriquecimento de Alertas e Escalonamento]] |
 | **Auditoria** | Registro íntegro de quem fez o quê, quando e com qual resultado. → [[Auditoria e Logs de Ações]] · [[Logging Estruturado]] |
 | **Backtesting** | Execução de uma regra de detecção sobre logs históricos para estimar disparos e falsos positivos. → [[Testes de Regras de Detecção]] · [[Redução de Falsos Positivos]] |
-| **Baseline** | Referência de comportamento normal ou de estado aceito, usada para comparar mudanças. → [[Redução de Falsos Positivos]] · [[Security Gates e Shift-Left]] |
+| **Baseline** | Referência de comportamento normal ou de estado aceito, usada para comparar mudanças. → [[Redução de Falsos Positivos]] · [[Shift Left]] |
 | **Correlation ID** | Identificador que liga os registros de uma mesma operação entre serviços. → [[Logging Estruturado]] · [[Métricas e Tracing - Prometheus e OpenTelemetry]] |
 | Detection as Code | Gestão de detecções com práticas de engenharia de software → [[Detection as Code]] |
 | **EDR** | **Integração:** Endpoint Detection and Response: telemetria e resposta em endpoints. → [[Ferramentas de Detecção e Resposta - EDR SIEM SOAR]] · [[Automação de Resposta a Incidentes]]<br>**Automação:** Detecção e resposta em endpoints / estendida a várias camadas → [[EDR e XDR]] |
@@ -1020,7 +1020,7 @@ Termos de Arsenal, Integração e Automação num só lugar. Quando o mesmo term
 | Termo | Definição |
 |---|---|
 | DLQ | Fila de mensagens que falharam repetidamente → [[Webhooks, Filas e Integrações]] |
-| **HITL** | **Integração:** Human-in-the-loop: pessoa na decisão de ações automatizadas relevantes. → [[Human-in-the-Loop]] · [[Automação de Resposta a Incidentes]]<br>**Automação:** Humano no circuito de decisão → [[Human in the Loop - Automação]] |
+| **HITL** | **Integração:** Human-in-the-loop: pessoa na decisão de ações automatizadas relevantes. → [[Human-in-the-Loop]] · [[Automação de Resposta a Incidentes]]<br>**Automação:** Humano no circuito de decisão → [[Human-in-the-Loop]] |
 | **Playbook** | **Integração:** Procedimento de resposta orientado a um cenário, com gatilho, decisões e ações. → [[Playbooks e Runbooks]] · [[SOAR - Shuffle TheHive Cortex e n8n]]<br>**Automação:** Fluxo automatizado de resposta → [[SOAR]] |
 | Prompt injection | Instruções maliciosas embutidas em dados processados por um LLM → [[Riscos de IA em Segurança]] |
 | Rollback | Reversão de uma ação ao estado anterior → [[Rollback]] |
@@ -1042,20 +1042,20 @@ Termos de Arsenal, Integração e Automação num só lugar. Quando o mesmo term
 | **Dependency confusion** | Resolução indevida de um nome interno para um pacote público homônimo. → [[Supply Chain da Ferramenta]] · [[SBOM - CycloneDX e SPDX]] |
 | **Drift** | Divergência entre a configuração desejada (código) e a real. → [[IaC Scanning - Checkov e tfsec]] · [[Ferramentas de Postura e Proteção - CSPM WAF Scanners e Segredos]] |
 | **Fulcio** | Autoridade do Sigstore que emite certificados efêmeros ligados a identidades OIDC. → [[Assinatura de Artefatos - Sigstore e cosign]] · [[SLSA]] |
-| **Gate** | Ponto de decisão automatizado que bloqueia o fluxo se um critério for violado. → [[Security Gates e Shift-Left]] · [[GitHub Actions]] |
+| **Gate** | Ponto de decisão automatizado que bloqueia o fluxo se um critério for violado. → [[Shift Left]] · [[GitHub Actions]] |
 | **Hardening** | **Integração:** Endurecimento da configuração para reduzir a superfície de ataque. → [[Privilégio Mínimo e Hardening de Containers]] · [[Empacotamento e Containers]]<br>**Automação:** Redução da superfície de ataque por configuração segura → [[Hardening com CIS Benchmarks]] |
 | **IaC** | **Integração:** Infraestrutura como código. → [[IaC Scanning - Checkov e tfsec]] · [[Políticas como Código - OPA e Rego]]<br>**Automação:** Infraestrutura descrita como código → [[Infrastructure as Code]] |
 | **IAST** | Teste interativo que instrumenta a aplicação durante a execução. → [[Ferramentas de Teste de Aplicação - SAST DAST IAST SCA]] · [[Panorama de Ferramentas de Segurança]] |
 | **OPA** | Open Policy Agent: motor de políticas como código. → [[Políticas como Código - OPA e Rego]] · [[IaC Scanning - Checkov e tfsec]] |
 | OPA / Rego | Motor de políticas e sua linguagem → [[Políticas como Código com OPA]] |
-| **pre-commit** | Framework para executar verificações em hooks do git. → [[Pré-commit Hooks]] · [[Security Gates e Shift-Left]] |
+| **pre-commit** | Framework para executar verificações em hooks do git. → [[Pré-commit Hooks]] · [[Shift Left]] |
 | **Proveniência** | Registro verificável de como, onde e a partir de quê um artefato foi construído. → [[SLSA]] · [[Assinatura de Artefatos - Sigstore e cosign]] |
 | **Rego** | Linguagem declarativa de políticas do OPA. → [[Políticas como Código - OPA e Rego]] · [[IaC Scanning - Checkov e tfsec]] |
 | **Rekor** | Log de transparência do Sigstore. → [[Assinatura de Artefatos - Sigstore e cosign]] · [[SLSA]] |
 | **SAST** | **Integração:** Análise estática de segurança do código-fonte. → [[Ferramentas de Teste de Aplicação - SAST DAST IAST SCA]] · [[Integração com SAST e SCA - Semgrep SonarQube Dependabot e Snyk]]<br>**Automação:** Análise estática de código → [[SAST]] |
 | **SBOM** | **Integração:** Inventário formal de componentes de um software. → [[SBOM - CycloneDX e SPDX]] · [[Supply Chain da Ferramenta]]<br>**Automação:** Lista de materiais de software → [[SBOM]] |
 | **SCA** | **Integração:** Análise de composição de software: dependências e vulnerabilidades. → [[Ferramentas de Teste de Aplicação - SAST DAST IAST SCA]] · [[Integração com SAST e SCA - Semgrep SonarQube Dependabot e Snyk]]<br>**Automação:** Análise de composição de software → [[SCA]] |
-| **Shift-left** | Antecipar atividades de segurança no ciclo de desenvolvimento. → [[Security Gates e Shift-Left]] · [[SDLC e SSDLC]] |
+| **Shift-left** | Antecipar atividades de segurança no ciclo de desenvolvimento. → [[Shift Left]] · [[SDLC e SSDLC]] |
 | **Sigstore** | Conjunto de projetos para assinatura e verificação de artefatos. → [[Assinatura de Artefatos - Sigstore e cosign]] · [[SLSA]] |
 | **SLSA** | Níveis de garantia da cadeia de construção de software. → [[SLSA]] · [[Assinatura de Artefatos - Sigstore e cosign]] · [[SBOM - CycloneDX e SPDX]] |
 | **Supply chain** | Cadeia de suprimentos de software: dependências, builds e distribuição. → [[Supply Chain da Ferramenta]] · [[SLSA]] |
@@ -1099,7 +1099,7 @@ Termos de Arsenal, Integração e Automação num só lugar. Quando o mesmo term
 | **HMAC** | Código de autenticação de mensagem com chave, usado para assinar webhooks. → [[Webhooks e Polling]] · [[Modelo CIA e Princípios de Segurança]] |
 | **JWKS** | Conjunto de chaves públicas publicado por um emissor para validar tokens. → [[JWT]] · [[OAuth 2.0 e OIDC]] |
 | **JWT** | JSON Web Token: formato compacto de claims, geralmente assinado. → [[JWT]] · [[OAuth 2.0 e OIDC]] · [[Escopos e Menor Privilégio]] |
-| **Mass assignment** | Aceitar campos não previstos que alteram propriedades internas de um objeto. → [[REST e Design de APIs de Segurança]] · [[OpenAPI]] · [[Validacao de Entrada]] |
+| **Mass assignment** | Aceitar campos não previstos que alteram propriedades internas de um objeto. → [[REST e Design de APIs de Segurança]] · [[OpenAPI]] · [[Validação de Entrada]] |
 | **Menor privilégio** | Conceder apenas as permissões necessárias, pelo tempo necessário. → [[Escopos e Menor Privilégio]] · [[Privilégio Mínimo e Hardening de Containers]] · [[Modelo CIA e Princípios de Segurança]] |
 | **mTLS** | TLS mútuo: cliente e servidor se autenticam com certificados. → [[mTLS]] · [[OAuth 2.0 e OIDC]] |
 | **OAuth 2.0** | Framework de autorização delegada baseado em tokens. → [[OAuth 2.0 e OIDC]] · [[JWT]] · [[Escopos e Menor Privilégio]] |
@@ -1113,19 +1113,19 @@ Termos de Arsenal, Integração e Automação num só lugar. Quando o mesmo term
 
 | Termo | Definição |
 |---|---|
-| **Allowlist** | Lista do que é permitido; abordagem mais robusta que a denylist para validação e exceções. → [[Validacao de Entrada]] · [[Redução de Falsos Positivos]] · [[SSRF Injeção e Desserialização Insegura]] |
+| **Allowlist** | Lista do que é permitido; abordagem mais robusta que a denylist para validação e exceções. → [[Validação de Entrada]] · [[Redução de Falsos Positivos]] · [[SSRF Injeção e Desserialização Insegura]] |
 | **Blast radius** | Alcance do impacto de uma ação ou falha; deve ser limitado por desenho. → [[Automação de Resposta a Incidentes]] · [[Privilégio Mínimo e Hardening de Containers]] |
 | **Defesa em profundidade** | Camadas independentes de controles, de modo que a falha de uma não compromete tudo. → [[Modelo CIA e Princípios de Segurança]] · [[Privilégio Mínimo e Hardening de Containers]] |
-| **Desserialização insegura** | Reconstrução de objetos a partir de dados não confiáveis com formatos executáveis. → [[SSRF Injeção e Desserialização Insegura]] · [[Validacao de Entrada]] |
+| **Desserialização insegura** | Reconstrução de objetos a partir de dados não confiáveis com formatos executáveis. → [[SSRF Injeção e Desserialização Insegura]] · [[Validação de Entrada]] |
 | **DFD** | Diagrama de fluxo de dados usado na modelagem de ameaças. → [[Modelagem de Ameaças - STRIDE e PASTA]] · [[SDLC e SSDLC]] |
-| **Exit code** | Código de saída de um programa, usado por pipelines como resultado de gate. → [[CLI de Segurança]] · [[Security Gates e Shift-Left]] |
+| **Exit code** | Código de saída de um programa, usado por pipelines como resultado de gate. → [[CLI de Segurança]] · [[Shift Left]] |
 | **Fail secure** | Falhar em estado seguro: na dúvida, negar ou enfileirar. → [[Modelo CIA e Princípios de Segurança]] · [[Automação de Resposta a Incidentes]] |
 | **PASTA** | Metodologia de modelagem de ameaças em sete etapas, orientada a risco. → [[Modelagem de Ameaças - STRIDE e PASTA]] · [[SDLC e SSDLC]] |
 | **Pseudonimização** | Substituição de identificadores por tokens, mantendo o dado como pessoal. → [[LGPD e Privacidade]] · [[Auditoria e Logs de Ações]] |
-| **SSDLC** | Ciclo de vida de desenvolvimento seguro. → [[SDLC e SSDLC]] · [[Security Gates e Shift-Left]] |
+| **SSDLC** | Ciclo de vida de desenvolvimento seguro. → [[SDLC e SSDLC]] · [[Shift Left]] |
 | **SSRF** | Server-Side Request Forgery: induzir o servidor a requisições indevidas. → [[SSRF Injeção e Desserialização Insegura]] · [[Privilégio Mínimo e Hardening de Containers]] |
 | **STRIDE** | Seis categorias de ameaça: spoofing, tampering, repudiation, information disclosure, DoS e elevation of privilege. → [[Modelagem de Ameaças - STRIDE e PASTA]] · [[SDLC e SSDLC]] |
 | **Threat modeling** | Identificação estruturada de ameaças e mitigações no design. → [[Modelagem de Ameaças - STRIDE e PASTA]] · [[SDLC e SSDLC]] |
-| **XXE** | Entidades externas em XML que podem ler arquivos ou fazer requisições. → [[Parsing de Formatos - SARIF JSON e XML]] · [[Validacao de Entrada]] |
+| **XXE** | Entidades externas em XML que podem ler arquivos ou fazer requisições. → [[Parsing de Formatos - SARIF JSON e XML]] · [[Validação de Entrada]] |
 
 **Veja também:** [[MOC - Arsenal de Cibersegurança]] · [[MOC - Integração de Ferramentas]] · [[MOC - Automação de Segurança]]

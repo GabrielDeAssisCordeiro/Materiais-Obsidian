@@ -1,4 +1,5 @@
 ---
+titulo: "cxx e PyO3"
 tags: [rust, unsafe, ffi, crates, python]
 aliases: ["cxx", "PyO3", "maturin", "Python"]
 tipo: ferramenta

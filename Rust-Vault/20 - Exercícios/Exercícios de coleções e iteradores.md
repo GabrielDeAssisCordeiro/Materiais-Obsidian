@@ -1,4 +1,5 @@
 ---
+titulo: "Exercícios de coleções e iteradores"
 tags: [rust, exercicios, colecoes, iteradores]
 aliases: ["Exercícios de iteradores"]
 tipo: exercicio
@@ -17,7 +18,7 @@ relacionados: ["[[Vec]]", "[[HashMap]]", "[[Iteradores]]", "[[Implementando Iter
 4. **Fibonacci como `Iterator`.** Implemente `Iterator` para uma struct `Fibonacci` que termina de forma segura ao estourar `u64`.
 5. **Deduplicar.** `deduplicar<T>(&[T]) -> Vec<T>` remove repetidos **preservando a ordem** da primeira ocorrência.
 
-Notas relacionadas: [[HashMap]], [[HashSet]], [[Vec]], [[Iteradores]], [[Adaptadores de iterador]], [[Consumidores de iterador]], [[Implementando Iterator]], [[Cheat sheet de iteradores]].
+Notas relacionadas: [[HashMap]], [[HashSet]], [[Vec]], [[Iteradores]], [[Adaptadores de iterador]], [[Consumidores de iterador]], [[Implementando Iterator]], [[Cheat Sheet - iteradores]].
 
 ## Gabarito
 

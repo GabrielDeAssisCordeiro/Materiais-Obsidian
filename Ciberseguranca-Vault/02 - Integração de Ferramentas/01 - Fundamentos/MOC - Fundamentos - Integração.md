@@ -35,7 +35,7 @@ Leia na ordem abaixo; as notas se referenciam entre si.
 - [[Modelo CIA e Princípios de Segurança]] — Tríade CIA e princípios de projeto seguro.
 - [[SDLC e SSDLC]] — Ciclo de vida seguro e shift-left.
 - [[Modelagem de Ameaças - STRIDE e PASTA]] — STRIDE e PASTA para identificar ameaças.
-- [[MITRE ATT&CK - Integração]] — Táticas e técnicas de adversários.
+- [[MITRE ATT&CK]] — Táticas e técnicas de adversários.
 - [[OWASP Top 10 - Integração]] — Principais riscos de aplicações web e APIs.
 - [[OWASP ASVS]] — Requisitos verificáveis de segurança de aplicações.
 - [[NIST CSF]] — Funções do CSF 2.0 e perfis.

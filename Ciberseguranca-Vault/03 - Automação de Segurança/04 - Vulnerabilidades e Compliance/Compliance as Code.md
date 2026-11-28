@@ -26,7 +26,7 @@ Em vez de checar conformidade em auditorias anuais com planilhas e capturas de t
 **Cadeia de tradução:**
 
 1. **Requisito:** texto de norma ou política (por exemplo, "criptografar dados em repouso").
-2. **Controle:** declaração interna verificável ([[Framework CIS Controls]], [[Framework NIST CSF]]).
+2. **Controle:** declaração interna verificável ([[CIS Controls]], [[NIST CSF]]).
 3. **Verificação:** regra em linguagem de política, consulta ou script.
 4. **Evidência:** resultado com data, escopo e versão da regra.
 5. **Exceção:** desvio aprovado, com validade.

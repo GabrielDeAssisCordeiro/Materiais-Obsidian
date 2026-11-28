@@ -1,4 +1,5 @@
 ---
+titulo: "while e for"
 tags: [rust, basico, controle-de-fluxo]
 aliases: ["while", "for", "iteração"]
 tipo: conceito

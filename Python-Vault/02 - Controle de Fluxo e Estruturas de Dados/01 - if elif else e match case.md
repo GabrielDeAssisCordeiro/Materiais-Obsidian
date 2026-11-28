@@ -1,6 +1,7 @@
 ---
 titulo: "if / elif / else e match / case"
 tags: [python, basico, controle-de-fluxo]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "02 - Controle de Fluxo e Estruturas de Dados"
@@ -458,5 +459,3 @@ match opcao:
 ---
 
 ⬅️ [[01 - Fundamentos/07 - Exercícios de Fundamentos|Exercícios de Fundamentos]] | ➡️ [[02 - Controle de Fluxo e Estruturas de Dados/02 - Loops for e while|Loops: for e while]]
-
-#python #basico #condicionais #if #elif #match-case #fluxo

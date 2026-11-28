@@ -4,7 +4,12 @@ tags:
   - ai-security
   - prompt-injection
   - fundamentos
+tipo: conceito
 nivel: "intermediario"
+relacionados:
+  - "[[Injeção Direta]]"
+  - "[[Injeção Indireta]]"
+  - "[[Ataques Contra Agentes de IA]]"
 ---
 
 # Conceitos Fundamentais de Prompt Injection
@@ -141,7 +146,7 @@ Ao avaliar uma aplicação:
 - Beurer-Kellner, L. et al. **Design Patterns for Securing LLM Agents against Prompt Injections**. arXiv:2506.08837, 10/06/2025 (v3: 27/06/2025). <https://arxiv.org/abs/2506.08837> — consultado em 15/10/2026.
 
 ## Conceitos relacionados
-[[Injeção Direta]] · [[Injeção Indireta]] · [[Ataques Contra Agentes de IA]] · [[Glossário#Segurança de IA (jailbreaking e prompt injection)]]
+[[Injeção Direta]] · [[Injeção Indireta]] · [[Ataques Contra Agentes de IA]] · [[Glossário#Jailbreaking]]
 
 ## Próximos passos
 - [[Injeção Direta]]

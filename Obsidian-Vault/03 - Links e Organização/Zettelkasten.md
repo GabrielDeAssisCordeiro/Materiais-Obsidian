@@ -1,4 +1,5 @@
 ---
+titulo: "Zettelkasten"
 tags: [organizacao, metodo]
 aliases: [ZK, Slip box, Caixa de fichas]
 tipo: metodo

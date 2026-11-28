@@ -1,4 +1,5 @@
 ---
+titulo: "Desestruturação"
 tags: [rust, pattern-matching, structs]
 aliases: ["destructuring", "let com padrão"]
 tipo: conceito

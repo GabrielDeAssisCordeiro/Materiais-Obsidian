@@ -1,4 +1,5 @@
 ---
+titulo: "Ranges"
 tags: [rust, basico, controle-de-fluxo]
 aliases: ["intervalos", "..", "..="]
 tipo: conceito

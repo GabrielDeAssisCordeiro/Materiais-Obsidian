@@ -4,9 +4,9 @@ aliases: []
 tags:
   - python
   - guia
-tipo: guia
+tipo: trilha
 nivel: iniciante
-criado: 2026-11-04
+criado: 2026-11-21
 relacionados:
   - "[[Home - Python]]"
   - "[[Índice - Python]]"
@@ -58,11 +58,11 @@ flowchart LR
 | Etapa | Estude | Pratique com |
 |-------|--------|--------------|
 | 1 | Módulos 01 e 02 | Exercícios dos módulos |
-| 2 | Módulo 03 | [[09 - Projetos Práticos/Projeto 01 - Calculadora CLI\|Projeto 01]] |
-| 3 | Módulos 04 e 05 | [[09 - Projetos Práticos/Projeto 02 - To-Do com Arquivos\|Projeto 02]] e [[09 - Projetos Práticos/Projeto 03 - Análise de Dados com CSV\|Projeto 03]] |
-| 4 | Módulos 06 e 07 | [[09 - Projetos Práticos/Projeto 04 - Web Scraper\|Projeto 04]] e [[09 - Projetos Práticos/Projeto 05 - API REST\|Projeto 05]] |
-| 5 | Módulo 08 (parcial) | [[09 - Projetos Práticos/Projeto 06 - Bot\|Projeto 06]] e [[09 - Projetos Práticos/Projeto 07 - Login com SQLite\|Projeto 07]] |
-| 6 | Módulo 08 (completo) | [[09 - Projetos Práticos/Projeto 08 - Projeto Final\|Projeto 08]] |
+| 2 | Módulo 03 | [[09 - Projetos/Projeto 01 - Calculadora CLI\|Projeto 01]] |
+| 3 | Módulos 04 e 05 | [[09 - Projetos/Projeto 02 - To-Do com Arquivos\|Projeto 02]] e [[09 - Projetos/Projeto 03 - Análise de Dados com CSV\|Projeto 03]] |
+| 4 | Módulos 06 e 07 | [[09 - Projetos/Projeto 04 - Web Scraper\|Projeto 04]] e [[09 - Projetos/Projeto 05 - API REST\|Projeto 05]] |
+| 5 | Módulo 08 (parcial) | [[09 - Projetos/Projeto 06 - Bot\|Projeto 06]] e [[09 - Projetos/Projeto 07 - Login com SQLite\|Projeto 07]] |
+| 6 | Módulo 08 (completo) | [[09 - Projetos/Projeto 08 - Projeto Final\|Projeto 08]] |
 
 ## 🧭 Níveis de domínio
 

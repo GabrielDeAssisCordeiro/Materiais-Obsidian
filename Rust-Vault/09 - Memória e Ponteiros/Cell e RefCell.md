@@ -1,4 +1,5 @@
 ---
+titulo: "Cell e RefCell"
 tags: [rust, memoria]
 aliases: ["Cell", "RefCell", "interior mutability", "mutabilidade interior"]
 tipo: tipo-de-dado

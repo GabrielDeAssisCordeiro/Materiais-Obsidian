@@ -1,4 +1,5 @@
 ---
+titulo: "Tipos escalares"
 tags: [rust, basico, tipos]
 aliases: ["inteiros", "floats", "bool", "char", "i32", "f64"]
 tipo: conceito

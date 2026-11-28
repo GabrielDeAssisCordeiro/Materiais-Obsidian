@@ -1,9 +1,10 @@
 ---
+titulo: "Trilha de aprendizado"
 tags:
   - inicio
   - trilha
 aliases: []
-tipo: guia
+tipo: trilha
 nivel: iniciante
 criado: 2026-10-23
 relacionados:
@@ -22,7 +23,7 @@ Siga na ordem. Cada etapa termina com exercícios.
 4. [[Sintaxe básica]], [[Callouts]], [[Tabelas]]
 5. [[Wikilinks e links Markdown]], [[Backlinks e links de saída]], [[Tags]]
 6. [[Notas diárias]] e [[Templates]]
-7. Prática: [[Exercícios iniciante]]
+7. Prática: [[Exercícios - Iniciante - Obsidian]]
 
 ## 🟡 Intermediário (2–4 semanas)
 1. [[Properties]], [[Tipos de properties]], [[Sintaxe YAML do frontmatter]]
@@ -32,7 +33,7 @@ Siga na ordem. Cada etapa termina com exercícios.
 5. Plugins: [[Instalando e avaliando segurança]], [[Templater]], [[Calendar]], [[Tasks]]
 6. [[Temas]] e [[Snippets CSS]]
 7. [[Obsidian Sync]] ou [[Sincronizar com Git]]
-8. Prática: [[Exercícios intermediário]]
+8. Prática: [[Exercícios - Intermediário - Obsidian]]
 
 ## 🔴 Avançado (contínuo)
 1. [[Consultas Dataview]] e [[DataviewJS]]
@@ -40,11 +41,11 @@ Siga na ordem. Cada etapa termina com exercícios.
 3. [[URI scheme]], [[CLI e automação]], [[API de plugins]]
 4. [[Desempenho]], [[Backup]], [[Solução de problemas]]
 5. [[Migração de e para outras ferramentas]]
-6. Prática: [[Exercícios avançado]]
+6. Prática: [[Exercícios - Avançado - Obsidian]]
 
 > [!tip] Ritmo
 > Mais valioso que ler tudo é **usar**: mantenha uma [[Notas diárias|nota diária]] e conecte ideias novas às existentes.
 
 ## Veja também
 - [[Fluxo de estudos acadêmicos]]
-- [[Flashcards]]
+- [[Flashcards - Obsidian]]

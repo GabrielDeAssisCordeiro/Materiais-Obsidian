@@ -6,6 +6,7 @@ tags:
   - ciberseguranca
   - moc
   - arsenal-de-ferramentas
+nivel: iniciante
 ---
 # MOC - Arsenal de Cibersegurança
 
@@ -23,4 +24,4 @@ tags:
 - [[MOC - Plataformas, Distros e Labs]]
 - [[MOC - Conceitos]]
 - [[MOC - Padrões e Frameworks]]
-- [[MOC - Cheatsheets]]
+- [[MOC - Cheat Sheets]]

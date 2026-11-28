@@ -1,4 +1,5 @@
 ---
+titulo: "Zero-cost abstractions"
 tags: [rust, iteradores, desempenho]
 aliases: ["custo zero", "zero-cost"]
 tipo: conceito

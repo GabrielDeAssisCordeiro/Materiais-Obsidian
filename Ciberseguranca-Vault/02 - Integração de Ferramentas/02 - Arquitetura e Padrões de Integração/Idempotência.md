@@ -99,5 +99,3 @@ def primeira_vez(achado: dict) -> bool:
 - [[Webhooks e Polling]]
 - [[Padrões de Integração - Point-to-Point Hub-and-Spoke e Event-Driven]]
 - [[MOC - Arquitetura e Padrões de Integração]]
-
-#seguranca/integracao/idempotencia #seguranca/integracao/confiabilidade

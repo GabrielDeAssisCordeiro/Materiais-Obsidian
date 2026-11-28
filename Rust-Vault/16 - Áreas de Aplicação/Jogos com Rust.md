@@ -1,4 +1,5 @@
 ---
+titulo: "Jogos com Rust"
 tags: [rust, areas, jogos]
 aliases: ["gamedev", "macroquad"]
 tipo: pratica

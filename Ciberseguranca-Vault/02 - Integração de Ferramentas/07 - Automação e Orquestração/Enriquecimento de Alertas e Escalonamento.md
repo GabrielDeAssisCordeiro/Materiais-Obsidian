@@ -19,7 +19,7 @@ relacionados:
 
 ## Resumo
 
-Um alerta bruto raramente contém o contexto necessário para decidir. **Enriquecimento** é o processo de anexar informações de várias fontes ao alerta: reputação de IP/hash (VirusTotal, MISP), dono do ativo (CMDB), criticidade, histórico de alertas, usuário e seu departamento, geolocalização, técnica [[MITRE ATT&CK - Integração]]. O resultado alimenta uma **pontuação de prioridade** e regras de **escalonamento**: alertas críticos vão para plantão; os de baixo risco ficam em fila ou são fechados com justificativa. Isso reduz o tempo de triagem e a fadiga de alertas.
+Um alerta bruto raramente contém o contexto necessário para decidir. **Enriquecimento** é o processo de anexar informações de várias fontes ao alerta: reputação de IP/hash (VirusTotal, MISP), dono do ativo (CMDB), criticidade, histórico de alertas, usuário e seu departamento, geolocalização, técnica [[MITRE ATT&CK]]. O resultado alimenta uma **pontuação de prioridade** e regras de **escalonamento**: alertas críticos vão para plantão; os de baixo risco ficam em fila ou são fechados com justificativa. Isso reduz o tempo de triagem e a fadiga de alertas.
 
 ## Conceitos-chave
 
@@ -102,5 +102,3 @@ def pontuar(alerta: dict, ctx: dict) -> dict:
 - [[Human-in-the-Loop]]
 - [[Métricas - MTTD e MTTR]]
 - [[MOC - Automação e Orquestração]]
-
-#seguranca/automacao/enriquecimento #seguranca/automacao/triagem

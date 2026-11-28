@@ -1,6 +1,7 @@
 ---
 titulo: "Performance e Profiling"
 tags: [python, avancado, performance, profiling]
+tipo: conceito
 nivel: avancado
 criado: 2026-10-09
 modulo: "08 - Avançado"
@@ -228,5 +229,3 @@ print((a * 2).sum())     # muito mais rápido que laço
 ---
 
 ⬅️ [[08 - Avançado/04 - CPython Internals|CPython Internals]] | ➡️ [[08 - Avançado/06 - Testes com unittest e pytest|Testes com unittest e pytest]]
-
-#python #avancado #performance #profiling #cprofile #timeit

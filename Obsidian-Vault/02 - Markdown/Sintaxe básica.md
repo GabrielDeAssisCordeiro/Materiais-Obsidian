@@ -1,10 +1,11 @@
 ---
+titulo: "Sintaxe básica"
 tags: [markdown, sintaxe]
 aliases: [Markdown básico, Formatação básica]
 tipo: referencia
 nivel: iniciante
 criado: 2026-10-23
-relacionados: ["[[Sintaxe estendida]]", "[[Cheat sheet Markdown]]", "[[Modos de edição e leitura]]"]
+relacionados: ["[[Sintaxe estendida]]", "[[Cheat Sheet - Markdown]]", "[[Modos de edição e leitura]]"]
 ---
 
 # Sintaxe básica

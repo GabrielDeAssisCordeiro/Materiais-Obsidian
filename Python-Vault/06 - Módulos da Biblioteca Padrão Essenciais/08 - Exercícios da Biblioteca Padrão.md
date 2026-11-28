@@ -1,6 +1,7 @@
 ---
 titulo: "Exercícios da Biblioteca Padrão"
 tags: [python, intermediario, exercicios, pratica, stdlib]
+tipo: exercicio
 nivel: intermediario
 criado: 2026-10-05
 modulo: "06 - Módulos da Biblioteca Padrão Essenciais"
@@ -557,5 +558,3 @@ Exercícios **progressivos** para fixar o **Módulo 06**. Muitos combinam vário
 ➡️ [[07 - Programação Funcional e Intermediário/01 - Funções de Ordem Superior|Módulo 07: Programação Funcional e Intermediário]]
 
 ⬅️ [[06 - Módulos da Biblioteca Padrão Essenciais/07 - logging|logging]] · ⬆️ [[Índice - Python|Índice]]
-
-#python #intermediario #exercicios #pratica #stdlib #logging #concorrencia #regex

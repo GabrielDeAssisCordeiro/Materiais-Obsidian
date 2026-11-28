@@ -1,4 +1,5 @@
 ---
+titulo: "Entrada e saída no console"
 tags: [rust, basico, io]
 aliases: ["stdin", "read_line", "print", "eprintln"]
 tipo: conceito

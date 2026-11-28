@@ -1,4 +1,5 @@
 ---
+titulo: "LazyLock e OnceLock"
 tags: [rust, crates, std]
 aliases: ["LazyLock", "OnceLock", "once_cell", "lazy_static", "inicialização preguiçosa"]
 tipo: conceito

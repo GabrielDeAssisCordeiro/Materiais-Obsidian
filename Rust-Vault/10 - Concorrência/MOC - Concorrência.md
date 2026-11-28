@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Concorrência"
 tags: [moc]
 aliases: ["Concorrência"]
 tipo: moc

@@ -11,7 +11,7 @@ nivel: avancado
 relacionados:
   - "[[MOC - IA, Governança e Boas Práticas]]"
   - "[[Riscos de IA em Segurança]]"
-  - "[[Human in the Loop - Automação]]"
+  - "[[Human-in-the-Loop]]"
   - "[[Triagem Automática de Alertas]]"
 ---
 
@@ -38,7 +38,7 @@ LLMs são bons em **linguagem**: resumir, classificar, extrair, traduzir e expli
 
 1. **Saída estruturada e validada:** o modelo devolve JSON conforme um esquema; o código valida e rejeita o que não conferir.
 2. **Lista de ações permitidas (allowlist):** o modelo só *sugere* ações de um catálogo fechado.
-3. **Humano no circuito** para ações acima de determinado risco ([[Human in the Loop - Automação]]).
+3. **Humano no circuito** para ações acima de determinado risco ([[Human-in-the-Loop]]).
 4. **Contexto mínimo:** enviar apenas os dados necessários (minimização, [[Aspectos Legais e LGPD]]).
 5. **Fundamentação (grounding):** exigir que a resposta cite os registros usados, e verificar.
 

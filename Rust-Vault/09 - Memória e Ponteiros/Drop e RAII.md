@@ -1,4 +1,5 @@
 ---
+titulo: "Drop e RAII"
 tags: [rust, memoria]
 aliases: ["Drop", "destrutor", "drop()", "mem::forget"]
 tipo: conceito

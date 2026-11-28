@@ -46,7 +46,7 @@ flowchart LR
 - Suba um nível por vez; saltar etapas gera automações frágeis.
 - Atrele cada transição a métricas ([[Métricas - MTTD, MTTR, Falso Positivo e ROI]]).
 - Padronize antes de orquestrar: ferramenta cara sobre processo caótico não resolve.
-- Reavalie semestralmente e relacione ao [[Framework NIST CSF]].
+- Reavalie semestralmente e relacione ao [[NIST CSF]].
 
 ## Erros comuns
 - Comprar plataforma SOAR no nível 1, sem processos documentados.

@@ -1,6 +1,7 @@
 ---
 titulo: "Listas (list)"
 tags: [python, basico, estruturas-de-dados, listas]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "02 - Controle de Fluxo e Estruturas de Dados"
@@ -400,5 +401,3 @@ for i, item in enumerate(compras, start=1):
 ---
 
 ⬅️ [[02 - Controle de Fluxo e Estruturas de Dados/02 - Loops for e while|Loops]] | ➡️ [[02 - Controle de Fluxo e Estruturas de Dados/04 - Tuplas|Tuplas]]
-
-#python #basico #listas #estruturas-de-dados #slicing #copia

@@ -6,7 +6,7 @@ tipo: indice
 nivel: iniciante
 padrao: C++20
 criado: 2026-10-24
-relacionados: ["[[Home - Cpp]]", "[[MOC - Checklists e Roteiros - Cpp]]", "[[Trilha de aprendizado - Cpp]]"]
+relacionados: ["[[Home - Cpp]]", "[[MOC - Material de Apoio - Cpp]]", "[[Trilha de aprendizado - Cpp]]"]
 ---
 
 # Índice - Cpp
@@ -44,12 +44,12 @@ Todas as notas do material em ordem alfabética. O número entre parênteses é 
 - [[Catálogo de Armadilhas e UB]] (18)
 - [[Catch2 e doctest]] (13)
 - [[ccache]] (12)
-- [[Cheat Sheet da STL]] (18)
-- [[Cheat Sheet de CMake]] (18)
-- [[Cheat Sheet de GDB - Cpp]] (18)
-- [[Cheat Sheet de Sintaxe - Cpp]] (18)
-- [[Cheat Sheet de Smart Pointers]] (18)
-- [[Cheat Sheet de Templates]] (18)
+- [[Cheat Sheet - CMake]] (18)
+- [[Cheat Sheet - GDB - Cpp]] (18)
+- [[Cheat Sheet - Sintaxe - Cpp]] (18)
+- [[Cheat Sheet - Smart Pointers]] (18)
+- [[Cheat Sheet - STL]] (18)
+- [[Cheat Sheet - Templates]] (18)
 - [[Checklist de Desempenho e Segurança]] (20)
 - [[Checklist de Novo Projeto - Cpp]] (20)
 - [[Checklist de Revisão de Código - Cpp]] (20)
@@ -100,7 +100,7 @@ Todas as notas do material em ordem alfabética. O número entre parênteses é 
 - [[Declaração vs Definição e ODR]] (11)
 - [[default e delete]] (04)
 - [[Deleters Customizados]] (05)
-- [[Depuração com GDB LLDB e Visual Studio]] (12)
+- [[Depuração com GDB, LLDB e Visual Studio]] (12)
 - [[deque]] (07)
 - [[Desafios Avançados]] (19)
 
@@ -193,12 +193,12 @@ Todas as notas do material em ordem alfabética. O número entre parênteses é 
 - [[MOC - Básico da Linguagem - Cpp]] (02)
 - [[MOC - Bibliotecas]] (14)
 - [[MOC - Build e Ferramentas]] (12)
-- [[MOC - Checklists e Roteiros - Cpp]] (20)
 - [[MOC - Classes e POO]] (04)
 - [[MOC - Concorrência e Corrotinas]] (10)
 - [[MOC - Erros e Exceções]] (08)
 - [[MOC - Exercícios - Cpp]] (19)
 - [[MOC - Fundamentos - Cpp]] (01)
+- [[MOC - Material de Apoio - Cpp]] (20)
 - [[MOC - Módulos e Organização]] (11)
 - [[MOC - Ponteiros e Memória]] (03)
 - [[MOC - Projetos - Cpp]] (17)
@@ -240,15 +240,15 @@ Todas as notas do material em ordem alfabética. O número entre parênteses é 
 - [[Pré-processador e Macros]] (11)
 - [[Primeiro Programa]] (01)
 - [[Profiling e Benchmarking]] (16)
-- [[Projeto 1 - Calculadora de Expressões]] (17)
-- [[Projeto 2 - Gerenciador de Tarefas CLI]] (17)
-- [[Projeto 3 - Biblioteca de Matrizes]] (17)
-- [[Projeto 4 - Thread Pool]] (17)
-- [[Projeto 5 - Servidor de Chat TCP]] (17)
-- [[Projeto 6 - Compressor Huffman]] (17)
-- [[Projeto 7 - Máquina Virtual de Bytecode]] (17)
-- [[Projeto 8 - Jogo da Vida]] (17)
-- [[Projeto 9 - Parser JSON]] (17)
+- [[Projeto 01 - Calculadora de Expressões]] (17)
+- [[Projeto 02 - Gerenciador de Tarefas CLI]] (17)
+- [[Projeto 03 - Biblioteca de Matrizes]] (17)
+- [[Projeto 04 - Thread Pool]] (17)
+- [[Projeto 05 - Servidor de Chat TCP]] (17)
+- [[Projeto 06 - Compressor Huffman]] (17)
+- [[Projeto 07 - Máquina Virtual de Bytecode]] (17)
+- [[Projeto 08 - Jogo da Vida]] (17)
+- [[Projeto 09 - Parser JSON]] (17)
 
 ## Q
 
@@ -263,7 +263,7 @@ Todas as notas do material em ordem alfabética. O número entre parênteses é 
 - [[Referências - Cpp]] (03)
 - [[Referências Universais e Perfect Forwarding]] (05)
 - [[Regra do 0, 3 e 5]] (05)
-- [[Roteiro Semanal]] (20)
+- [[Roteiro de Estudo - Cpp]] (20)
 
 ## S
 
@@ -301,7 +301,7 @@ Todas as notas do material em ordem alfabética. O número entre parênteses é 
 
 - [[Tabela de Erros de Compilador e Linker]] (18)
 - [[TBB e OpenMP]] (10)
-- [[Template - Exercício]] (Templates)
+- [[Template - Exercício - Cpp]] (Templates)
 - [[Template - Nota de Conceito - Cpp]] (Templates)
 - [[Templates de Classe]] (06)
 - [[Templates de Função]] (06)

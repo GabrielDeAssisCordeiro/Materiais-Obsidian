@@ -1,4 +1,5 @@
 ---
+titulo: "Módulos e mod"
 tags: [rust, modulos]
 aliases: ["mod", "módulo inline", "módulo em arquivo"]
 tipo: conceito

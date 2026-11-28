@@ -1,4 +1,5 @@
 ---
+titulo: "Princípio do Menor Privilégio"
 tags:
   - fundamentos
   - seguranca
@@ -54,3 +55,6 @@ Pegue um programa que você usa (ex.: um script de backup) e escreva a lista mí
 - [[Capabilities do Linux]]
 - [[Superfície de Ataque]]
 - [[Isolamento e Contenção]]
+- [[Escopos e Menor Privilégio]] — mesmo assunto, visão de Cibersegurança
+- [[Princípio do menor privilégio - Docker]] — mesmo assunto, visão de Docker
+- [[Privilégio Mínimo e Hardening de Containers]] — mesmo assunto, visão de Cibersegurança

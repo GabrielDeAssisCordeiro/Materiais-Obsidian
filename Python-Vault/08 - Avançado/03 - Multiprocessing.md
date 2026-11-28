@@ -1,6 +1,7 @@
 ---
 titulo: "Multiprocessing: paralelismo de verdade"
 tags: [python, avancado, gil]
+tipo: conceito
 nivel: avancado
 criado: 2026-10-09
 modulo: "08 - Avançado"
@@ -176,5 +177,3 @@ if __name__ == "__main__":
 ---
 
 ⬅️ [[08 - Avançado/02 - Asyncio|Asyncio]] | ➡️ [[08 - Avançado/04 - CPython Internals|CPython Internals]]
-
-#python #avancado #multiprocessing #paralelismo #cpu-bound

@@ -1,4 +1,5 @@
 ---
+titulo: "Conceitos equivalentes em outras linguagens"
 tags: [rust, referencia, comparacao]
 aliases: ["Rust para quem vem de outras linguagens", "Tradução de conceitos", "Rosetta"]
 tipo: referencia

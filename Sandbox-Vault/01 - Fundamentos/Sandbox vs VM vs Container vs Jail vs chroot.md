@@ -1,4 +1,5 @@
 ---
+titulo: "Sandbox vs VM vs Container vs Jail vs chroot"
 tags:
   - fundamentos
 aliases:

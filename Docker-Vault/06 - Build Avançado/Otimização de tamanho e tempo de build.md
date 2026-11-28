@@ -1,4 +1,5 @@
 ---
+titulo: "Otimização de tamanho e tempo de build"
 tags:
   - docker
   - build-avancado

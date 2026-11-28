@@ -1,4 +1,5 @@
 ---
+titulo: "Trilha de aprendizado - Sandbox"
 tags:
   - referencia
 aliases: []
@@ -16,7 +17,7 @@ relacionados:
 2. [[Princípio do Menor Privilégio]] e [[Isolamento e Contenção]]
 3. [[Sandbox vs VM vs Container vs Jail vs chroot]]
 4. [[Criar Sandbox com Windows Sandbox]] ou [[Criar Sandbox com Docker]]
-5. [[Exercícios - Iniciante]] e [[Flashcards - Fundamentos]]
+5. [[Exercícios - Iniciante - Sandbox]] e [[Flashcards - Fundamentos]]
 
 ## Nível 2 — Intermediário
 1. [[Namespaces do Linux]], [[Cgroups]], [[Capabilities do Linux]], [[Seccomp]]
@@ -24,7 +25,7 @@ relacionados:
 3. [[Criar Sandbox com VMs]] e [[Snapshots e Reversão]]
 4. [[Endurecimento (Hardening)]], [[Limites de Recursos]], [[Logs e Monitoramento]]
 5. [[Caso - CI e CD]], [[Ambientes Efêmeros]]
-6. [[Exercícios - Intermediário]]
+6. [[Exercícios - Intermediário - Sandbox]]
 
 ## Nível 3 — Avançado
 1. [[Sandbox por MicroVMs]], [[Sandbox por Kernel em Espaço de Usuário]], [[Sandbox por WebAssembly]]
@@ -32,7 +33,7 @@ relacionados:
 3. [[Modelo de Ameaças]] e [[Defesa em Profundidade]]
 4. [[Laboratório de Análise de Malware]] e [[Evasão de Sandbox por Malware]]
 5. [[Sandbox para Código Gerado por IA]] e [[Prompt Injection e seus Riscos]]
-6. [[Exercícios - Avançado]]
+6. [[Exercícios - Avançado - Sandbox]]
 
 ```mermaid
 flowchart LR

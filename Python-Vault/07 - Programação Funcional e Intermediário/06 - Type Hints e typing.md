@@ -1,6 +1,7 @@
 ---
 titulo: "Type Hints e o módulo typing"
 tags: [python, intermediario, tipos]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-09
 modulo: "07 - Programação Funcional e Intermediário"
@@ -396,5 +397,3 @@ print(f.__annotations__)
 ---
 
 ⬅️ [[07 - Programação Funcional e Intermediário/05 - Context Managers Avançados|Context Managers Avançados]] | ➡️ [[07 - Programação Funcional e Intermediário/07 - Exercícios de Programação Funcional e Intermediário|Exercícios do Módulo 07]]
-
-#python #intermediario #type-hints #typing #mypy #generics #protocol

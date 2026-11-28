@@ -93,5 +93,3 @@ def assinatura_valida(corpo: bytes, assinatura_recebida: str, segredo: bytes) ->
 - [[Modelagem de Ameaças - STRIDE e PASTA]]
 - [[NIST CSF]]
 - [[MOC - Fundamentos - Integração]]
-
-#seguranca/fundamentos/cia #seguranca/principios

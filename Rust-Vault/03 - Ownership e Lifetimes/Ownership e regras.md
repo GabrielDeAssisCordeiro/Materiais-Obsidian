@@ -1,4 +1,5 @@
 ---
+titulo: "Ownership e regras"
 tags: [rust, ownership]
 aliases: ["Propriedade", "Ownership", "dono do valor"]
 tipo: conceito

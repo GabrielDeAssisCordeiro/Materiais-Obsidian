@@ -1,4 +1,5 @@
 ---
+titulo: "Mocks e injeção de dependência"
 tags: [rust, testes, traits]
 aliases: ["mockall", "injeção de dependência", "test double"]
 tipo: conceito

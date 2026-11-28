@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Web viewer"
 tags: [plugins-core, core]
 aliases: []
 tipo: plugin-core

@@ -1,4 +1,5 @@
 ---
+titulo: "Permissões de Agentes de IA"
 tags:
   - ia
   - agentes

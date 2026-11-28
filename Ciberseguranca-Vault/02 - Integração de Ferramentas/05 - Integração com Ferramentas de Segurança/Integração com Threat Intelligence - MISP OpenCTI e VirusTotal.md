@@ -12,7 +12,7 @@ criado: 2026-10-26
 relacionados:
   - "[[Normalização de Dados - OCSF ECS CEF STIX e TAXII]]"
   - "[[Ferramentas de Detecção e Resposta - EDR SIEM SOAR]]"
-  - "[[MITRE ATT&CK - Integração]]"
+  - "[[MITRE ATT&CK]]"
 ---
 
 # Integração com Threat Intelligence - MISP OpenCTI e VirusTotal
@@ -116,8 +116,6 @@ print(len(resp), "atributos encontrados")
 
 - [[Normalização de Dados - OCSF ECS CEF STIX e TAXII]]
 - [[Ferramentas de Detecção e Resposta - EDR SIEM SOAR]]
-- [[MITRE ATT&CK - Integração]]
+- [[MITRE ATT&CK]]
 - [[Rate Limiting]]
 - [[MOC - Integração com Ferramentas de Segurança]]
-
-#seguranca/integracao/threat-intel #seguranca/integracao/misp #seguranca/integracao/virustotal

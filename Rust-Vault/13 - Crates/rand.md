@@ -1,4 +1,5 @@
 ---
+titulo: "rand"
 tags: [rust, crates]
 aliases: ["rand", "números aleatórios", "random"]
 tipo: ferramenta

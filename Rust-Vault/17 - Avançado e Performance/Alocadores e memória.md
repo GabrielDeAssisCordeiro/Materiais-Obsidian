@@ -1,4 +1,5 @@
 ---
+titulo: "Alocadores e memória"
 tags: [rust, performance, memoria]
 aliases: ["alocador", "GlobalAlloc", "bump allocator"]
 tipo: conceito

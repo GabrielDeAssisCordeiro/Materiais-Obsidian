@@ -121,4 +121,6 @@ spec:
 - [[Auditoria e Logs de Ações]]
 - [[MOC - Segurança da Própria Ferramenta]]
 
-#seguranca/ferramenta/hardening #seguranca/containers #seguranca/principios/menor-privilegio
+- [[Escopos e Menor Privilégio]] — mesmo assunto, visão de Cibersegurança
+- [[Princípio do Menor Privilégio]] — mesmo assunto, visão de Sandbox
+- [[Princípio do menor privilégio - Docker]] — mesmo assunto, visão de Docker

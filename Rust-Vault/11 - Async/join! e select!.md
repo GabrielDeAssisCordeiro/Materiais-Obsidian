@@ -1,4 +1,5 @@
 ---
+titulo: "join! e select!"
 tags: [rust, async, tokio]
 aliases: ["join!", "select!", "try_join!"]
 tipo: conceito

@@ -1,4 +1,5 @@
 ---
+titulo: "Doc tests"
 tags: [rust, testes, documentacao]
 aliases: ["testes na documentação"]
 tipo: conceito

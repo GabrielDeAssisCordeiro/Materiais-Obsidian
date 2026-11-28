@@ -1,4 +1,5 @@
 ---
+titulo: "cargo test"
 tags: [rust, testes, cargo]
 aliases: ["--nocapture", "--test-threads", "filtro de testes"]
 tipo: ferramenta

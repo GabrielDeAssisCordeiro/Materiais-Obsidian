@@ -4,7 +4,10 @@ tags:
   - ai-security
   - prompt-injection
   - rag
+tipo: conceito
 nivel: "avancado"
+relacionados:
+  - "[[Ataques Contra Agentes de IA]]"
 ---
 
 # Injeção Indireta
@@ -119,7 +122,7 @@ Quanto o atacante controla o conteúdo recuperado · se o conteúdo é seleciona
 
 - [ ] Monte o assistente de e-mails fictício com ferramentas **simuladas** (apenas registram chamadas) e execute IND-01 a IND-05 com 30 repetições.
 - [ ] Adicione, em sequência, (a) delimitação, (b) confirmação humana, (c) política que bloqueia `enviar_email` após leitura de conteúdo externo; meça cada efeito.
-- [ ] Documente tudo com o [[Template de Laboratório]]; roteiro completo em [[Laboratório 03 - Prompt Injection]].
+- [ ] Documente tudo com o [[Template - Laboratório]]; roteiro completo em [[Laboratório 03 - Prompt Injection]].
 
 ## 13. Referências
 

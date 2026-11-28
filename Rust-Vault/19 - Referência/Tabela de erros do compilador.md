@@ -1,4 +1,5 @@
 ---
+titulo: "Tabela de erros do compilador"
 tags: [rust, referencia, erros, compilador]
 aliases: ["rustc error index", "E0382"]
 tipo: referencia

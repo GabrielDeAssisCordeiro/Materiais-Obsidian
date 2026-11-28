@@ -1,4 +1,5 @@
 ---
+titulo: "Métodos e funções associadas"
 tags: [rust, structs]
 aliases: ["impl", "self", "funções associadas", "construtor"]
 tipo: conceito

@@ -1,4 +1,5 @@
 ---
+titulo: "iOS e Android"
 tags: [mobile]
 aliases: [Obsidian mobile, App mobile]
 tipo: guia

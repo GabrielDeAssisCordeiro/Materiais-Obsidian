@@ -104,5 +104,3 @@ class TokenProvider:
 - [[API Keys e Gestão de Credenciais]]
 - [[mTLS]]
 - [[MOC - APIs e Autenticação]]
-
-#seguranca/api/oauth #seguranca/api/oidc #seguranca/autenticacao

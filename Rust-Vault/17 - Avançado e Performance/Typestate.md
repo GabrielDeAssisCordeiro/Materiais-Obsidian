@@ -1,4 +1,5 @@
 ---
+titulo: "Typestate"
 tags: [rust, avancado, padroes, tipos]
 aliases: ["typestate pattern", "máquina de estados em tipos", "estado em tipos"]
 tipo: padrao

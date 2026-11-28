@@ -1,4 +1,5 @@
 ---
+titulo: "Volume vs bind mount vs tmpfs"
 tags:
   - docker
   - volumes
@@ -6,7 +7,7 @@ tags:
   - comparativo
 aliases:
   - Volume vs bind mount
-tipo: comparativo
+tipo: comparacao
 nivel: iniciante
 criado: 2026-10-24
 relacionados:

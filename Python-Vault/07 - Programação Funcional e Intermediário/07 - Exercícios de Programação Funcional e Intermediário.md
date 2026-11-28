@@ -1,6 +1,7 @@
 ---
 titulo: "Exercícios do Módulo 07"
 tags: [python, intermediario, exercicios, funcional, decorators, generators]
+tipo: exercicio
 nivel: intermediario
 criado: 2026-10-09
 modulo: "07 - Programação Funcional e Intermediário"
@@ -301,5 +302,3 @@ Requisitos:
 ---
 
 ⬅️ [[07 - Programação Funcional e Intermediário/06 - Type Hints e typing|Type Hints e typing]]
-
-#python #intermediario #exercicios #funcional #decorators #generators #typing

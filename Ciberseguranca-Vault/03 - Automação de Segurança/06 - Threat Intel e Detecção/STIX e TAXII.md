@@ -26,7 +26,7 @@ Entender os padrões abertos para representar e transportar inteligência de ame
 
 **Objetos principais do STIX 2.1:**
 
-- **Domain Objects (SDO):** Indicator, Malware, Threat Actor, Campaign, Attack Pattern (técnicas do [[Framework MITRE ATT&CK]]), Vulnerability, Identity, Report, Course of Action.
+- **Domain Objects (SDO):** Indicator, Malware, Threat Actor, Campaign, Attack Pattern (técnicas do [[MITRE ATT&CK]]), Vulnerability, Identity, Report, Course of Action.
 - **Relationship Objects (SRO):** ligam objetos (por exemplo, um Indicator "indicates" um Malware; um Campaign "uses" um Attack Pattern) e Sighting (observações).
 - **Cyber Observable Objects (SCO):** artefatos concretos, como endereço IP, domínio, arquivo.
 

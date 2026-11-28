@@ -1,4 +1,5 @@
 ---
+titulo: "Advanced Tables"
 tags: [plugins-comunidade, plugin]
 aliases: [Tabelas avançadas, Advanced Tables plugin]
 tipo: plugin

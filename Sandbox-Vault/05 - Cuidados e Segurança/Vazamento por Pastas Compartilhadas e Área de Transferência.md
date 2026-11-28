@@ -1,4 +1,5 @@
 ---
+titulo: "Vazamento por Pastas Compartilhadas e Área de Transferência"
 tags:
   - seguranca
 aliases:

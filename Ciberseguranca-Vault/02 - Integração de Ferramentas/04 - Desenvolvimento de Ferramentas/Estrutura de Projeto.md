@@ -115,5 +115,3 @@ testpaths = ["tests"]
 - [[CLI de Segurança]]
 - [[SDLC e SSDLC]]
 - [[MOC - Desenvolvimento de Ferramentas]]
-
-#seguranca/desenvolvimento/estrutura #seguranca/desenvolvimento/boas-praticas

@@ -11,7 +11,7 @@ nivel: intermediario
 criado: 2026-10-26
 relacionados:
   - "[[GitHub Actions]]"
-  - "[[Security Gates e Shift-Left]]"
+  - "[[Shift Left]]"
   - "[[Pré-commit Hooks]]"
 ---
 
@@ -110,9 +110,7 @@ pipeline {
 ## Veja também
 
 - [[GitHub Actions]]
-- [[Security Gates e Shift-Left]]
+- [[Shift Left]]
 - [[Pré-commit Hooks]]
 - [[Assinatura de Artefatos - Sigstore e cosign]]
 - [[MOC - DevSecOps e CI-CD]]
-
-#seguranca/devsecops/gitlab-ci #seguranca/devsecops/jenkins #seguranca/ci-cd

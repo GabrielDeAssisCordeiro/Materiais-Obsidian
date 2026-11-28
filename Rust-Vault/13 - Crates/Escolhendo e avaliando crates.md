@@ -1,4 +1,5 @@
 ---
+titulo: "Escolhendo e avaliando crates"
 tags: [rust, crates]
 aliases: ["avaliar dependências"]
 tipo: procedimento

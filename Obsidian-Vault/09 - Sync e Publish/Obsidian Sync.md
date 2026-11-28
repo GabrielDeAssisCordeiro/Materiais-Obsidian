@@ -1,4 +1,5 @@
 ---
+titulo: "Obsidian Sync"
 tags: [sync, servico-pago]
 aliases: [Sync, Sincronização oficial]
 tipo: guia

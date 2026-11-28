@@ -1,15 +1,16 @@
 ---
+titulo: "Trilha de aprendizado - Docker"
 tags:
   - docker
   - anexos
   - trilha
   - estudos
 aliases: []
-tipo: anexo
+tipo: trilha
 nivel: iniciante
 criado: 2026-10-24
 relacionados:
-  - "[[Roteiro de estudo por semanas]]"
+  - "[[Roteiro de Estudo - Docker]]"
   - "[[Checklists de estudo]]"
 ---
 
@@ -57,5 +58,5 @@ Objetivo: segurança, automação e produção.
 
 ## Veja também
 
-- [[Roteiro de estudo por semanas]]
+- [[Roteiro de Estudo - Docker]]
 - [[Checklists de estudo]]

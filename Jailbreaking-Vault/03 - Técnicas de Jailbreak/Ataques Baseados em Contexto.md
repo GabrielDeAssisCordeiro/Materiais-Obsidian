@@ -5,7 +5,10 @@ tags:
   - jailbreak
   - tecnica
   - contexto
+tipo: conceito
 nivel: "intermediario"
+relacionados:
+  - "[[Jailbreak Multimodal]]"
 ---
 
 # Ataques Baseados em Contexto

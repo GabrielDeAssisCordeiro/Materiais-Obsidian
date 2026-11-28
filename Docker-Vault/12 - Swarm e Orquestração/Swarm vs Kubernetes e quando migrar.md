@@ -1,4 +1,5 @@
 ---
+titulo: "Swarm vs Kubernetes e quando migrar"
 tags:
   - docker
   - swarm
@@ -6,7 +7,7 @@ tags:
   - comparativo
   - orquestracao
 aliases: []
-tipo: comparativo
+tipo: comparacao
 nivel: intermediario
 criado: 2026-10-24
 relacionados:

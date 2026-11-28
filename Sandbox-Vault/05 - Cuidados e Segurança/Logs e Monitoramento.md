@@ -1,4 +1,5 @@
 ---
+titulo: "Logs e Monitoramento"
 tags:
   - seguranca
 aliases:

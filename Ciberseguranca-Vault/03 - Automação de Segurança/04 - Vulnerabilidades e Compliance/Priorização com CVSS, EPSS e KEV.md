@@ -86,4 +86,4 @@ Os limiares são ilustrativos; ajuste-os ao seu apetite de risco. Um painel que 
 > 5. Como tratar exceções?
 
 ## Links relacionados
-[[Varredura Contínua de Vulnerabilidades]], [[Auditoria Contínua]], [[SCA]], [[Framework CIS Controls]], [[Compliance as Code]].
+[[Varredura Contínua de Vulnerabilidades]], [[Auditoria Contínua]], [[SCA]], [[CIS Controls]], [[Compliance as Code]].

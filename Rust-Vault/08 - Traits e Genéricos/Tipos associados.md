@@ -1,4 +1,5 @@
 ---
+titulo: "Tipos associados"
 tags: [rust, traits, genericos]
 aliases: ["associated types", "type Item", "Self::Item"]
 tipo: conceito

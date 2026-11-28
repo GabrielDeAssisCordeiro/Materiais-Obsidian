@@ -1,4 +1,5 @@
 ---
+titulo: "Editores e rust-analyzer"
 tags: [rust, fundamentos, ferramentas]
 aliases: ["rust-analyzer", "IDE para Rust"]
 tipo: ferramenta

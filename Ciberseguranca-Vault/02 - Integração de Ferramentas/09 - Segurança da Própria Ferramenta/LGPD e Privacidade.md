@@ -107,7 +107,5 @@ retencao:
 - [[Auditoria e Logs de Ações]]
 - [[Logging Estruturado]]
 - [[Gestão de Segredos na Ferramenta]]
-- [[Validacao de Entrada]]
+- [[Validação de Entrada]]
 - [[MOC - Segurança da Própria Ferramenta]]
-
-#seguranca/ferramenta/lgpd #seguranca/governanca/privacidade

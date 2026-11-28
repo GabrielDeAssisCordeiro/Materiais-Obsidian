@@ -1,4 +1,5 @@
 ---
+titulo: "Fluxo de diagnóstico de problemas"
 tags:
   - docker
   - observabilidade

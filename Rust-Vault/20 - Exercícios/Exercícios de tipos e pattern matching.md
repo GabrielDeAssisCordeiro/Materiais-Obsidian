@@ -1,4 +1,5 @@
 ---
+titulo: "Exercícios de tipos e pattern matching"
 tags: [rust, exercicios, structs, enums]
 aliases: ["Exercícios de enums"]
 tipo: exercicio

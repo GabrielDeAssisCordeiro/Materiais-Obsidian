@@ -1,4 +1,5 @@
 ---
+titulo: "SIMD e vetorização"
 tags: [rust, performance, simd]
 aliases: ["std::arch", "auto-vectorization", "portable simd", "wide"]
 tipo: conceito

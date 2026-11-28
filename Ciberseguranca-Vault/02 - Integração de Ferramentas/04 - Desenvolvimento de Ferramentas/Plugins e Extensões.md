@@ -100,5 +100,3 @@ def carregar_leitores() -> dict:
 - [[Testes - Unitários Integração e Contratos]]
 - [[SDLC e SSDLC]]
 - [[MOC - Desenvolvimento de Ferramentas]]
-
-#seguranca/desenvolvimento/plugins #seguranca/desenvolvimento/extensibilidade

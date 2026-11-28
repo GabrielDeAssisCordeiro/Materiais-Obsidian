@@ -1,6 +1,7 @@
 ---
 titulo: "Exceções Personalizadas"
 tags: [python, intermediario, excecoes, poo]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "05 - Tratamento de Erros e Arquivos"
@@ -266,7 +267,6 @@ class CampoInvalidoError(CadastroError, ValueError):
         self.campo, self.valor, self.motivo = campo, valor, motivo
         super().__init__(f"{campo}={valor!r} inválido: {motivo}")
 
-
 def validar_cadastro(dados: dict) -> dict:
     """Valida os dados de um novo usuário.
 
@@ -286,7 +286,6 @@ def validar_cadastro(dados: dict) -> dict:
         raise CampoInvalidoError("idade", idade, "deve ser inteiro entre 0 e 130")
 
     return dados
-
 
 testes = [
     {"nome": "Ada", "email": "ada@x.com", "idade": 36},
@@ -375,5 +374,3 @@ for t in testes:
 ---
 
 ⬅️ [[05 - Tratamento de Erros e Arquivos/01 - try except else finally|try / except / else / finally]] | ➡️ [[05 - Tratamento de Erros e Arquivos/03 - Arquivos Texto CSV e JSON|Arquivos: texto, CSV e JSON]]
-
-#python #intermediario #excecoes #excecoes-personalizadas #raise #hierarquia

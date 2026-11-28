@@ -1,4 +1,5 @@
 ---
+titulo: "Cheat Sheet - Isolamento no Linux"
 tags:
   - referencia
 aliases:

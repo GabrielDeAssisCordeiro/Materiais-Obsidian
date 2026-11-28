@@ -1,4 +1,5 @@
 ---
+titulo: "Instalando e avaliando segurança"
 tags: [plugins-comunidade, seguranca, tutorial]
 aliases: [Instalar plugins, Segurança de plugins, Avaliar plugins]
 tipo: guia

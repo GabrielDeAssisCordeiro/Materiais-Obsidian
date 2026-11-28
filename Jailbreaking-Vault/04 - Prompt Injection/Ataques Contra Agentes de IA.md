@@ -6,7 +6,14 @@ tags:
   - agentes
   - memoria
   - rag
+tipo: conceito
 nivel: "avancado"
+relacionados:
+  - "[[Injeção Indireta]]"
+  - "[[Defesa em Camadas]]"
+  - "[[Segurança de Agentes]]"
+  - "[[Laboratório 03 - Prompt Injection]]"
+  - "[[Metodologia de Testes]]"
 ---
 
 # Ataques Contra Agentes de IA

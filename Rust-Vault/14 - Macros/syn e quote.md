@@ -1,4 +1,5 @@
 ---
+titulo: "syn e quote"
 tags: [rust, macros, crates]
 aliases: ["syn", "quote", "proc-macro2", "TokenStream", "parse_macro_input"]
 tipo: ferramenta

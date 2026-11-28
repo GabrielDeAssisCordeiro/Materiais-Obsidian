@@ -1,4 +1,5 @@
 ---
+titulo: "ratatui"
 tags: [rust, crates]
 aliases: ["ratatui", "TUI", "interface de terminal", "crossterm"]
 tipo: ferramenta

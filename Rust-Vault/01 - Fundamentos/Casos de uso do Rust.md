@@ -1,4 +1,5 @@
 ---
+titulo: "Casos de uso do Rust"
 tags: [rust, fundamentos]
 aliases: ["Onde Rust é usado"]
 tipo: conceito

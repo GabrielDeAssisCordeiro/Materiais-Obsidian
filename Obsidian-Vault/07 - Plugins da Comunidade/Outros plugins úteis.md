@@ -1,4 +1,5 @@
 ---
+titulo: "Outros plugins úteis"
 tags: [plugins-comunidade, plugin]
 aliases: [Mais plugins, Plugins recomendados]
 tipo: plugin

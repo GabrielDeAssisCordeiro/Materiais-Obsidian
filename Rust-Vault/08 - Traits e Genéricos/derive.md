@@ -1,4 +1,5 @@
 ---
+titulo: "derive"
 tags: [rust, traits]
 aliases: ["#[derive]", "implementação automática"]
 tipo: conceito

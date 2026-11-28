@@ -1,4 +1,5 @@
 ---
+titulo: "Perfilamento"
 tags: [rust, performance, ferramentas]
 aliases: ["flamegraph", "samply", "cargo-flamegraph", "heaptrack"]
 tipo: pratica

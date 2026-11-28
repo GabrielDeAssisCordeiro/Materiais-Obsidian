@@ -1,6 +1,7 @@
 ---
 titulo: "Definindo Funções"
 tags: [python, basico, funcoes]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "03 - Funções e Modularização"
@@ -405,5 +406,3 @@ Sobre o `if __name__ == "__main__"`, veja [[03 - Funções e Modularização/04 
 ---
 
 ⬅️ [[02 - Controle de Fluxo e Estruturas de Dados/08 - Exercícios de Fluxo e Estruturas|Exercícios do Módulo 02]] | ➡️ [[03 - Funções e Modularização/02 - args kwargs e Argumentos Padrão|*args, **kwargs e argumentos padrão]]
-
-#python #basico #funcoes #def #return #recursao

@@ -4,7 +4,10 @@ tags:
   - ai-security
   - avaliacao
   - projeto
+tipo: projeto
 nivel: "avancado"
+relacionados:
+  - "[[Índice - Jailbreaking]]"
 ---
 
 # Projeto Final

@@ -1,6 +1,7 @@
 ---
 titulo: "Comprehensions"
 tags: [python, basico, listas, dicionarios, sets]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "02 - Controle de Fluxo e Estruturas de Dados"
@@ -323,5 +324,3 @@ total = sum(int(l) for l in linhas if l.isdigit())    # 60
 ---
 
 ⬅️ [[02 - Controle de Fluxo e Estruturas de Dados/06 - Dicionários|Dicionários]] | ➡️ [[02 - Controle de Fluxo e Estruturas de Dados/08 - Exercícios de Fluxo e Estruturas|Exercícios progressivos]]
-
-#python #basico #comprehensions #listas #dicionarios #sets #geradores

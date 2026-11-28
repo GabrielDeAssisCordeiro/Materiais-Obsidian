@@ -1,4 +1,5 @@
 ---
+titulo: "Tipos de properties"
 tags: [properties, tipos]
 aliases: [Property types, Tipos de propriedades]
 tipo: referencia

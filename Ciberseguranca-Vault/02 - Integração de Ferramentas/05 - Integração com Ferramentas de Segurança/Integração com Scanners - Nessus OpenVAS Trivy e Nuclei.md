@@ -114,5 +114,3 @@ curl -s -k -H "X-ApiKeys: accessKey=$ACCESS; secretKey=$SECRET" \
 - [[Integração com Ticketing - Jira e GitHub Issues]]
 - [[Integração com SIEM - Splunk Elastic e Wazuh]]
 - [[MOC - Integração com Ferramentas de Segurança]]
-
-#seguranca/integracao/scanners #seguranca/integracao/trivy #seguranca/integracao/nuclei

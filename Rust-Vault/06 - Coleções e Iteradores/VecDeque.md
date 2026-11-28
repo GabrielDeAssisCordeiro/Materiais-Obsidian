@@ -1,4 +1,5 @@
 ---
+titulo: "VecDeque"
 tags: [rust, colecoes]
 aliases: ["VecDeque", "fila", "buffer circular"]
 tipo: tipo-de-dado

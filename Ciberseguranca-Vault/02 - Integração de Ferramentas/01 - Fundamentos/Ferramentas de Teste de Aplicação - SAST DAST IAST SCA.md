@@ -96,5 +96,3 @@ print(contar_severidades("resultado.sarif"))
 - [[OWASP Top 10 - Integração]]
 - [[Ferramentas de Detecção e Resposta - EDR SIEM SOAR]]
 - [[MOC - Fundamentos - Integração]]
-
-#seguranca/fundamentos/sast #seguranca/appsec/testes

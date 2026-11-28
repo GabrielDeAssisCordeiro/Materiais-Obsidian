@@ -1,4 +1,5 @@
 ---
+titulo: "Estratégias de rollout"
 tags:
   - docker
   - cicd

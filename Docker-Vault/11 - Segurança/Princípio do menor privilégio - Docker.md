@@ -1,4 +1,5 @@
 ---
+titulo: "Princípio do menor privilégio - Docker"
 tags:
   - docker
   - seguranca
@@ -94,3 +95,6 @@ Pegue um container seu e aplique as restrições do exemplo uma a uma. Anote qua
 - [[Checklist de segurança de containers]]
 - [[Riscos do --privileged]]
 - [[MOC - Segurança]]
+- [[Escopos e Menor Privilégio]] — mesmo assunto, visão de Cibersegurança
+- [[Princípio do Menor Privilégio]] — mesmo assunto, visão de Sandbox
+- [[Privilégio Mínimo e Hardening de Containers]] — mesmo assunto, visão de Cibersegurança

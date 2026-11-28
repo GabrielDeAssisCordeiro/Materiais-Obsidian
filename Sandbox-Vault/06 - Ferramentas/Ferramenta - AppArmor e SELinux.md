@@ -1,4 +1,5 @@
 ---
+titulo: "Ferramenta - AppArmor e SELinux"
 tags:
   - ferramentas
 aliases:
@@ -40,3 +41,5 @@ Verifique o status do LSM na sua distribuição e identifique o perfil aplicado 
 - [[Sandbox de Processo]]
 - [[Seccomp]]
 - [[MOC - Ferramentas]]
+- [[AppArmor e SELinux]] — mesmo assunto, visão de Docker
+- [[SELinux e AppArmor]] — mesmo assunto, visão de Sistemas Operacionais

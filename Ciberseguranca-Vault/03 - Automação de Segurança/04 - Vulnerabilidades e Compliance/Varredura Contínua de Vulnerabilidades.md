@@ -82,4 +82,4 @@ def ativos_afetados(cve_pacote, versao_vulneravel, inventario):
 > 4. O que significa varredura orientada a evento?
 
 ## Links relacionados
-[[Patch Management Automatizado]], [[Auditoria Contínua]], [[Hardening com CIS Benchmarks]], [[Framework CIS Controls]].
+[[Patch Management Automatizado]], [[Auditoria Contínua]], [[Hardening com CIS Benchmarks]], [[CIS Controls]].

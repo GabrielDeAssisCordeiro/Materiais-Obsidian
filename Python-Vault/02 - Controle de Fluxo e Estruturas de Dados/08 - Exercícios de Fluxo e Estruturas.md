@@ -1,6 +1,7 @@
 ---
 titulo: "Exercícios de Fluxo e Estruturas de Dados"
 tags: [python, basico, exercicios, pratica, estruturas-de-dados]
+tipo: exercicio
 nivel: iniciante
 criado: 2026-10-05
 modulo: "02 - Controle de Fluxo e Estruturas de Dados"
@@ -420,5 +421,3 @@ Exercícios **progressivos** para fixar o **Módulo 02**. Resolva sozinho(a) ant
 ➡️ [[03 - Funções e Modularização/01 - Definindo Funções|Módulo 03: Funções e Modularização]]
 
 ⬅️ [[02 - Controle de Fluxo e Estruturas de Dados/07 - Comprehensions|Comprehensions]] · ⬆️ [[Índice - Python|Índice]]
-
-#python #basico #exercicios #pratica #estruturas-de-dados #fluxo

@@ -104,5 +104,3 @@ class ClienteAPI:
 - [[OpenAPI]]
 - [[OWASP Top 10 - Integração]]
 - [[MOC - APIs e Autenticação]]
-
-#seguranca/api/rest #seguranca/integracao/api

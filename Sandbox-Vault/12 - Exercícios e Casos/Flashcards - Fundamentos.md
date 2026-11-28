@@ -1,8 +1,9 @@
 ---
+titulo: "Flashcards - Fundamentos"
 tags:
   - exercicios
 aliases: []
-tipo: flashcards
+tipo: revisao
 nivel: iniciante
 criado: 2026-10-24
 relacionados:

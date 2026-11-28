@@ -4,6 +4,7 @@ tags:
   - ai-security
   - trilha
   - avaliacao
+tipo: trilha
 nivel: iniciante
 ---
 

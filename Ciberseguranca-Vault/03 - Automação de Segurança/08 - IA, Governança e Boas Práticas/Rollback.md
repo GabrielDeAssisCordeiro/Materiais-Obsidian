@@ -95,4 +95,4 @@ def reverter_execucao(registro):
 > 4. Qual o papel do TTL como reversão automática?
 
 ## Links relacionados
-[[Lab - Bloqueio Automatizado]], [[Lab - Rotação de Credenciais]], [[Governança da Automação]], [[Human in the Loop - Automação]].
+[[Laboratório 06 - Bloqueio Automatizado]], [[Laboratório 04 - Rotação de Credenciais]], [[Governança da Automação]], [[Human-in-the-Loop]].

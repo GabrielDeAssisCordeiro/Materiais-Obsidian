@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Gravador de áudio"
 tags: [plugins-core, core]
 aliases: []
 tipo: plugin-core

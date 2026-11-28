@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Recuperação de arquivos"
 tags: [plugins-core, core]
 aliases: []
 tipo: plugin-core

@@ -1,4 +1,5 @@
 ---
+titulo: "Estruturas aninhadas e modelagem"
 tags: [rust, structs, enums]
 aliases: ["modelagem de domínio"]
 tipo: exemplo

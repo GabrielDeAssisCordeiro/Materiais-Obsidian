@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - IA e Novidades"
 tags:
   - docker
   - moc

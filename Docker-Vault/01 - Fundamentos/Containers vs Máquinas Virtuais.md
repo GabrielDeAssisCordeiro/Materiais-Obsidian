@@ -1,4 +1,5 @@
 ---
+titulo: "Containers vs Máquinas Virtuais"
 tags:
   - docker
   - fundamentos
@@ -6,7 +7,7 @@ tags:
 aliases:
   - Container vs VM
   - Docker vs VM
-tipo: comparativo
+tipo: comparacao
 nivel: iniciante
 criado: 2026-10-24
 relacionados:

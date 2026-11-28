@@ -11,7 +11,7 @@ nivel: intermediario
 criado: 2026-10-26
 relacionados:
   - "[[SDLC e SSDLC]]"
-  - "[[MITRE ATT&CK - Integração]]"
+  - "[[MITRE ATT&CK]]"
   - "[[Modelo CIA e Princípios de Segurança]]"
 ---
 
@@ -79,7 +79,7 @@ ameacas = [
 - Faça a modelagem em sessões curtas e recorrentes, com desenvolvedores presentes.
 - Revise o modelo a cada mudança arquitetural relevante.
 - Converta cada ameaça em item rastreável (ticket) com dono.
-- Combine STRIDE com [[MITRE ATT&CK - Integração]] para conectar ameaças a técnicas conhecidas.
+- Combine STRIDE com [[MITRE ATT&CK]] para conectar ameaças a técnicas conhecidas.
 
 ## Erros comuns
 
@@ -99,8 +99,6 @@ ameacas = [
 ## Veja também
 
 - [[SDLC e SSDLC]]
-- [[MITRE ATT&CK - Integração]]
+- [[MITRE ATT&CK]]
 - [[Modelo CIA e Princípios de Segurança]]
 - [[MOC - Fundamentos - Integração]]
-
-#seguranca/fundamentos/threat-modeling #seguranca/design

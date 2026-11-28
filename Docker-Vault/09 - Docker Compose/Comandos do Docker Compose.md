@@ -1,4 +1,5 @@
 ---
+titulo: "Comandos do Docker Compose"
 tags:
   - docker
   - compose
@@ -12,7 +13,7 @@ relacionados:
   - "[[Visão geral do Docker Compose]]"
   - "[[Compose Watch]]"
   - "[[Projetos nomeados no Compose]]"
-  - "[[Cheat sheet de comandos Docker]]"
+  - "[[Cheat Sheet - comandos Docker]]"
 ---
 
 # Comandos do Docker Compose
@@ -66,5 +67,5 @@ Use `up`, `ps`, `logs`, `exec`, `run --rm` e `down` na stack do exemplo e descre
 - [[Visão geral do Docker Compose]]
 - [[Compose Watch]]
 - [[Projetos nomeados no Compose]]
-- [[Cheat sheet de comandos Docker]]
+- [[Cheat Sheet - comandos Docker]]
 - [[MOC - Docker Compose]]

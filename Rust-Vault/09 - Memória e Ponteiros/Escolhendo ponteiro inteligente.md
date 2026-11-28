@@ -1,4 +1,5 @@
 ---
+titulo: "Escolhendo ponteiro inteligente"
 tags: [rust, memoria, ponteiros, comparacao]
 aliases: ["qual ponteiro usar", "Cow", "resumo de smart pointers"]
 tipo: comparacao

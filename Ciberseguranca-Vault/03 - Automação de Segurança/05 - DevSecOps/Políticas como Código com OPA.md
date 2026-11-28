@@ -75,7 +75,7 @@ opa test politicas/ -v
 - Mensagens devem dizer o que está errado e como corrigir.
 - Gerencie exceções por dados (listas com validade), não alterando a política.
 - Versione e promova políticas como código, com revisão ([[Ciclo de Vida da Automação]]).
-- Alinhe políticas a controles do [[Framework CIS Controls]].
+- Alinhe políticas a controles do [[CIS Controls]].
 
 ## Erros comuns
 - Ativar bloqueio de imediato e quebrar equipes.

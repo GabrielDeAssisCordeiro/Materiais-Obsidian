@@ -28,7 +28,7 @@ Mapa de conteúdo da pasta `03_SOC_e_Resposta_a_Incidentes`. Retorne à [[MOC - 
 - [[Playbook de Exfiltração de Dados]]
 - [[Contenção Automatizada]]
 - [[Runbooks]]
-- [[Human in the Loop - Automação]]
+- [[Human-in-the-Loop]]
 - [[Gestão de Casos]]
 
 ## Navegação

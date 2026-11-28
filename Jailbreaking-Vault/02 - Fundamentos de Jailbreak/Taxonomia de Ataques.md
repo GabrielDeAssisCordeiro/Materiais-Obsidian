@@ -4,7 +4,10 @@ tags:
   - ai-security
   - jailbreak
   - fundamentos-jailbreak
+tipo: conceito
 nivel: intermediario
+relacionados:
+  - "[[Limitações dos Modelos]]"
 ---
 
 # Taxonomia de Ataques
@@ -116,7 +119,7 @@ flowchart LR
 
 ## 8. Aplicação em segurança e defesa
 
-- Use os códigos na matriz de testes ([[Metodologia de Testes]]) e no [[Template de Vulnerabilidade]].
+- Use os códigos na matriz de testes ([[Metodologia de Testes]]) e no [[Template - Vulnerabilidade]].
 - Priorize defesa por **superfície × impacto**, não por vetor.
 
 ## Exercício

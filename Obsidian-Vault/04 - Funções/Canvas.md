@@ -1,4 +1,5 @@
 ---
+titulo: "Canvas"
 tags: [funcoes]
 aliases: [Quadro infinito, Whiteboard]
 tipo: funcao

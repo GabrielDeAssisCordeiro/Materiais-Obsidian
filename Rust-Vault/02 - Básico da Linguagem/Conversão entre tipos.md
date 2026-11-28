@@ -1,4 +1,5 @@
 ---
+titulo: "Conversão entre tipos"
 tags: [rust, basico, conversao]
 aliases: ["as", "parse"]
 tipo: conceito

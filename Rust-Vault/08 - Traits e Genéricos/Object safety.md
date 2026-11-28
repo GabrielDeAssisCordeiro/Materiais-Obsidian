@@ -1,4 +1,5 @@
 ---
+titulo: "Object safety"
 tags: [rust, traits, trait-objects]
 aliases: ["dyn compatibility", "object safety", "trait object"]
 tipo: conceito

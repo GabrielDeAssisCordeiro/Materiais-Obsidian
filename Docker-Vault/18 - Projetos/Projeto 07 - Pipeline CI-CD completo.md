@@ -1,4 +1,5 @@
 ---
+titulo: "Projeto 07 - Pipeline CI-CD completo"
 tags:
   - docker
   - projetos

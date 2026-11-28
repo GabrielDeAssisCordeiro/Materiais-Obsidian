@@ -28,11 +28,11 @@ A **gestão de casos** (case management) organiza cada incidente ou investigaç�
 - Identificador, título, severidade, prioridade e status.
 - Origem (alerta, relato de usuário, inteligência).
 - Ativos, usuários e indicadores envolvidos.
-- Técnicas associadas do [[Framework MITRE ATT&CK]].
+- Técnicas associadas do [[MITRE ATT&CK]].
 - Linha do tempo de ações, com autor (humano ou automação).
 - Evidências com hash e cadeia de custódia.
 - Classificação e causa raiz.
-- Decisões e aprovações ([[Human in the Loop - Automação]]).
+- Decisões e aprovações ([[Human-in-the-Loop]]).
 
 **Ciclo de status:** novo, em triagem, em investigação, contido, erradicado, recuperado, encerrado, com revisão pós-incidente.
 

@@ -1,10 +1,11 @@
 ---
+titulo: "Home - Rust"
 tags: [moc, rust]
 aliases: []
 tipo: moc
 nivel: iniciante
 criado: 2026-10-24
-relacionados: ["[[Trilha de aprendizado - Rust]]", "[[Índice - Rust]]", "[[MOC - Fundamentos - Rust]]", "[[MOC - Básico da Linguagem]]", "[[MOC - Ownership e Lifetimes]]", "[[MOC - Tipos Customizados]]", "[[MOC - Módulos e Cargo]]", "[[MOC - Coleções e Iteradores]]", "[[MOC - Erros]]", "[[MOC - Traits e Genéricos]]", "[[MOC - Memória e Ponteiros]]", "[[MOC - Concorrência]]", "[[MOC - Async]]", "[[MOC - Testes e Qualidade]]", "[[MOC - Crates]]", "[[MOC - Macros]]", "[[MOC - Unsafe e FFI]]", "[[MOC - Áreas de Aplicação]]", "[[MOC - Avançado e Performance]]", "[[MOC - Projetos - Rust]]", "[[MOC - Referência - Rust]]", "[[MOC - Exercícios - Rust]]", "[[MOC - Checklists e Roteiros]]", "[[MOC - Templates]]"]
+relacionados: ["[[Trilha de aprendizado - Rust]]", "[[Índice - Rust]]", "[[MOC - Fundamentos - Rust]]", "[[MOC - Básico da Linguagem]]", "[[MOC - Ownership e Lifetimes]]", "[[MOC - Tipos Customizados]]", "[[MOC - Módulos e Cargo]]", "[[MOC - Coleções e Iteradores]]", "[[MOC - Erros]]", "[[MOC - Traits e Genéricos]]", "[[MOC - Memória e Ponteiros]]", "[[MOC - Concorrência]]", "[[MOC - Async]]", "[[MOC - Testes e Qualidade]]", "[[MOC - Crates]]", "[[MOC - Macros]]", "[[MOC - Unsafe e FFI]]", "[[MOC - Áreas de Aplicação]]", "[[MOC - Avançado e Performance]]", "[[MOC - Projetos - Rust]]", "[[MOC - Referência - Rust]]", "[[MOC - Exercícios - Rust]]", "[[MOC - Material de Apoio - Rust]]", "[[MOC - Templates]]"]
 ---
 
 # Home - Rust
@@ -14,7 +15,7 @@ relacionados: ["[[Trilha de aprendizado - Rust]]", "[[Índice - Rust]]", "[[MOC 
 
 ## Comece por aqui
 
-1. Siga a [[Trilha de aprendizado - Rust]] (ou o [[Roteiro por semanas]], um plano de 12 semanas).
+1. Siga a [[Trilha de aprendizado - Rust]] (ou o [[Roteiro de Estudo - Rust]], um plano de 12 semanas).
 2. Consulte o [[Índice - Rust]] quando quiser achar algo específico.
 
 ## Trilha de estudos
@@ -39,7 +40,7 @@ flowchart LR
 | 3. Código de verdade | [[MOC - Módulos e Cargo]], [[MOC - Coleções e Iteradores]], [[MOC - Erros]], [[MOC - Traits e Genéricos]] |
 | 4. Sistemas e ecossistema | [[MOC - Memória e Ponteiros]], [[MOC - Concorrência]], [[MOC - Async]], [[MOC - Testes e Qualidade]], [[MOC - Crates]] |
 | 5. Especialização | [[MOC - Macros]], [[MOC - Unsafe e FFI]], [[MOC - Áreas de Aplicação]], [[MOC - Avançado e Performance]] |
-| Prática e apoio | [[MOC - Projetos - Rust]], [[MOC - Exercícios - Rust]], [[MOC - Referência - Rust]], [[MOC - Checklists e Roteiros]], [[MOC - Templates]] |
+| Prática e apoio | [[MOC - Projetos - Rust]], [[MOC - Exercícios - Rust]], [[MOC - Referência - Rust]], [[MOC - Material de Apoio - Rust]], [[MOC - Templates]] |
 
 Mapa visual: [[Trilha de Aprendizado em Rust.canvas]].
 
@@ -67,24 +68,24 @@ Mapa visual: [[Trilha de Aprendizado em Rust.canvas]].
 | 18 - Projetos | [[MOC - Projetos - Rust]] | 8 projetos guiados completos |
 | 19 - Referência | [[MOC - Referência - Rust]] | Glossário, cheat sheets, erros do compilador e FAQ |
 | 20 - Exercícios | [[MOC - Exercícios - Rust]] | Listas com gabarito e flashcards |
-| Checklists e roteiros | [[MOC - Checklists e Roteiros]] | Roteiro semanal e checklists (os canvases estão em [[MOC - Anexos]]) |
+| Checklists e roteiros | [[MOC - Material de Apoio - Rust]] | Roteiro semanal e checklists (os canvases estão em [[MOC - Anexos]]) |
 | Templates | [[MOC - Templates]] | Modelos de nota |
 
 ## Atalhos úteis
 
 | Quero... | Vá para |
 |---|---|
-| Entender ownership de uma vez | [[Cheat sheet de ownership]] e [[Mapa do Ownership.canvas]] |
+| Entender ownership de uma vez | [[Cheat Sheet - ownership]] e [[Mapa do Ownership.canvas]] |
 | Decifrar um erro do compilador | [[Tabela de erros do compilador]] |
 | Escolher uma coleção | [[Escolhendo uma coleção]] |
 | Escolher um ponteiro inteligente | [[Escolhendo ponteiro inteligente]] |
 | Escolher entre async e threads | [[Async vs threads]] |
-| Comandos do Cargo | [[Cheat sheet de Cargo]] |
-| Lembrar da sintaxe | [[Cheat sheet de sintaxe]] |
+| Comandos do Cargo | [[Cheat Sheet - Cargo]] |
+| Lembrar da sintaxe | [[Cheat Sheet - sintaxe]] |
 | Vir de outra linguagem | [[Conceitos equivalentes em outras linguagens]] |
 | Tirar dúvidas | [[FAQ - Rust]] e [[Erros comuns de iniciantes]] |
-| Aprender fazendo | [[Projeto 1 - Jogo de adivinhação]] |
-| Revisar | [[Flashcards de fundamentos e ownership]] |
+| Aprender fazendo | [[Projeto 01 - Jogo de adivinhação]] |
+| Revisar | [[Flashcards - fundamentos e ownership]] |
 | Medir meu progresso | [[Checklist de progresso]] |
 | Continuar estudando | [[Livros, cursos e comunidades]] |
 
@@ -147,5 +148,5 @@ flowchart TD
 - [[MOC - Projetos - Rust]]
 - [[MOC - Referência - Rust]]
 - [[MOC - Exercícios - Rust]]
-- [[MOC - Checklists e Roteiros]]
+- [[MOC - Material de Apoio - Rust]]
 - [[MOC - Templates]]

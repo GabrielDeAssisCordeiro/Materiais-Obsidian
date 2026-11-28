@@ -1,4 +1,5 @@
 ---
+titulo: "Erros customizados"
 tags: [rust, erros, traits]
 aliases: ["std::error::Error", "enum de erros", "source"]
 tipo: conceito

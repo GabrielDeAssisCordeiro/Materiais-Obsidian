@@ -1,4 +1,5 @@
 ---
+titulo: "Sintaxe YAML do frontmatter"
 tags: [properties]
 aliases: [YAML, Frontmatter YAML]
 tipo: referencia

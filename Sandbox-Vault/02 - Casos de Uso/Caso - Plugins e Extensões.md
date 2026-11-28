@@ -1,4 +1,5 @@
 ---
+titulo: "Caso - Plugins e Extensões"
 tags:
   - casos-de-uso
 aliases:

@@ -1,9 +1,10 @@
 ---
+titulo: "Índice - Obsidian"
 tags:
   - inicio
   - indice
 aliases: []
-tipo: moc
+tipo: indice
 nivel: iniciante
 criado: 2026-10-23
 relacionados:
@@ -30,8 +31,8 @@ Lista de todos os MOCs; cada um lista as notas da sua pasta.
 14. [[MOC - Exercícios]]
 
 ## Acesso rápido
-- [[Glossário#Obsidian]] · [[Atalhos de teclado]] · [[FAQ]] · [[Erros comuns]]
-- [[Cheat sheet Markdown]] · [[Cheat sheet Dataview]] · [[Cheat sheet Busca]]
+- [[Glossário#Obsidian]] · [[Atalhos de teclado]] · [[FAQ - Obsidian]] · [[Erros comuns]]
+- [[Cheat Sheet - Markdown]] · [[Cheat Sheet - Dataview]] · [[Cheat Sheet - Busca]]
 
 ## Veja também
 - [[Trilha de aprendizado - Obsidian]]

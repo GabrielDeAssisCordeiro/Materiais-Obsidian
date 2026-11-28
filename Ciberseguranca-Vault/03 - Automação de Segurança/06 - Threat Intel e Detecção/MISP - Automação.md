@@ -27,7 +27,7 @@ O **MISP** é uma plataforma de código aberto de inteligência de ameaças e co
 **Recursos principais:**
 
 - **Correlação automática:** encontra atributos que aparecem em vários eventos, revelando campanhas conectadas.
-- **Taxonomias e galáxias:** classificação padronizada, incluindo TLP, técnicas do [[Framework MITRE ATT&CK]], famílias de malware e atores.
+- **Taxonomias e galáxias:** classificação padronizada, incluindo TLP, técnicas do [[MITRE ATT&CK]], famílias de malware e atores.
 - **Sincronização entre instâncias:** compartilhamento com comunidades confiáveis, com controle de distribuição.
 - **Feeds:** importação de fontes externas ([[Feeds de Inteligência de Ameaças]]) e exportação de feeds próprios.
 - **Formatos de exportação:** STIX ([[STIX e TAXII]]), regras Suricata e Snort, listas para firewall e [[SIEM]], e regras YARA ([[YARA - Automação]]).

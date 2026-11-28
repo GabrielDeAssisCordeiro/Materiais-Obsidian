@@ -12,7 +12,7 @@ relacionados:
   - "[[MOC - SOC e Resposta a Incidentes]]"
   - "[[Contenção Automatizada]]"
   - "[[Aspectos Legais e LGPD]]"
-  - "[[Human in the Loop - Automação]]"
+  - "[[Human-in-the-Loop]]"
 ---
 
 # Playbook de Exfiltração de Dados
@@ -21,7 +21,7 @@ relacionados:
 Detectar e conter a saída indevida de dados, avaliar o impacto e acionar as obrigações de comunicação. Mapa: [[MOC - SOC e Resposta a Incidentes]].
 
 ## Conceito
-Exfiltração é a transferência não autorizada de dados para fora da organização (tática de mesmo nome no [[Framework MITRE ATT&CK]]). Pode ocorrer por serviços de nuvem pessoais, e-mail, transferência de arquivos, túneis em protocolos comuns ou dispositivos removíveis, por atacante externo ou por ameaça interna.
+Exfiltração é a transferência não autorizada de dados para fora da organização (tática de mesmo nome no [[MITRE ATT&CK]]). Pode ocorrer por serviços de nuvem pessoais, e-mail, transferência de arquivos, túneis em protocolos comuns ou dispositivos removíveis, por atacante externo ou por ameaça interna.
 
 **Indicadores de detecção (conceituais):**
 

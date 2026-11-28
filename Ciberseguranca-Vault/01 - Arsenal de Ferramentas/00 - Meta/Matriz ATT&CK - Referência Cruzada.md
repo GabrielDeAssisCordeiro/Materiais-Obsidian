@@ -6,6 +6,7 @@ tags:
   - ciberseguranca
   - referencia
   - arsenal-de-ferramentas
+nivel: iniciante
 ---
 # Matriz MITRE ATT&CK — Referência Cruzada
 

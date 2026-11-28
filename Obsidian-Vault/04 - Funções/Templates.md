@@ -1,4 +1,5 @@
 ---
+titulo: "Templates"
 tags: [funcoes, templates]
 aliases: [Modelos, Template de nota]
 tipo: funcao

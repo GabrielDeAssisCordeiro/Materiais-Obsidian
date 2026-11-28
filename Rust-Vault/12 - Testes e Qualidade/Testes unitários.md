@@ -1,4 +1,5 @@
 ---
+titulo: "Testes unitários"
 tags: [rust, testes, qualidade]
 aliases: ["#[test]", "#[cfg(test)]", "should_panic", "unit tests"]
 tipo: conceito

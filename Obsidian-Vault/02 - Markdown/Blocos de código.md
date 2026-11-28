@@ -1,4 +1,5 @@
 ---
+titulo: "Blocos de código"
 tags: [markdown]
 aliases: [Code blocks, Código inline]
 tipo: referencia
@@ -36,7 +37,7 @@ Quatro espaços também criam bloco de código, mas a cerca com crases é mais c
 
 ## Veja também
 - [[Sintaxe estendida]]
-- [[Cheat sheet Markdown]]
+- [[Cheat Sheet - Markdown]]
 
 ## Exercício
 Escreva um bloco `yaml` com um frontmatter completo e outro `bash` com um comando qualquer.

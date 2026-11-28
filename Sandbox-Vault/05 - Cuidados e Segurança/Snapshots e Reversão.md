@@ -1,4 +1,5 @@
 ---
+titulo: "Snapshots e Reversão"
 tags:
   - seguranca
 aliases:

@@ -1,4 +1,5 @@
 ---
+titulo: "macro_rules"
 tags: [rust, macros, metaprogramacao]
 aliases: ["macro_rules!", "macros declarativas", "macros por exemplo", "repetições"]
 tipo: conceito

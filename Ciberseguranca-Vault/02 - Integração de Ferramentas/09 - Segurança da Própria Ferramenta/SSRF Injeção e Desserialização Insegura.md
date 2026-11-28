@@ -10,7 +10,7 @@ tipo: conceito
 nivel: avancado
 criado: 2026-10-26
 relacionados:
-  - "[[Validacao de Entrada]]"
+  - "[[Validação de Entrada]]"
   - "[[OWASP Top 10 - Integração]]"
   - "[[Gestão de Segredos na Ferramenta]]"
 ---
@@ -106,10 +106,8 @@ cur.execute("SELECT * FROM achados WHERE id = ?", (id_,))            # parametri
 
 ## Veja também
 
-- [[Validacao de Entrada]]
+- [[Validação de Entrada]]
 - [[OWASP Top 10 - Integração]]
 - [[Gestão de Segredos na Ferramenta]]
 - [[Privilégio Mínimo e Hardening de Containers]]
 - [[MOC - Segurança da Própria Ferramenta]]
-
-#seguranca/ferramenta/ssrf #seguranca/ferramenta/injecao #seguranca/appsec

@@ -11,7 +11,7 @@ nivel: intermediario
 criado: 2026-10-26
 relacionados:
   - "[[MOC - Integração de Ferramentas]]"
-  - "[[Validacao de Entrada]]"
+  - "[[Validação de Entrada]]"
   - "[[MOC - Observabilidade e Detecção]]"
 ---
 
@@ -31,7 +31,7 @@ A ferramenta é alvo valioso por concentrar credenciais e privilégios; cada not
 
 ## Notas
 
-- [[Validacao de Entrada]] — Fronteira de confiança, schemas e limites.
+- [[Validação de Entrada]] — Fronteira de confiança, schemas e limites.
 - [[SSRF Injeção e Desserialização Insegura]] — Prevenção de SSRF, injeção e desserialização insegura.
 - [[Gestão de Segredos na Ferramenta]] — Credenciais efêmeras, secret zero e proteção em memória.
 - [[Privilégio Mínimo e Hardening de Containers]] — Não root, somente leitura, rede restrita e RBAC mínimo.
@@ -41,7 +41,7 @@ A ferramenta é alvo valioso por concentrar credenciais e privilégios; cada not
 
 ## Exemplo prático
 
-Um webhook entra por [[Validacao de Entrada]], consulta um destino validado contra SSRF ([[SSRF Injeção e Desserialização Insegura]]), usa credencial efêmera ([[Gestão de Segredos na Ferramenta]]) e deixa trilha ([[Auditoria e Logs de Ações]]).
+Um webhook entra por [[Validação de Entrada]], consulta um destino validado contra SSRF ([[SSRF Injeção e Desserialização Insegura]]), usa credencial efêmera ([[Gestão de Segredos na Ferramenta]]) e deixa trilha ([[Auditoria e Logs de Ações]]).
 
 ## Boas práticas
 
@@ -59,4 +59,4 @@ Achar que uma ferramenta de segurança é segura por definição.
 
 - [[MOC - Integração de Ferramentas]]
 - [[MOC - Observabilidade e Detecção]]
-- [[MOC - Projetos Práticos]]
+- [[MOC - Projetos - Integração]]

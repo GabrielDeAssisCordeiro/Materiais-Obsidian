@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Exercícios"
 tags:
   - moc
   - exercicios
@@ -16,11 +17,11 @@ relacionados:
 
 Prática por nível, alinhada à [[Trilha de aprendizado - Obsidian]].
 
-- [[Exercícios iniciante]]
-- [[Exercícios intermediário]]
-- [[Exercícios avançado]]
+- [[Exercícios - Iniciante - Obsidian]]
+- [[Exercícios - Intermediário - Obsidian]]
+- [[Exercícios - Avançado - Obsidian]]
 
-Revisão complementar: [[Flashcards]].
+Revisão complementar: [[Flashcards - Obsidian]].
 
 > [!tip] Faça num vault de teste
 > Pratique em uma cópia para não bagunçar seu vault principal ([[Backup]]).

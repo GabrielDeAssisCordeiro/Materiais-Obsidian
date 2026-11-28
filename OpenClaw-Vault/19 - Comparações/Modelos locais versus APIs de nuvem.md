@@ -42,7 +42,7 @@ Decidir entre rodar modelos na sua máquina ou usar APIs de nuvem, pesando priva
 
 ### Estratégias híbridas
 
-1. **Local primeiro, nuvem como fallback** para tarefas simples e continuidade (veja [[Projeto - Modelo local com Ollama e fallback]]).
+1. **Local primeiro, nuvem como fallback** para tarefas simples e continuidade (veja [[Projeto 08 - Modelo local com Ollama e fallback]]).
 2. **Nuvem para o que exige qualidade ou segurança**, local para rotinas de baixo risco.
 3. **Agentes separados**: um local para dados sensíveis sem ferramentas perigosas; outro na nuvem para tarefas complexas.
 
@@ -95,7 +95,7 @@ openclaw agent --message "classifique este texto: ..."
 - [[Custo e escolha de modelo]]
 - [[Failover de modelos e fallbacks]]
 - [[Provedores, referências de modelo e a CLI models]]
-- [[Projeto - Modelo local com Ollama e fallback]]
+- [[Projeto 08 - Modelo local com Ollama e fallback]]
 
 ## Exercícios
 

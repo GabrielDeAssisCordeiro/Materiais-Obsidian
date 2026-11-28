@@ -1,4 +1,5 @@
 ---
+titulo: "Versionamento semântico"
 tags: [rust, cargo]
 aliases: ["semver", "Cargo.lock", "caret requirements"]
 tipo: conceito

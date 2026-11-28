@@ -1,4 +1,5 @@
 ---
+titulo: "Capabilities Linux"
 tags:
   - docker
   - seguranca
@@ -60,3 +61,4 @@ Rode o Nginx com `--cap-drop ALL`; veja o erro, adicione `CHOWN`, `SETUID`, `SET
 - [[Riscos do --privileged]]
 - [[Opções security-opt e no-new-privileges]]
 - [[MOC - Segurança]]
+- [[Capabilities do Linux]] — mesmo assunto, visão de Sandbox

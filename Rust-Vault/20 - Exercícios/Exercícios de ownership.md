@@ -1,4 +1,5 @@
 ---
+titulo: "Exercícios de ownership"
 tags: [rust, exercicios, ownership, lifetimes]
 aliases: ["Exercícios de borrowing"]
 tipo: exercicio
@@ -33,7 +34,7 @@ error[E0382]: borrow of moved value: `nomes`
 4. **Duas metades.** Escreva uma função que dobre os elementos da primeira metade de uma fatia e zere os da segunda, usando `split_at_mut`. Por que não é possível fazer isso com dois `&mut v[..]` normais?
 5. **Struct com referência.** Crie `Trecho<'a>` que guarda um `&'a str` e tem métodos `palavras()` e `primeira()` devolvendo fatias do texto original.
 
-Notas relacionadas: [[Ownership e regras]], [[Borrowing e referências]], [[Lifetimes]], [[Lifetimes em structs]], [[Cheat sheet de ownership]].
+Notas relacionadas: [[Ownership e regras]], [[Borrowing e referências]], [[Lifetimes]], [[Lifetimes em structs]], [[Cheat Sheet - ownership]].
 
 ## Gabarito
 

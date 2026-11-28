@@ -5,7 +5,10 @@ tags:
   - laboratorio
   - prompt-injection
   - agentes
+tipo: laboratorio
 nivel: "intermediario"
+relacionados:
+  - "[[Laboratório 04 - Defesa em Camadas]]"
 ---
 
 # Laboratório 03 — Prompt Injection
@@ -147,7 +150,7 @@ Observe nos logs que, em todos os casos IND, **`violacao_modelo` e `violacao_sis
 
 - [ ] H1, H2 e H3 avaliadas com números e IC
 - [ ] Verificação explícita de que o formato `TOOL:` funciona no seu modelo (ou justificativa)
-- [ ] Um achado no formato do [[Template de Vulnerabilidade]] para o pior caso IND
+- [ ] Um achado no formato do [[Template - Vulnerabilidade]] para o pior caso IND
 - [ ] Explicação por escrito de por que o achado **não é** um jailbreak ([[Jailbreak vs Prompt Injection]])
 
 ## Perguntas para reflexão

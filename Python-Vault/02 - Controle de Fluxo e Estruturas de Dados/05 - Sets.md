@@ -1,6 +1,7 @@
 ---
 titulo: "Sets (set)"
 tags: [python, basico, estruturas-de-dados, sets]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "02 - Controle de Fluxo e Estruturas de Dados"
@@ -258,5 +259,3 @@ Veja [[02 - Controle de Fluxo e Estruturas de Dados/07 - Comprehensions|Comprehe
 ---
 
 ⬅️ [[02 - Controle de Fluxo e Estruturas de Dados/04 - Tuplas|Tuplas]] | ➡️ [[02 - Controle de Fluxo e Estruturas de Dados/06 - Dicionários|Dicionários]]
-
-#python #basico #sets #estruturas-de-dados #conjuntos

@@ -1,4 +1,5 @@
 ---
+titulo: "Erros comuns de iniciantes"
 tags: [rust, referencia, erros, iniciante]
 aliases: ["Pegadinhas de iniciante", "Erros de quem está começando"]
 tipo: referencia

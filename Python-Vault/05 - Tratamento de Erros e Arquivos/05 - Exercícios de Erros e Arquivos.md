@@ -1,6 +1,7 @@
 ---
 titulo: "Exercícios de Tratamento de Erros e Arquivos"
 tags: [python, intermediario, exercicios, pratica, excecoes, arquivos]
+tipo: exercicio
 nivel: intermediario
 criado: 2026-10-05
 modulo: "05 - Tratamento de Erros e Arquivos"
@@ -605,5 +606,3 @@ Exercícios **progressivos** para fixar o **Módulo 05**. Resolva sozinho(a) ant
 ➡️ [[06 - Módulos da Biblioteca Padrão Essenciais/01 - os pathlib e sys|Módulo 06: Biblioteca Padrão Essencial]]
 
 ⬅️ [[05 - Tratamento de Erros e Arquivos/04 - Context Managers com with|Context Managers]] · ⬆️ [[Índice - Python|Índice]]
-
-#python #intermediario #exercicios #pratica #excecoes #arquivos #csv #json #context-managers

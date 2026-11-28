@@ -1,4 +1,5 @@
 ---
+titulo: "tauri"
 tags: [rust, crates]
 aliases: ["tauri", "apps desktop", "webview"]
 tipo: ferramenta

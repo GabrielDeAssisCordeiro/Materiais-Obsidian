@@ -1,4 +1,5 @@
 ---
+titulo: "Streams"
 tags: [rust, async]
 aliases: ["Stream", "StreamExt", "iterador assíncrono", "futures"]
 tipo: conceito

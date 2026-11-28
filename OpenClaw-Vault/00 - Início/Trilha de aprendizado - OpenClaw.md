@@ -3,7 +3,7 @@ titulo: "Trilha de aprendizado - OpenClaw"
 tags:
   - openclaw
   - guia
-tipo: guia
+tipo: trilha
 aliases: ['Roteiros', 'Learning paths']
 nivel: iniciante
 fontes:
@@ -59,7 +59,7 @@ Oferecer quatro roteiros de leitura, cada um para um perfil, indicando a ordem s
 2. [[MOC - Skills|Skills]]: estrutura, instalação e escrita.
 3. [[MOC - Ferramentas e MCP|Ferramentas e MCP]]: ferramentas e integrações.
 4. [[MOC - Automação e Agendamento|Automação e Agendamento]]: hooks, cron e webhooks.
-5. [[MOC - Projetos Práticos - OpenClaw|Projetos Práticos]]: projetos para consolidar.
+5. [[MOC - Projetos - OpenClaw|Projetos Práticos]]: projetos para consolidar.
 6. [[MOC - Segurança e Hardening|Segurança e Hardening]]: como auditar e limitar o que sua skill faz.
 
 ## Ordem sugerida, em diagrama
@@ -77,7 +77,7 @@ flowchart TD
 
 ## Material de apoio
 
-- [[Glossário#OpenClaw]] para termos, [[Cheatsheets]] para comandos e [[Flashcards - OpenClaw]] para revisão.
+- [[Glossário#OpenClaw]] para termos, [[Cheat Sheet - OpenClaw]] para comandos e [[Flashcards - OpenClaw]] para revisão.
 - Quadros visuais em [[MOC - Anexos|Canvas]].
 
 ## Armadilhas comuns

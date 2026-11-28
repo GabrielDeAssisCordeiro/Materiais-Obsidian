@@ -1,4 +1,5 @@
 ---
+titulo: "Comando docker tag e push"
 tags:
   - docker
   - imagens

@@ -1,4 +1,5 @@
 ---
+titulo: "Comando docker events"
 tags:
   - docker
   - observabilidade

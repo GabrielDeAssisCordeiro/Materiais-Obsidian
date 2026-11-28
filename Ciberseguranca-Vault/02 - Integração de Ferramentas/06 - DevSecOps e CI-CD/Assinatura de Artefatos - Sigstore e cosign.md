@@ -98,5 +98,3 @@ cosign attest --yes --predicate sbom.cdx.json --type cyclonedx registry.local/ap
 - [[GitHub Actions]]
 - [[Políticas como Código - OPA e Rego]]
 - [[MOC - DevSecOps e CI-CD]]
-
-#seguranca/devsecops/sigstore #seguranca/supply-chain/assinatura

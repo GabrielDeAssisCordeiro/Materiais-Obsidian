@@ -1,4 +1,5 @@
 ---
+titulo: "Condvar e Barrier"
 tags: [rust, concorrencia]
 aliases: ["Condvar", "Barrier", "variável de condição"]
 tipo: conceito

@@ -1,4 +1,5 @@
 ---
+titulo: "Citations e Zotero Integration"
 tags: [plugins-comunidade, plugin]
 aliases: [Citations, Zotero Integration, Referências bibliográficas]
 tipo: plugin

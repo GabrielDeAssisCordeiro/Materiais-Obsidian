@@ -1,4 +1,5 @@
 ---
+titulo: "Captura, processamento, conexão e saída"
 tags: [fluxos, metodo]
 aliases: [Fluxo geral, CPCS, Capture Process Connect Output]
 tipo: fluxo

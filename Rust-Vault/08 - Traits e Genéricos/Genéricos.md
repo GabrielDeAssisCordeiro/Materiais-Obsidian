@@ -1,4 +1,5 @@
 ---
+titulo: "Genéricos"
 tags: [rust, genericos, traits]
 aliases: ["generics", "<T>", "monomorfização", "turbofish"]
 tipo: conceito

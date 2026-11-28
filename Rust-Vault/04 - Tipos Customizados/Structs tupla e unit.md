@@ -1,4 +1,5 @@
 ---
+titulo: "Structs tupla e unit"
 tags: [rust, structs, tipos]
 aliases: ["tuple struct", "unit struct"]
 tipo: conceito

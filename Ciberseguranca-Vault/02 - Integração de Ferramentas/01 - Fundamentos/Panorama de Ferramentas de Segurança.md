@@ -102,5 +102,3 @@ Tabela de decisão por pergunta:
 - [[Ferramentas de Postura e Proteção - CSPM WAF Scanners e Segredos]]
 - [[CIS Controls]]
 - [[MOC - Fundamentos - Integração]]
-
-#seguranca/fundamentos/ferramentas #seguranca/panorama

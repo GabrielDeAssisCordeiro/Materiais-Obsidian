@@ -1,4 +1,5 @@
 ---
+titulo: "Captura rápida e compartilhamento"
 tags: [mobile, captura]
 aliases: [Share sheet, Compartilhar para o Obsidian, Captura no celular]
 tipo: guia

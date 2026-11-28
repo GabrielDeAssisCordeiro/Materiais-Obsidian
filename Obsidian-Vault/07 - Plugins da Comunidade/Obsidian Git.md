@@ -1,4 +1,5 @@
 ---
+titulo: "Obsidian Git"
 tags: [plugins-comunidade, plugin]
 aliases: [Git plugin, Versionamento com Git]
 tipo: plugin

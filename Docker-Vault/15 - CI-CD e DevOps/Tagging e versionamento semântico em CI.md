@@ -1,4 +1,5 @@
 ---
+titulo: "Tagging e versionamento semântico em CI"
 tags:
   - docker
   - cicd

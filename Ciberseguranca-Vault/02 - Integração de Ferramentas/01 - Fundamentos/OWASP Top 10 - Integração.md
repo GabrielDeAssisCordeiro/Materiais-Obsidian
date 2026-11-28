@@ -96,5 +96,3 @@ def buscar_achados(conn: sqlite3.Connection, severidade: str):
 - [[Ferramentas de Teste de Aplicação - SAST DAST IAST SCA]]
 - [[SDLC e SSDLC]]
 - [[MOC - Fundamentos - Integração]]
-
-#seguranca/fundamentos/owasp #seguranca/appsec

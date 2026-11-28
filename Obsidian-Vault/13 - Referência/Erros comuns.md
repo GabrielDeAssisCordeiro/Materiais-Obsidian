@@ -1,10 +1,11 @@
 ---
+titulo: "Erros comuns"
 tags: [referencia, erros]
 aliases: [Mistakes]
 tipo: referencia
 nivel: iniciante
 criado: 2026-10-23
-relacionados: ["[[Solução de problemas]]", "[[FAQ]]", "[[Sintaxe YAML do frontmatter]]"]
+relacionados: ["[[Solução de problemas]]", "[[FAQ - Obsidian]]", "[[Sintaxe YAML do frontmatter]]"]
 ---
 
 # Erros comuns
@@ -28,4 +29,4 @@ relacionados: ["[[Solução de problemas]]", "[[FAQ]]", "[[Sintaxe YAML do front
 > Mantenha tudo simples e revise o vault regularmente.
 
 ## Veja também
-- [[FAQ]]
+- [[FAQ - Obsidian]]

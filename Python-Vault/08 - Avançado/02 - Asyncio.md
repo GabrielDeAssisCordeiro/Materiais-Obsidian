@@ -1,6 +1,7 @@
 ---
 titulo: "Asyncio e Programação Assíncrona"
 tags: [python, avancado, asyncio, concorrencia]
+tipo: conceito
 nivel: avancado
 criado: 2026-10-09
 modulo: "08 - Avançado"
@@ -287,5 +288,3 @@ flowchart LR
 ---
 
 ⬅️ [[08 - Avançado/01 - Metaprogramação|Metaprogramação]] | ➡️ [[08 - Avançado/03 - Multiprocessing|Multiprocessing]]
-
-#python #avancado #asyncio #concorrencia #async #await

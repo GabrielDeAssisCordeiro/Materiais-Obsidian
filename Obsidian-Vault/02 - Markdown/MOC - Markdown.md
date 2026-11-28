@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Markdown"
 tags:
   - moc
   - markdown
@@ -32,8 +33,8 @@ Tudo sobre escrever e formatar notas no Obsidian.
 - [[Embeds]]
 
 ## Referência rápida
-- [[Cheat sheet Markdown]]
-- [[Exercícios iniciante]]
+- [[Cheat Sheet - Markdown]]
+- [[Exercícios - Iniciante - Obsidian]]
 
 > [!info] Próximo passo
 > Continue em [[MOC - Links e Organização]].

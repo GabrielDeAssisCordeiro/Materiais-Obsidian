@@ -112,5 +112,3 @@ def assinatura_slack_valida(segredo: str, ts: str, corpo: bytes, assinatura: str
 - [[Integração com Threat Intelligence - MISP OpenCTI e VirusTotal]]
 - [[Rate Limiting]]
 - [[MOC - Integração com Ferramentas de Segurança]]
-
-#seguranca/integracao/mensageria-chat #seguranca/integracao/slack #seguranca/integracao/teams

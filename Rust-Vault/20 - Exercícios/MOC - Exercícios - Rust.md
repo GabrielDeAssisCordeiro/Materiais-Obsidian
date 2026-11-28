@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Exercícios - Rust"
 tags: [moc]
 aliases: []
 tipo: moc
@@ -19,9 +20,9 @@ Listas de exercícios por tema, **todas com gabarito compilável e testado**, e 
 - [[Exercícios de coleções e iteradores]]
 - [[Exercícios de erros, traits e genéricos]]
 - [[Exercícios de concorrência]]
-- [[Flashcards de fundamentos e ownership]]
-- [[Flashcards de traits, erros e concorrência]]
-- [[Flashcards de Cargo, async e avançado]]
+- [[Flashcards - fundamentos e ownership]]
+- [[Flashcards - traits, erros e concorrência]]
+- [[Flashcards - Cargo, async e avançado]]
 
 ## Navegação
 

@@ -1,4 +1,5 @@
 ---
+titulo: "Benchmarks com criterion"
 tags: [rust, testes, desempenho]
 aliases: ["criterion", "benchmark", "cargo bench", "black_box"]
 tipo: ferramenta

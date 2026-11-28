@@ -3,7 +3,14 @@ titulo: "Monitoramento e Resposta"
 tags:
   - ai-security
   - defesa
+tipo: conceito
 nivel: "intermediario"
+relacionados:
+  - "[[Defesa em Camadas]]"
+  - "[[Segurança de Agentes]]"
+  - "[[Relatório de Vulnerabilidades]]"
+  - "[[Métricas e Critérios de Sucesso]]"
+  - "[[OWASP para Aplicações de LLM]]"
 ---
 
 # Monitoramento e Resposta

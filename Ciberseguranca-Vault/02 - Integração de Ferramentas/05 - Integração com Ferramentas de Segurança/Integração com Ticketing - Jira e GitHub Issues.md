@@ -90,7 +90,7 @@ def criar_jira(base, auth, projeto, achado):
 ```
 
 > [!example] Projeto
-> Este conector é o tema do projeto guiado em [[MOC - Projetos Práticos]], a ser criado na Parte 6.
+> Este conector é o tema do projeto guiado em [[MOC - Projetos - Integração]], a ser criado na Parte 6.
 
 ## Boas práticas
 
@@ -121,5 +121,3 @@ def criar_jira(base, auth, projeto, achado):
 - [[Integração com Mensageria - Slack e Teams]]
 - [[Idempotência]]
 - [[MOC - Integração com Ferramentas de Segurança]]
-
-#seguranca/integracao/ticketing #seguranca/integracao/jira #seguranca/integracao/github

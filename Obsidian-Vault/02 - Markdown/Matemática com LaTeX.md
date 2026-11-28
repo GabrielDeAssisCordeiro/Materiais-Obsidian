@@ -1,4 +1,5 @@
 ---
+titulo: "Matemática com LaTeX"
 tags: [markdown]
 aliases: [LaTeX, MathJax, Fórmulas]
 tipo: referencia

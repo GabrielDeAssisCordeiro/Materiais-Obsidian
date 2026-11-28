@@ -1,4 +1,5 @@
 ---
+titulo: "Wikilinks e links Markdown"
 tags: [links, sintaxe]
 aliases: [Wikilinks, Links internos, Links Markdown]
 tipo: conceito

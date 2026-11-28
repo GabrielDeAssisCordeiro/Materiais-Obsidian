@@ -94,4 +94,4 @@ def implantar_em_ondas(hosts, aplicar, saudavel, tamanho=0.1, limite_falha=0.05)
 > 4. Como tratar sistemas legados que não podem ser corrigidos?
 
 ## Links relacionados
-[[Hardening com CIS Benchmarks]], [[Auditoria Contínua]], [[Gestão de Casos]], [[Framework CIS Controls]].
+[[Hardening com CIS Benchmarks]], [[Auditoria Contínua]], [[Gestão de Casos]], [[CIS Controls]].

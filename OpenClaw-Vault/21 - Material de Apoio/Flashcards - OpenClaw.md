@@ -11,7 +11,7 @@ fontes:
   - "https://docs.openclaw.ai/"
 relacionados:
   - "[[Glossário#OpenClaw]]"
-  - "[[Cheatsheets]]"
+  - "[[Cheat Sheet - OpenClaw]]"
   - "[[Home - OpenClaw]]"
 ---
 
@@ -74,7 +74,7 @@ Sessão de 10 minutos: 15 cartões; marque os que errou e releia as notas relaci
 ## Relacionados
 
 - [[Glossário#OpenClaw]]
-- [[Cheatsheets]]
+- [[Cheat Sheet - OpenClaw]]
 - [[Home - OpenClaw]]
 
 ## Exercícios

@@ -1,4 +1,5 @@
 ---
+titulo: "Projeto 09 - IA local com Ollama e aplicação"
 tags:
   - docker
   - projetos

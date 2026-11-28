@@ -84,5 +84,5 @@ relacionados: ["[[Trilha de aprendizado - Cpp]]", "[[FAQ - Cpp]]", "[[Core Guide
 
 ## Exercício
 
-1. Escolha um livro e uma série de vídeos e crie seu cronograma de estudo semanal (veja [[Roteiro Semanal]]).
+1. Escolha um livro e uma série de vídeos e crie seu cronograma de estudo semanal (veja [[Roteiro de Estudo - Cpp]]).
 2. Entre em uma comunidade e responda uma dúvida de outra pessoa.

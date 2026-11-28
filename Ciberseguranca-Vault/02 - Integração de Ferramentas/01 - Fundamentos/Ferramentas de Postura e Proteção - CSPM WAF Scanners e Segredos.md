@@ -92,5 +92,3 @@ def obter_token_api() -> str:
 - [[Ferramentas de Teste de Aplicação - SAST DAST IAST SCA]]
 - [[Ferramentas de Detecção e Resposta - EDR SIEM SOAR]]
 - [[MOC - Fundamentos - Integração]]
-
-#seguranca/fundamentos/cspm #seguranca/nuvem #seguranca/segredos

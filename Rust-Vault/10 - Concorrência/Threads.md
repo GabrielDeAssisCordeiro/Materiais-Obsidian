@@ -1,4 +1,5 @@
 ---
+titulo: "Threads"
 tags: [rust, concorrencia, threads]
 aliases: ["spawn", "thread::scope", "move closure"]
 tipo: conceito

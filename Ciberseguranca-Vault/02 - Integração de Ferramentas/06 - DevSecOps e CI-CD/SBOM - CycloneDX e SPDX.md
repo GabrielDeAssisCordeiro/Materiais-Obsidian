@@ -101,5 +101,3 @@ for c in bom.get("components", []):
 - [[Ferramentas de Teste de Aplicação - SAST DAST IAST SCA]]
 - [[IaC Scanning - Checkov e tfsec]]
 - [[MOC - DevSecOps e CI-CD]]
-
-#seguranca/devsecops/sbom #seguranca/supply-chain

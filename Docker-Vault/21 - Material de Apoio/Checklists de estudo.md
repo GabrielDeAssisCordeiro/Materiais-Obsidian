@@ -1,4 +1,5 @@
 ---
+titulo: "Checklists de estudo"
 tags:
   - docker
   - anexos
@@ -10,7 +11,7 @@ nivel: iniciante
 criado: 2026-10-24
 relacionados:
   - "[[Trilha de aprendizado - Docker]]"
-  - "[[Roteiro de estudo por semanas]]"
+  - "[[Roteiro de Estudo - Docker]]"
   - "[[Glossário#Docker]]"
 ---
 
@@ -56,5 +57,5 @@ Marque conforme domina cada ponto (sem consultar).
 ## Veja também
 
 - [[Trilha de aprendizado - Docker]]
-- [[Roteiro de estudo por semanas]]
+- [[Roteiro de Estudo - Docker]]
 - [[Glossário#Docker]]

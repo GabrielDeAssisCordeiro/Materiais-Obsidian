@@ -1,4 +1,5 @@
 ---
+titulo: "Solução de problemas"
 tags: [avancado, manutencao]
 aliases: [Troubleshooting, Problemas comuns]
 tipo: guia

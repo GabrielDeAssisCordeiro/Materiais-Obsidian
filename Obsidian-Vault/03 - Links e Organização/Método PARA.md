@@ -1,4 +1,5 @@
 ---
+titulo: "Método PARA"
 tags: [organizacao, metodo]
 aliases: [PARA, Projects Areas Resources Archive]
 tipo: metodo

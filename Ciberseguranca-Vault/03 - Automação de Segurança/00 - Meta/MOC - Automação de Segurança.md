@@ -55,7 +55,7 @@ flowchart LR
 
 ## Templates
 
-Para criar novas notas, utilize [[Template de Conceito - Automação]], [[Template de Playbook - Automação]], [[Template de Laboratório - Automação]] e [[Template de Flashcard - Automação]].
+Para criar novas notas, utilize [[Template - Conceito - Automação]], [[Template - Playbook - Automação]], [[Template - Laboratório - Automação]] e [[Template - Flashcard - Automação]].
 
 > [!warning] Escopo
 > Todo o conteúdo é **defensivo e educacional**. Técnicas de ataque aparecem apenas em nível conceitual, com foco em detecção e resposta. Nunca aplique scripts ou testes em sistemas sem autorização formal.

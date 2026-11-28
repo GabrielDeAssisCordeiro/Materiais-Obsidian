@@ -1,4 +1,5 @@
 ---
+titulo: "Links para títulos e blocos"
 tags: [links, sintaxe]
 aliases: [Heading links, Block links, Referência de blocos]
 tipo: conceito

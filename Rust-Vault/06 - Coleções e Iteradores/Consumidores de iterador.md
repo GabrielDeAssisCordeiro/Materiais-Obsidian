@@ -1,4 +1,5 @@
 ---
+titulo: "Consumidores de iterador"
 tags: [rust, iteradores]
 aliases: ["collect", "sum", "fold", "count", "all", "position", "partition"]
 tipo: referencia

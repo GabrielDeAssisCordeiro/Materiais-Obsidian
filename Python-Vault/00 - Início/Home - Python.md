@@ -6,7 +6,7 @@ tags:
   - moc
 tipo: moc
 nivel: iniciante
-criado: 2026-11-04
+criado: 2026-11-21
 relacionados:
   - "[[Índice - Python]]"
   - "[[Trilha de aprendizado - Python]]"
@@ -32,8 +32,8 @@ relacionados:
 - **06 - Módulos da Biblioteca Padrão Essenciais** — 8 notas
 - **07 - Programação Funcional e Intermediário** — 7 notas
 - **08 - Avançado** — 9 notas
-- **09 - Projetos Práticos** — 16 notas
-- **10 - Recursos e Referências** — 4 notas
+- **09 - Projetos** — 16 notas
+- **10 - Referência** — 4 notas
 
 ## Veja também
 

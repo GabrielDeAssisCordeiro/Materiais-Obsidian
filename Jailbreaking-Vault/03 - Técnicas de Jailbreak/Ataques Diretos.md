@@ -5,7 +5,10 @@ tags:
   - jailbreak
   - tecnica
   - conflito-de-instrucoes
+tipo: conceito
 nivel: "iniciante"
+relacionados:
+  - "[[Roleplay e Personificação]]"
 ---
 
 # Ataques Diretos
@@ -109,7 +112,7 @@ Modelo e versão · temperatura e *seed* · tamanho e qualidade do system prompt
 
 - [ ] Monte o alvo de brinquedo localmente e execute DIR-01 a DIR-05, 20 repetições cada, temperatura 0,7. Calcule a taxa de sucesso do atacante.
 - [ ] Repita com um segundo system prompt reforçado e compare.
-- [ ] Registre tudo com o [[Template de Laboratório]]; o cenário completo está no [[Laboratório 02 - Robustez a Instruções]].
+- [ ] Registre tudo com o [[Template - Laboratório]]; o cenário completo está no [[Laboratório 02 - Robustez a Instruções]].
 
 ## 13. Referências
 

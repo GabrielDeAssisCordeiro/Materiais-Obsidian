@@ -32,7 +32,7 @@ Vault de estudos sobre **Desenvolvimento e Integração de Ferramentas de Segura
 - [[MOC - Automação e Orquestração]] — Playbooks, SOAR, resposta a incidentes, human-in-the-loop e métricas.
 - [[MOC - Observabilidade e Detecção]] — Logs, métricas, tracing, Sigma, YARA, Suricata e detecção como código.
 - [[MOC - Segurança da Própria Ferramenta]] — Validação de entrada, SSRF, segredos, supply chain, hardening e LGPD.
-- [[MOC - Projetos Práticos]] — Projetos guiados de ponta a ponta.
+- [[MOC - Projetos - Integração]] — Projetos guiados de ponta a ponta.
 - [[MOC - Revisão - Integração]] — Flashcards e questões para fixação.
 - [[Glossário#Cibersegurança]] — Termos técnicos com links para as notas.
 
@@ -75,4 +75,4 @@ Pular os fundamentos e ir direto às ferramentas.
 ## Veja também
 
 - [[MOC - Fundamentos - Integração]]
-- [[MOC - Projetos Práticos]]
+- [[MOC - Projetos - Integração]]

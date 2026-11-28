@@ -11,7 +11,7 @@ nivel: intermediario
 relacionados:
   - "[[MOC - SOC e Resposta a Incidentes]]"
   - "[[Contenção Automatizada]]"
-  - "[[Human in the Loop - Automação]]"
+  - "[[Human-in-the-Loop]]"
   - "[[Gestão de Segredos]]"
 ---
 
@@ -46,7 +46,7 @@ flowchart TD
     I --> J[Restaurar acesso]
 ```
 
-Contas de serviço seguem tratamento especial: a revogação deve ser coordenada com os sistemas dependentes e acompanhada de rotação ([[Lab - Rotação de Credenciais]]), pois a interrupção pode afetar a produção.
+Contas de serviço seguem tratamento especial: a revogação deve ser coordenada com os sistemas dependentes e acompanhada de rotação ([[Laboratório 04 - Rotação de Credenciais]]), pois a interrupção pode afetar a produção.
 
 ## Exemplo prático
 > [!example] Contenção graduada
@@ -85,4 +85,4 @@ def conter_conta(conta, aprovado=False):
 > 4. Que persistências verificar em e-mail e identidade?
 
 ## Links relacionados
-[[Playbook de Phishing]], [[Runbooks]], [[SOAR]], [[Framework MITRE ATT&CK]].
+[[Playbook de Phishing]], [[Runbooks]], [[SOAR]], [[MITRE ATT&CK]].

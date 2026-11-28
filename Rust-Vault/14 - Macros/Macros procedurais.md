@@ -1,4 +1,5 @@
 ---
+titulo: "Macros procedurais"
 tags: [rust, macros, metaprogramacao]
 aliases: ["proc macros", "derive macro", "attribute macro", "function-like macro"]
 tipo: conceito

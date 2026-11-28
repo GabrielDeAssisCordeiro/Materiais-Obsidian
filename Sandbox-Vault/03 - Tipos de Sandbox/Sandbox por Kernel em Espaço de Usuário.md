@@ -1,4 +1,5 @@
 ---
+titulo: "Sandbox por Kernel em Espaço de Usuário"
 tags:
   - tipos
 aliases:

@@ -4,9 +4,9 @@ aliases: []
 tags:
   - ciberseguranca
   - guia
-tipo: guia
+tipo: trilha
 nivel: iniciante
-criado: 2026-11-04
+criado: 2026-11-21
 relacionados:
   - "[[Home - Cibersegurança]]"
   - "[[Índice - Cibersegurança]]"
@@ -26,7 +26,7 @@ flowchart LR
 
 ## Etapa 1 - Fundamentos
 
-- [[MOC - Conceitos]], [[MOC - Padrões e Frameworks]] e [[MOC - Cheatsheets]] (Arsenal)
+- [[MOC - Conceitos]], [[MOC - Padrões e Frameworks]] e [[MOC - Cheat Sheets]] (Arsenal)
 - [[MOC - Fundamentos - Integração]]: segurança aplicada ao desenvolvimento de ferramentas
 - [[MOC - Fundamentos - Automação]]: ciclo de vida e princípios da automação defensiva
 
@@ -43,7 +43,7 @@ flowchart LR
 ## Etapa 4 - Automação de segurança
 
 - [[MOC - Automação de Segurança]]: SOC e resposta a incidentes, vulnerabilidades e compliance, DevSecOps, threat intel e IA
-- Plano de estudo em semanas: [[Roteiro de Estudos de 8 Semanas]]
+- Plano de estudo em semanas: [[Roteiro de Estudo - Automação]]
 
 ## Etapa 5 - Prática e revisão
 

@@ -1,4 +1,5 @@
 ---
+titulo: "Ribbon e barra de status"
 tags: [fundamentos, interface]
 aliases: [Ribbon, Barra lateral de ícones, Barra de status]
 tipo: conceito

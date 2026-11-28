@@ -1,4 +1,5 @@
 ---
+titulo: "Fluxo de escrita"
 tags: [fluxos]
 aliases: [Escrita, Artigos, Livros longos]
 tipo: fluxo

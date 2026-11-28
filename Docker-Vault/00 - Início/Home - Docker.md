@@ -1,4 +1,5 @@
 ---
+titulo: "Home - Docker"
 tags:
   - docker
   - moc
@@ -23,14 +24,14 @@ relacionados:
 Material completo, em português do Brasil, para aprender **Docker** do zero até a produção: fundamentos, imagens, Dockerfile, Compose, redes, volumes, segurança, Swarm, observabilidade, CI/CD, produção, IA e novidades, com **9 projetos guiados**, exercícios com gabarito e material de referência.
 
 > [!tip] Primeira vez aqui?
-> Escolha uma rota em [[Trilha de aprendizado - Docker]] e siga o [[Roteiro de estudo por semanas]].
+> Escolha uma rota em [[Trilha de aprendizado - Docker]] e siga o [[Roteiro de Estudo - Docker]].
 
 ## Comece aqui
 
 - [[Trilha de aprendizado - Docker]] e o mapa visual [[Trilha de Aprendizado em Docker.canvas]]
-- [[Roteiro de estudo por semanas]] (12 semanas)
+- [[Roteiro de Estudo - Docker]] (12 semanas)
 - [[Índice - Docker]] (todas as notas em ordem alfabética)
-- [[Glossário#Docker]] · [[Cheat sheet de comandos Docker]] · [[Erros comuns e soluções]]
+- [[Glossário#Docker]] · [[Cheat Sheet - comandos Docker]] · [[Erros comuns e soluções]]
 
 ## Mapa de seções (MOCs)
 
@@ -73,8 +74,8 @@ Material completo, em português do Brasil, para aprender **Docker** do zero at�
 
 ## Anexos e templates
 
-- [[MOC - Material de Apoio]]: livros, cursos, certificações, comunidades, versões de referência
-- Templates: [[Template de nota de conceito - Docker]], [[Template de nota de comando]], [[Template de projeto - Docker]], [[Template de anotação de estudo]]
+- [[MOC - Material de Apoio - Docker]]: livros, cursos, certificações, comunidades, versões de referência
+- Templates: [[Template - nota de conceito - Docker]], [[Template - nota de comando]], [[Template - projeto - Docker]], [[Template - anotação de estudo]]
 
 ## Antes de usar em produção
 

@@ -6,7 +6,7 @@ tags:
   - moc
 tipo: moc
 nivel: iniciante
-criado: 2026-11-04
+criado: 2026-11-21
 relacionados:
   - "[[Índice - Cibersegurança]]"
   - "[[Trilha de aprendizado - Cibersegurança]]"

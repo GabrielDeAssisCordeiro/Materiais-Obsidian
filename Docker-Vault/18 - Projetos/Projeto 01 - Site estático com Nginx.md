@@ -1,4 +1,5 @@
 ---
+titulo: "Projeto 01 - Site estático com Nginx"
 tags:
   - docker
   - projetos

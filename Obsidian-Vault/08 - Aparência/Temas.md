@@ -1,4 +1,5 @@
 ---
+titulo: "Temas"
 tags: [aparencia]
 aliases: [Themes, Temas da comunidade]
 tipo: guia

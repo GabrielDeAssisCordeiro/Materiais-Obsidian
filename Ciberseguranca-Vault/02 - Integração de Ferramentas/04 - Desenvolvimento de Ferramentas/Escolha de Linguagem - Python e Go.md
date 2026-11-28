@@ -123,5 +123,3 @@ func main() {
 - [[Empacotamento e Containers]]
 - [[Panorama de Ferramentas de Segurança]]
 - [[MOC - Desenvolvimento de Ferramentas]]
-
-#seguranca/desenvolvimento/linguagens #seguranca/desenvolvimento/python #seguranca/desenvolvimento/go

@@ -1,4 +1,5 @@
 ---
+titulo: "Fluxo de gestão de projetos"
 tags: [fluxos, projetos]
 aliases: [Gestão de projetos, Kanban de projetos]
 tipo: fluxo

@@ -1,4 +1,5 @@
 ---
+titulo: "Modos de edição e leitura"
 tags: [fundamentos, editor]
 aliases: [Live Preview, Modo fonte, Reading view]
 tipo: conceito

@@ -1,4 +1,5 @@
 ---
+titulo: "Kanban"
 tags: [plugins-comunidade, projetos]
 aliases: [Kanban plugin, Quadros kanban]
 tipo: plugin

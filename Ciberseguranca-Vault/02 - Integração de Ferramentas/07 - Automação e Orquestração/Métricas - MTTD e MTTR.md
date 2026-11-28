@@ -98,5 +98,3 @@ print(f"MTTR média={mean(mttr):.1f}h mediana={median(mttr):.1f}h")
 - [[SOAR - Shuffle TheHive Cortex e n8n]]
 - [[Playbooks e Runbooks]]
 - [[MOC - Automação e Orquestração]]
-
-#seguranca/automacao/metricas #seguranca/operacoes/kpi

@@ -1,4 +1,5 @@
 ---
+titulo: "Paleta de comandos"
 tags: [fundamentos, navegacao, atalhos]
 aliases: [Command palette, Paleta]
 tipo: funcao

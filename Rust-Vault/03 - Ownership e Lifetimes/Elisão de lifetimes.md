@@ -1,4 +1,5 @@
 ---
+titulo: "Elisão de lifetimes"
 tags: [rust, ownership, lifetimes]
 aliases: ["lifetime elision", "regras de elisão"]
 tipo: conceito

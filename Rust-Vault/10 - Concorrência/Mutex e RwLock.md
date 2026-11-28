@@ -1,4 +1,5 @@
 ---
+titulo: "Mutex e RwLock"
 tags: [rust, concorrencia]
 aliases: ["RwLock", "lock", "MutexGuard", "poisoning", "Arc<Mutex<T>>"]
 tipo: conceito

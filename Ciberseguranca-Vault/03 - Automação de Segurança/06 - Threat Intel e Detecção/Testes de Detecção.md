@@ -73,7 +73,7 @@ def test_negativo():
 - Guarde os eventos de teste como dados versionados junto da regra.
 - Rode os testes a cada alteração de regra e em agenda, para pegar regressões de telemetria.
 - Inclua casos limítrofes e variações comuns de evasão (em nível de detecção).
-- Registre o resultado por técnica no mapa de cobertura ([[Framework MITRE ATT&CK]]).
+- Registre o resultado por técnica no mapa de cobertura ([[MITRE ATT&CK]]).
 - Execute validações com emulação apenas com autorização, em ambientes controlados.
 
 ## Erros comuns
@@ -93,4 +93,4 @@ def test_negativo():
 > 4. Por que reexecutar testes periodicamente?
 
 ## Links relacionados
-[[Threat Hunting Automatizado]], [[YARA - Automação]], [[Auditoria Contínua]], [[Lab - Parsing de Logs]].
+[[Threat Hunting Automatizado]], [[YARA - Automação]], [[Auditoria Contínua]], [[Laboratório 01 - Parsing de Logs]].

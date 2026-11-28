@@ -1,4 +1,5 @@
 ---
+titulo: "O que é o Obsidian"
 tags: [fundamentos, conceito]
 aliases: [Obsidian, Sobre o Obsidian]
 tipo: conceito

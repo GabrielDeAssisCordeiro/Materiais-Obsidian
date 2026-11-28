@@ -1,4 +1,5 @@
 ---
+titulo: "Sincronização no mobile"
 tags: [mobile, sync]
 aliases: [Sync no celular, Sincronizar celular]
 tipo: guia

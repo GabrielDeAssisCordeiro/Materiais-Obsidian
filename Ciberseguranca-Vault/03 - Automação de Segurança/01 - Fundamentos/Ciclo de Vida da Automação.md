@@ -48,7 +48,7 @@ flowchart LR
 
 ## Exemplo prático
 > [!example] Bloqueio de IP malicioso
-> O runbook manual vira um playbook: gatilho por alerta do [[SIEM]], enriquecimento do IP, verificação em lista de exceções, bloqueio com TTL de 24h e registro. Fase de teste em dry-run por duas semanas, medindo quantos bloqueios seriam indevidos, antes de ativar de verdade. Veja [[Lab - Bloqueio Automatizado]].
+> O runbook manual vira um playbook: gatilho por alerta do [[SIEM]], enriquecimento do IP, verificação em lista de exceções, bloqueio com TTL de 24h e registro. Fase de teste em dry-run por duas semanas, medindo quantos bloqueios seriam indevidos, antes de ativar de verdade. Veja [[Laboratório 06 - Bloqueio Automatizado]].
 
 ## Boas práticas
 - Versione tudo em Git e exija revisão antes de promover ([[Infrastructure as Code]], [[Detection as Code]]).

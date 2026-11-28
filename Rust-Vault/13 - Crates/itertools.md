@@ -1,4 +1,5 @@
 ---
+titulo: "itertools"
 tags: [rust, crates, itertools, iteradores]
 aliases: ["itertools", "adaptadores extras de iterador"]
 tipo: ferramenta

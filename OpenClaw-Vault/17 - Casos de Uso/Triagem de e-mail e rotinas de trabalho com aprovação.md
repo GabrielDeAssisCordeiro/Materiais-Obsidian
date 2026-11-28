@@ -84,7 +84,7 @@ Integração com e-mail: a doc de automação cita gatilhos de Gmail Pub/Sub e w
 - [[Prompt injection direta e indireta - como se defender]]
 - [[Automações e cron - agendar tarefas do agente]]
 - [[Aprovações de exec e allowlists]]
-- [[Projeto - Agente leitor isolado com sandbox]]
+- [[Projeto 07 - Agente leitor isolado com sandbox]]
 
 ## Exercícios
 

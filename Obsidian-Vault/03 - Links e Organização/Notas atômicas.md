@@ -1,4 +1,5 @@
 ---
+titulo: "Notas atômicas"
 tags: [organizacao, metodo]
 aliases: [Atomic notes, Uma ideia por nota]
 tipo: conceito

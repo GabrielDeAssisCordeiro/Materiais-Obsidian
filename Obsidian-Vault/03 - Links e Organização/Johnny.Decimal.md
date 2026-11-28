@@ -1,4 +1,5 @@
 ---
+titulo: "Johnny.Decimal"
 tags: [organizacao, metodo]
 aliases: [Johnny Decimal, JD]
 tipo: metodo

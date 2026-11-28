@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Paleta de comandos"
 tags: [plugins-core, core]
 aliases: []
 tipo: plugin-core

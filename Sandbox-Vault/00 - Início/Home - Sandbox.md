@@ -1,4 +1,5 @@
 ---
+titulo: "Home"
 tags:
   - moc
 aliases: []
@@ -20,7 +21,7 @@ Bem-vindo ao vault **Ambientes Sandbox — Material de Estudos**. Este material 
 
 - Trilha de estudos: [[Trilha de aprendizado - Sandbox]]
 - Índice geral: [[Índice - Sandbox]]
-- Glossário: [[Glossário#Sandboxes e isolamento]] · FAQ: [[FAQ de Sandboxes]]
+- Glossário: [[Glossário#Sandboxes e isolamento]] · FAQ: [[FAQ - Sandbox]]
 
 ## Mapas de conteúdo (MOCs)
 

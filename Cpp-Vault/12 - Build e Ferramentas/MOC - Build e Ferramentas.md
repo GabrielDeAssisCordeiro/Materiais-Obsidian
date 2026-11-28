@@ -35,7 +35,7 @@ flowchart LR
 
 ## Depuração e análise
 
-- [[Depuração com GDB LLDB e Visual Studio]]
+- [[Depuração com GDB, LLDB e Visual Studio]]
 - [[Sanitizers]]
 - [[Valgrind]]
 - [[clang-tidy e cppcheck]]
@@ -44,7 +44,7 @@ flowchart LR
 
 ## Ordem sugerida
 
-[[Ninja e Make]] → [[CMake Moderno e Presets]] → [[vcpkg e Conan]] → [[Depuração com GDB LLDB e Visual Studio]] → [[Sanitizers]] → [[Valgrind]] → [[clang-format]] → [[clang-tidy e cppcheck]] → [[ccache]] → [[Compiler Explorer]] → [[Cross-compilation]] → [[Meson e Bazel]]
+[[Ninja e Make]] → [[CMake Moderno e Presets]] → [[vcpkg e Conan]] → [[Depuração com GDB, LLDB e Visual Studio]] → [[Sanitizers]] → [[Valgrind]] → [[clang-format]] → [[clang-tidy e cppcheck]] → [[ccache]] → [[Compiler Explorer]] → [[Cross-compilation]] → [[Meson e Bazel]]
 
 ## Veja também
 

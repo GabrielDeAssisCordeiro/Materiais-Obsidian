@@ -11,7 +11,7 @@ nivel: iniciante
 relacionados:
   - "[[MOC - Vulnerabilidades e Compliance]]"
   - "[[Varredura Contínua de Vulnerabilidades]]"
-  - "[[Framework CIS Controls]]"
+  - "[[CIS Controls]]"
   - "[[Triagem Automática de Alertas]]"
 ---
 
@@ -21,7 +21,7 @@ relacionados:
 Manter um inventário automatizado, confiável e enriquecido de hardware, software, identidades e recursos de nuvem, base de todas as demais automações. Mapa: [[MOC - Vulnerabilidades e Compliance]].
 
 ## Conceito
-Não se protege o que não se conhece. O inventário de ativos é o primeiro controle do [[Framework CIS Controls]] e alimenta [[Varredura Contínua de Vulnerabilidades]], priorização de vulnerabilidades, [[Triagem Automática de Alertas]] e contenção ([[Contenção Automatizada]]). Inventários manuais envelhecem em semanas; por isso a descoberta deve ser automática e contínua.
+Não se protege o que não se conhece. O inventário de ativos é o primeiro controle do [[CIS Controls]] e alimenta [[Varredura Contínua de Vulnerabilidades]], priorização de vulnerabilidades, [[Triagem Automática de Alertas]] e contenção ([[Contenção Automatizada]]). Inventários manuais envelhecem em semanas; por isso a descoberta deve ser automática e contínua.
 
 **Fontes de descoberta:**
 

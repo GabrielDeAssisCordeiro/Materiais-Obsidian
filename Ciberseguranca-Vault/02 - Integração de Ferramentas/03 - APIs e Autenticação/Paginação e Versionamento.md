@@ -98,5 +98,3 @@ def iterar_achados(base: str, token: str, por_pagina: int = 100):
 - [[Retries com Backoff e Tratamento de Falhas]]
 - [[Normalização de Dados - OCSF ECS CEF STIX e TAXII]]
 - [[MOC - APIs e Autenticação]]
-
-#seguranca/api/paginacao #seguranca/api/versionamento

@@ -33,7 +33,7 @@ Um **anti-padrão** é uma solução aparentemente razoável que, na prática, p
 | **Automação sem dono** | Obsolescência e riscos esquecidos | Inventário e revisão ([[Governança da Automação]]) |
 | **Sem monitorar a automação** | Falha silenciosa | Alertas de saúde e métricas |
 | **Fechar alertas automaticamente sem amostragem** | Falsos negativos ocultos | Auditoria por amostragem ([[Triagem Automática de Alertas]]) |
-| **Aprovação cega (carimbo)** | Controle apenas aparente | Pedidos com evidências ([[Human in the Loop - Automação]]) |
+| **Aprovação cega (carimbo)** | Controle apenas aparente | Pedidos com evidências ([[Human-in-the-Loop]]) |
 | **Plataforma antes do processo** | Ferramenta cara e subutilizada | Maturidade gradual ([[Níveis de Maturidade da Automação]]) |
 | **IA com poder de agir sozinha** | Injeção de prompt vira incidente | Recomendar e validar ([[Riscos de IA em Segurança]]) |
 | **Métrica-vaidade** (nº de playbooks, alertas fechados) | Otimizar o que não importa | Métricas de resultado ([[Métricas - MTTD, MTTR, Falso Positivo e ROI]]) |

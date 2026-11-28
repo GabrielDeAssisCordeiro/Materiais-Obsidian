@@ -1,11 +1,12 @@
 ---
+titulo: "Docker vs Podman"
 tags:
   - docker
   - referencia
   - comparativo
   - podman
 aliases: []
-tipo: comparativo
+tipo: comparacao
 nivel: intermediario
 criado: 2026-10-24
 relacionados:

@@ -1,4 +1,5 @@
 ---
+titulo: "Concorrência sem medo"
 tags: [rust, concorrencia]
 aliases: ["fearless concurrency", "concorrência segura", "visão geral de concorrência"]
 tipo: conceito

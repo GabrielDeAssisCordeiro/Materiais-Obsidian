@@ -85,3 +85,4 @@ resource "aws_s3_bucket_public_access_block" "seguro" {
 
 ## Links relacionados
 [[CSPM]], [[Compliance as Code]], [[Hardening com CIS Benchmarks]], [[Segurança em Pipelines CI-CD]].
+- [[Infraestrutura como Código]] — mesmo assunto, visão de Sandbox

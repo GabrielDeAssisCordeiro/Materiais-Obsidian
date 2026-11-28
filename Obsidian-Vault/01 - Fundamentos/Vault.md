@@ -1,4 +1,5 @@
 ---
+titulo: "Vault"
 tags: [fundamentos, conceito]
 aliases: [Cofre, Vault do Obsidian]
 tipo: conceito

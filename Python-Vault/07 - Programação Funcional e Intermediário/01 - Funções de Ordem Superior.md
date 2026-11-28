@@ -1,6 +1,7 @@
 ---
 titulo: "Funções de Ordem Superior"
 tags: [python, intermediario, funcional, funcoes]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-08
 modulo: "07 - Programação Funcional e Intermediário"
@@ -475,5 +476,3 @@ def fib(n):
 ---
 
 ⬅️ [[06 - Módulos da Biblioteca Padrão Essenciais/08 - Exercícios da Biblioteca Padrão|Exercícios do Módulo 06]] | ➡️ [[07 - Programação Funcional e Intermediário/02 - Lambda map filter reduce|Lambda, map, filter, reduce]]
-
-#python #intermediario #funcional #funcoes #ordem-superior #composicao #operator

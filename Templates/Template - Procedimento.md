@@ -1,4 +1,5 @@
 ---
+titulo: "{{title}}"
 tags:
   - template
 aliases: []

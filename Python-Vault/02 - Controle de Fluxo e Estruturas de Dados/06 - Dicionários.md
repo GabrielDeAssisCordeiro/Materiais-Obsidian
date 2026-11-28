@@ -1,6 +1,7 @@
 ---
 titulo: "Dicionários (dict)"
 tags: [python, basico, estruturas-de-dados, dicionarios]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "02 - Controle de Fluxo e Estruturas de Dados"
@@ -381,5 +382,3 @@ while True:
 ---
 
 ⬅️ [[02 - Controle de Fluxo e Estruturas de Dados/05 - Sets|Sets]] | ➡️ [[02 - Controle de Fluxo e Estruturas de Dados/07 - Comprehensions|Comprehensions]]
-
-#python #basico #dicionarios #dict #estruturas-de-dados #hash

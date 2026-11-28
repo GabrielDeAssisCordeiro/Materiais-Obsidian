@@ -1,4 +1,5 @@
 ---
+titulo: "DataviewJS"
 tags: [avancado, dataview]
 aliases: [dv API, Dataview JS]
 tipo: guia

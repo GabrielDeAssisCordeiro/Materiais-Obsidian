@@ -1,4 +1,5 @@
 ---
+titulo: "HashMap"
 tags: [rust, colecoes]
 aliases: ["HashMap<K, V>", "dicionário", "mapa hash"]
 tipo: tipo-de-dado

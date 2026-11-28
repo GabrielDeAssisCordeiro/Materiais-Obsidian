@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Tipos Customizados"
 tags: [moc]
 aliases: ["Tipos Customizados"]
 tipo: moc

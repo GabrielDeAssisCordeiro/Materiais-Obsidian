@@ -1,6 +1,7 @@
 ---
 titulo: "Classes e Objetos"
 tags: [python, intermediario, poo]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "04 - Programação Orientada a Objetos"
@@ -60,7 +61,6 @@ class Cachorro:
 
     def latir(self):
         return f"{self.nome} diz: Au au!"
-
 
 rex = Cachorro("Rex", 3)      # cria um objeto (instância)
 mel = Cachorro("Mel", 5)
@@ -215,7 +215,6 @@ class ContaBancaria:
     def extrato(self):
         return f"{self.titular}: R$ {self.saldo:.2f}"
 
-
 conta = ContaBancaria("Ada", 100)
 conta.depositar(50)
 conta.sacar(30)
@@ -328,7 +327,6 @@ class Livro:
         estado = "disponível" if self.disponivel else "emprestado"
         return f"Livro({self.titulo!r}, {self.autor!r}, {estado})"
 
-
 class Biblioteca:
     def __init__(self):
         self.livros = []
@@ -345,7 +343,6 @@ class Biblioteca:
 
     def disponiveis(self):
         return [l for l in self.livros if l.disponivel]
-
 
 bib = Biblioteca()
 bib.adicionar(Livro("Dom Casmurro", "Machado de Assis"))
@@ -449,5 +446,3 @@ classDiagram
 ---
 
 ⬅️ [[03 - Funções e Modularização/07 - Exercícios de Funções e Modularização|Exercícios do Módulo 03]] | ➡️ [[04 - Programação Orientada a Objetos/02 - Atributos e Métodos|Atributos e Métodos]]
-
-#python #intermediario #poo #classes #objetos #init #self

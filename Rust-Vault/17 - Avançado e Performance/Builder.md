@@ -1,4 +1,5 @@
 ---
+titulo: "Builder"
 tags: [rust, avancado, padroes, api]
 aliases: ["builder pattern", "construtor fluente"]
 tipo: padrao

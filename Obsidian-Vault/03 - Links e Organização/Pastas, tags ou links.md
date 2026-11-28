@@ -1,4 +1,5 @@
 ---
+titulo: "Pastas, tags ou links"
 tags: [organizacao, metodo]
 aliases: [Pastas vs tags vs links, Como organizar]
 tipo: conceito

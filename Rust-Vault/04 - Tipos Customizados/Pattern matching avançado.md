@@ -1,4 +1,5 @@
 ---
+titulo: "Pattern matching avançado"
 tags: [rust, pattern-matching]
 aliases: ["guards", "bindings @", "ranges em padrões", "ref"]
 tipo: conceito

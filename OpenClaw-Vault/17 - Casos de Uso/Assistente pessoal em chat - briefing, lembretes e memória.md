@@ -91,7 +91,7 @@ Para o briefing recorrente use `--cron` e `--tz` (veja o projeto prático). Mem�
 - [[Arquivos de memória em Markdown]]
 - [[Telegram - configurar o bot passo a passo]]
 - [[Boas práticas de memória e janela de contexto]]
-- [[Projeto - Briefing matinal agendado]]
+- [[Projeto 02 - Briefing matinal agendado]]
 
 ## Exercícios
 

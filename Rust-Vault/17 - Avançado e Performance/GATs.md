@@ -1,4 +1,5 @@
 ---
+titulo: "GATs"
 tags: [rust, avancado, traits, lifetimes]
 aliases: ["Generic Associated Types", "GAT", "LendingIterator", "tipos associados genéricos"]
 tipo: conceito

@@ -54,7 +54,7 @@ Regras sem dono e sem testes.
 
 ## Referências para aprofundar
 
-- [[MITRE ATT&CK - Integração]]
+- [[MITRE ATT&CK]]
 
 ## Veja também
 

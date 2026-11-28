@@ -1,4 +1,5 @@
 ---
+titulo: "Registry privado local com registry 2"
 tags:
   - docker
   - registries

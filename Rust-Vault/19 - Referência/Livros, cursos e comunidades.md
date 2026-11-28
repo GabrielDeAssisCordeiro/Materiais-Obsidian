@@ -1,4 +1,5 @@
 ---
+titulo: "Livros, cursos e comunidades"
 tags: [rust, referencia, recursos]
 aliases: ["Onde estudar mais", "Comunidades de Rust"]
 tipo: referencia
@@ -49,7 +50,7 @@ relacionados: ["[[Trilha de aprendizado - Rust]]", "[[O que é Rust]]", "[[Insta
 | **Exercism — trilha Rust** | exercícios com mentoria |
 | **Advent of Code** | desafios anuais de algoritmos |
 | **Rustlings** | exercícios guiados |
-| **Crafting Interpreters** (Robert Nystrom) | livro gratuito; implemente em Rust (veja [[Projeto 8 - Interpretador simples]]) |
+| **Crafting Interpreters** (Robert Nystrom) | livro gratuito; implemente em Rust (veja [[Projeto 08 - Interpretador simples]]) |
 | **Codewars / LeetCode** | problemas de algoritmos |
 
 ## Comunidades e notícias

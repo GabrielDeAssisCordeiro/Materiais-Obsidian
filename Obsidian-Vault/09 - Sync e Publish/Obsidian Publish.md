@@ -1,4 +1,5 @@
 ---
+titulo: "Obsidian Publish"
 tags: [publish, servico-pago]
 aliases: [Publish, Publicar notas, Jardim digital]
 tipo: guia

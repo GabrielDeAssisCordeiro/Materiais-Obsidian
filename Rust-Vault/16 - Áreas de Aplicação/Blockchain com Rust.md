@@ -1,4 +1,5 @@
 ---
+titulo: "Blockchain com Rust"
 tags: [rust, areas]
 aliases: ["Solana", "Substrate", "contratos inteligentes", "cadeia de blocos"]
 tipo: conceito

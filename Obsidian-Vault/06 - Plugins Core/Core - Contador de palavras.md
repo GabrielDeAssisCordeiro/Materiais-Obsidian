@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Contador de palavras"
 tags: [plugins-core, core]
 aliases: [Word count]
 tipo: plugin-core

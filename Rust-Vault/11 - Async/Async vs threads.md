@@ -1,4 +1,5 @@
 ---
+titulo: "Async vs threads"
 tags: [rust, async, threads, comparacao]
 aliases: ["quando usar async", "async ou threads"]
 tipo: comparacao

@@ -26,7 +26,7 @@ Gerenciar regras de detecção com as mesmas práticas de engenharia de software
 
 **Ciclo de vida de uma detecção:**
 
-1. **Requisito:** vem de inteligência ([[Feeds de Inteligência de Ameaças]]), incidente ou lacuna de cobertura ([[Framework MITRE ATT&CK]]).
+1. **Requisito:** vem de inteligência ([[Feeds de Inteligência de Ameaças]]), incidente ou lacuna de cobertura ([[MITRE ATT&CK]]).
 2. **Escrita:** regra em formato portável ([[Regras Sigma - Automação]]) com metadados (técnica, severidade, dono, fontes de log, falsos positivos conhecidos).
 3. **Revisão por pares:** pull request.
 4. **Teste automatizado:** validação sintática, testes unitários com logs positivos e negativos, e verificação de desempenho ([[Testes de Detecção]]).

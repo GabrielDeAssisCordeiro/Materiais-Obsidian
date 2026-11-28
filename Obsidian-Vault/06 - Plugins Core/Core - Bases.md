@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Bases"
 tags: [plugins-core, core]
 aliases: []
 tipo: plugin-core

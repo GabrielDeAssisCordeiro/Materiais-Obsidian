@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Anexos"
 tags:
   - moc
   - sandbox
@@ -30,21 +31,21 @@ Mapa de conteúdo dos **anexos** de todos os vaults (canvases e bases). Os arqui
 - [[Mapa do Ownership.canvas]] — empréstimos e movimentos de valores
 - [[Mapa de Traits e Genéricos.canvas]] — traits, genéricos e objetos de trait
 - [[Trilha de Aprendizado em Rust.canvas]] — trilha de estudo completa
-- Checklists e roteiro semanal: [[MOC - Checklists e Roteiros]]
+- Checklists e roteiro semanal: [[MOC - Material de Apoio - Rust]]
 
 ## Docker
 
 - [[Arquitetura do Docker.canvas]] — cliente, daemon, runtime, kernel, registry e objetos
 - [[Trilha de Aprendizado em Docker.canvas]] — níveis e ordem de estudo
 - [[Mapa de Segurança em Docker.canvas]] — camadas de defesa
-- Guias, roteiro e checklists: [[MOC - Material de Apoio]]
+- Guias, roteiro e checklists: [[MOC - Material de Apoio - Docker]]
 
 ## Cpp
 
 - [[Mapa do Gerenciamento de Recursos.canvas]] — RAII, regra dos 5, movimento e smart pointers
 - [[Trilha de Aprendizado em Cpp.canvas]] — sequência dos MOCs, do básico ao avançado
 - [[Mapa da STL.canvas]] — contêineres, algoritmos, ranges e tipos de vocabulário
-- Guias, roteiro e checklists: [[MOC - Checklists e Roteiros - Cpp]]
+- Guias, roteiro e checklists: [[MOC - Material de Apoio - Cpp]]
 
 ## OpenClaw
 

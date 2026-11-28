@@ -1,4 +1,5 @@
 ---
+titulo: "Commander"
 tags: [plugins-comunidade, plugin]
 aliases: [Commander plugin, Personalizar ribbon]
 tipo: plugin

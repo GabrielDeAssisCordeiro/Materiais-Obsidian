@@ -1,4 +1,5 @@
 ---
+titulo: "Configurações por dispositivo ou por vault"
 tags: [configuracoes]
 aliases: [Config por dispositivo, Settings por vault, Sincronizar configurações]
 tipo: conceito

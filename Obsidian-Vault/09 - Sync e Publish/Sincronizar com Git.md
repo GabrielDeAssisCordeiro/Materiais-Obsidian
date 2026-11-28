@@ -1,4 +1,5 @@
 ---
+titulo: "Sincronizar com Git"
 tags: [sync]
 aliases: [Git, Versionar vault]
 tipo: guia

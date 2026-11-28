@@ -1,4 +1,5 @@
 ---
+titulo: "Periodic Notes"
 tags: [plugins-comunidade, produtividade]
 aliases: [Notas periódicas, Notas semanais, Notas mensais]
 tipo: plugin

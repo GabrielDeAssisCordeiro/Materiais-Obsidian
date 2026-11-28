@@ -71,7 +71,7 @@ Escolha seu primeiro caso de uso com três perguntas:
 3. Existe um humano para aprovar a acao final?                      (nao = reduza o escopo)
 ```
 
-Primeiro caso sugerido: um briefing matinal somente leitura (veja [[Projeto - Briefing matinal agendado]]).
+Primeiro caso sugerido: um briefing matinal somente leitura (veja [[Projeto 02 - Briefing matinal agendado]]).
 
 ## Armadilhas comuns
 

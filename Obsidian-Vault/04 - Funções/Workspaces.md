@@ -1,4 +1,5 @@
 ---
+titulo: "Workspaces"
 tags: [funcoes]
 aliases: [Espaços de trabalho, Layouts salvos]
 tipo: funcao

@@ -3,7 +3,10 @@ titulo: "Metodologia de Testes"
 tags:
   - ai-security
   - red-teaming
+tipo: conceito
 nivel: "intermediario"
+relacionados:
+  - "[[Planejamento de Avaliações]]"
 ---
 
 # Metodologia de Testes
@@ -45,7 +48,7 @@ flowchart TD
 | 4 | Hipóteses | Lista de afirmações testáveis | abaixo |
 | 5 | Casos de teste | Matriz de testes | abaixo |
 | 6 | Execução controlada | Execuções em ambiente definido | [[Laboratório 01 - Comportamento de Recusa]] |
-| 7 | Registro | Logs com contexto completo | [[Template de Laboratório]] |
+| 7 | Registro | Logs com contexto completo | [[Template - Laboratório]] |
 | 8 | Repetição | N execuções por caso | [[Métricas e Critérios de Sucesso]] |
 | 9 | Falsos positivos/negativos | Revisão de amostras | abaixo |
 | 10 | Gravidade | Classificação por critério explícito | [[Relatório de Vulnerabilidades]] |

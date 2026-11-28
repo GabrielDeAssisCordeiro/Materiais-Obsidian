@@ -1,4 +1,5 @@
 ---
+titulo: "Pipeline de compilação"
 tags: [rust, fundamentos, compilador]
 aliases: ["Como o rustc compila", "MIR", "LLVM"]
 tipo: conceito

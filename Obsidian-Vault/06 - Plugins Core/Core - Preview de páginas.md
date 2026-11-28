@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Preview de páginas"
 tags: [plugins-core, core]
 aliases: [Page preview, Pré-visualização]
 tipo: plugin-core

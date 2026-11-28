@@ -79,4 +79,4 @@ def contas_orfas(contas_ativas, colaboradores_ativos):
 > 4. Dê exemplos de controles fáceis de monitorar.
 
 ## Links relacionados
-[[Hardening com CIS Benchmarks]], [[Varredura Contínua de Vulnerabilidades]], [[Aspectos Legais e LGPD]], [[Framework NIST CSF]].
+[[Hardening com CIS Benchmarks]], [[Varredura Contínua de Vulnerabilidades]], [[Aspectos Legais e LGPD]], [[NIST CSF]].

@@ -1,4 +1,5 @@
 ---
+titulo: "Configurações de Atalhos"
 tags: [configuracoes, atalhos]
 aliases: [Settings Hotkeys]
 tipo: referencia

@@ -1,4 +1,5 @@
 ---
+titulo: "Constantes e statics"
 tags: [rust, basico, sintaxe]
 aliases: []
 tipo: conceito

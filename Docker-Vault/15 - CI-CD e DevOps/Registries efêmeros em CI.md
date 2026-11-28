@@ -1,4 +1,5 @@
 ---
+titulo: "Registries efêmeros em CI"
 tags:
   - docker
   - cicd

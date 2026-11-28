@@ -1,4 +1,5 @@
 ---
+titulo: "reqwest"
 tags: [rust, crates]
 aliases: ["reqwest", "cliente HTTP", "HTTP client"]
 tipo: ferramenta

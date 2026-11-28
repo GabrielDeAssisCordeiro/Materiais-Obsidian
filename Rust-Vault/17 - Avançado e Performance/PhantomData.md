@@ -1,4 +1,5 @@
 ---
+titulo: "PhantomData"
 tags: [rust, avancado, tipos, unsafe]
 aliases: ["PhantomData", "marker types", "tipos fantasma", "unidades de medida"]
 tipo: conceito

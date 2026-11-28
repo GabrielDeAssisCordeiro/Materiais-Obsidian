@@ -1,4 +1,5 @@
 ---
+titulo: "Painel de outline"
 tags: [funcoes, navegacao]
 aliases: [Outline, Estrutura da nota, Sumário]
 tipo: funcao

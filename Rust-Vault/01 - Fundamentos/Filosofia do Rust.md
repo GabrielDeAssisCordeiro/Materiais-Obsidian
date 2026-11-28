@@ -1,4 +1,5 @@
 ---
+titulo: "Filosofia do Rust"
 tags: [rust, fundamentos]
 aliases: ["Segurança, desempenho e concorrência"]
 tipo: conceito

@@ -1,4 +1,5 @@
 ---
+titulo: "Atualização e desinstalação"
 tags:
   - docker
   - instalacao

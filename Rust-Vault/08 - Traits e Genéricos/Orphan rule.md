@@ -1,4 +1,5 @@
 ---
+titulo: "Orphan rule"
 tags: [rust, traits]
 aliases: ["regra órfã", "coerência"]
 tipo: conceito

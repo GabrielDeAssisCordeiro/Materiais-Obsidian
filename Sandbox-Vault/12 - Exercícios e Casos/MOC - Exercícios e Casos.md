@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Exercícios e Casos"
 tags:
   - moc
   - sandbox
@@ -16,9 +17,9 @@ Mapa de conteúdo de **exercícios, flashcards e estudos de caso**.
 
 ## Notas desta seção
 
-- [[Exercícios - Iniciante]] — prática segura
-- [[Exercícios - Intermediário]] — prática segura
-- [[Exercícios - Avançado]] — prática segura
+- [[Exercícios - Iniciante - Sandbox]] — prática segura
+- [[Exercícios - Intermediário - Sandbox]] — prática segura
+- [[Exercícios - Avançado - Sandbox]] — prática segura
 - [[Flashcards - Fundamentos]] — revisão
 - [[Flashcards - Segurança e Ferramentas]] — revisão
 - [[Caso Real - runc CVE-2019-5736]] — escape via runtime

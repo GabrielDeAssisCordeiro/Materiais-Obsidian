@@ -1,4 +1,5 @@
 ---
+titulo: "Canais assíncronos"
 tags: [rust, async, canais, tokio]
 aliases: ["tokio::sync::mpsc", "oneshot", "broadcast", "watch"]
 tipo: conceito

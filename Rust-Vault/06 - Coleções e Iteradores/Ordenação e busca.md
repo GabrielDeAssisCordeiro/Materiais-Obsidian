@@ -1,4 +1,5 @@
 ---
+titulo: "Ordenação e busca"
 tags: [rust, colecoes, ordenacao]
 aliases: ["sort_by", "sort_by_key", "binary_search", "total_cmp"]
 tipo: referencia

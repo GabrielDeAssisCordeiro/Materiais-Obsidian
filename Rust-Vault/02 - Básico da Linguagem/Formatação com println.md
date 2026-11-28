@@ -1,4 +1,5 @@
 ---
+titulo: "Formatação com println"
 tags: [rust, basico, formatacao]
 aliases: ["format specifiers", "{:?}", "{:#?}"]
 tipo: referencia

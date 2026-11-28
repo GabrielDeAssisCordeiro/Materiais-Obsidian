@@ -114,5 +114,3 @@ groups:
 - [[Rate Limiting]]
 - [[Detecção como Código]]
 - [[MOC - Observabilidade e Detecção]]
-
-#seguranca/observabilidade/metricas #seguranca/observabilidade/tracing

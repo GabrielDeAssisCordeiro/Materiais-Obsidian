@@ -11,7 +11,7 @@ nivel: iniciante
 relacionados:
   - "[[MOC - Fundamentos - Automação]]"
   - "[[Por que Automatizar Segurança]]"
-  - "[[Human in the Loop - Automação]]"
+  - "[[Human-in-the-Loop]]"
   - "[[Anti-Padrões de Automação de Segurança]]"
 ---
 
@@ -21,7 +21,7 @@ relacionados:
 Aplicar critérios objetivos para decidir quais tarefas de segurança valem a automação e quais exigem julgamento humano. Mapa: [[MOC - Fundamentos - Automação]].
 
 ## Conceito
-A decisão equilibra **frequência**, **previsibilidade**, **impacto de erro** e **reversibilidade**. Tarefas frequentes, determinísticas e de baixo impacto são candidatas ideais. Tarefas raras, ambíguas ou com consequências irreversíveis pedem humano no circuito ([[Human in the Loop - Automação]]).
+A decisão equilibra **frequência**, **previsibilidade**, **impacto de erro** e **reversibilidade**. Tarefas frequentes, determinísticas e de baixo impacto são candidatas ideais. Tarefas raras, ambíguas ou com consequências irreversíveis pedem humano no circuito ([[Human-in-the-Loop]]).
 
 | Critério | Favorece automação | Favorece decisão humana |
 |---|---|---|

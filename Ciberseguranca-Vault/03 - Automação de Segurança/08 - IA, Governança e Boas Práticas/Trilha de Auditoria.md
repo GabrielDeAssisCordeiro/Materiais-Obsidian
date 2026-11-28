@@ -25,7 +25,7 @@ A **trilha de auditoria** é o registro cronológico e imutável das ações rel
 
 **O que registrar em cada ação (5W):**
 
-- **Quem:** identidade do ator (humano, automação, versão do playbook), e aprovador quando houver ([[Human in the Loop - Automação]]).
+- **Quem:** identidade do ator (humano, automação, versão do playbook), e aprovador quando houver ([[Human-in-the-Loop]]).
 - **O quê:** ação, alvo e parâmetros (sem segredos).
 - **Quando:** carimbo de tempo em UTC, com fonte de relógio sincronizada.
 - **Por quê:** gatilho, alerta ou caso de origem, e a justificativa/escore.

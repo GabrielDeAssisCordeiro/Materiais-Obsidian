@@ -1,4 +1,5 @@
 ---
+titulo: "Weak e ciclos de referência"
 tags: [rust, memoria, rc]
 aliases: ["Weak<T>", "ciclo de referência", "upgrade", "downgrade"]
 tipo: conceito

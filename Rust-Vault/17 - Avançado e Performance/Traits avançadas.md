@@ -1,4 +1,5 @@
 ---
+titulo: "Traits avançadas"
 tags: [rust, avancado, traits]
 aliases: ["blanket impl", "impl genérico", "extension trait", "sealed trait", "marker trait"]
 tipo: conceito

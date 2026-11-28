@@ -1,4 +1,5 @@
 ---
+titulo: "Executores e runtimes"
 tags: [rust, async]
 aliases: ["executor", "runtime", "reactor", "smol", "async-std"]
 tipo: conceito

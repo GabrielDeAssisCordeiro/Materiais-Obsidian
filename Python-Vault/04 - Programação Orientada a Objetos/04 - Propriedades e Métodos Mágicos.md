@@ -1,6 +1,7 @@
 ---
 titulo: "Propriedades e Métodos Mágicos (dunder)"
 tags: [python, intermediario, poo]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "04 - Programação Orientada a Objetos"
@@ -54,7 +55,6 @@ class Pessoa:
     def idade(self):                # deleter (raro)
         del self._idade
 
-
 p = Pessoa("Ada", 36)
 print(p.idade)        # 36         → chama o getter
 p.idade = 37          # ✅         → chama o setter
@@ -100,7 +100,6 @@ class Retangulo:
     @property
     def eh_quadrado(self):
         return self.base == self.altura
-
 
 r = Retangulo(3, 4)
 print(r.area)            # 12  (sem parênteses!)
@@ -160,7 +159,6 @@ class Temperatura:
     def fahrenheit(self, valor):
         self.celsius = (valor - 32) * 5 / 9     # reaproveita a validação
 
-
 t = Temperatura(100)
 print(t.fahrenheit)     # 212.0
 t.fahrenheit = 32
@@ -205,7 +203,6 @@ class Ponto:
     def __str__(self):
         return f"({self.x}, {self.y})"              # amigável
 
-
 p = Ponto(1, 2)
 print(p)         # (1, 2)
 print(repr(p))   # Ponto(1, 2)
@@ -226,7 +223,6 @@ class Ponto:
 
     def __hash__(self):
         return hash((self.x, self.y))      # necessário para usar em set/dict
-
 
 print(Ponto(1, 2) == Ponto(1, 2))          # True
 print(len({Ponto(1, 2), Ponto(1, 2)}))     # 1
@@ -297,7 +293,6 @@ class Vetor:
     def __repr__(self):
         return f"Vetor({self.x}, {self.y})"
 
-
 a, b = Vetor(1, 2), Vetor(3, 4)
 print(a + b)       # Vetor(4, 6)
 print(b - a)       # Vetor(2, 2)
@@ -348,7 +343,6 @@ class Playlist:
 
     def __repr__(self):
         return f"Playlist({', '.join(map(repr, self._musicas))})"
-
 
 p = Playlist("Imagine", "Yesterday", "Hey Jude")
 print(len(p))              # 3
@@ -487,7 +481,6 @@ class Dinheiro:
     def __repr__(self):
         return f"Dinheiro({self._centavos})"
 
-
 a = Dinheiro.de_reais(10.10)
 b = Dinheiro.de_reais(0.20)
 print(a + b)                  # R$ 10.30
@@ -605,5 +598,3 @@ print(a > b, a == Dinheiro(1010))  # True True
 ---
 
 ⬅️ [[04 - Programação Orientada a Objetos/03 - Herança Polimorfismo e Encapsulamento|Herança, Polimorfismo e Encapsulamento]] | ➡️ [[04 - Programação Orientada a Objetos/05 - Dataclasses e Slots|Dataclasses e Slots]]
-
-#python #intermediario #poo #property #dunder #metodos-magicos #sobrecarga-de-operadores

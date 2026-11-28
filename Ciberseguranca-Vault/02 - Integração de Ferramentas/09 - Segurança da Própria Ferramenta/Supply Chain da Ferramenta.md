@@ -117,5 +117,3 @@ updates:
 - [[Assinatura de Artefatos - Sigstore e cosign]]
 - [[Gestão de Segredos na Ferramenta]]
 - [[MOC - Segurança da Própria Ferramenta]]
-
-#seguranca/ferramenta/supply-chain #seguranca/supply-chain

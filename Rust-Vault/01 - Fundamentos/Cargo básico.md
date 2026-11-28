@@ -1,4 +1,5 @@
 ---
+titulo: "Cargo básico"
 tags: [rust, fundamentos, cargo]
 aliases: ["cargo new", "cargo build", "cargo run", "cargo check"]
 tipo: ferramenta

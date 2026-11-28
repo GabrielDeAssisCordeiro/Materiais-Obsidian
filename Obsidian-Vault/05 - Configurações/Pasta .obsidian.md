@@ -1,4 +1,5 @@
 ---
+titulo: "Pasta .obsidian"
 tags: [configuracoes, avancado]
 aliases: [.obsidian, Pasta de configuração, Config folder]
 tipo: referencia

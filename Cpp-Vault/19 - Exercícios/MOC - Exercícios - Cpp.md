@@ -50,5 +50,5 @@ flowchart LR
 - [[Home - Cpp]]
 - [[MOC - Referência - Cpp]]
 - [[MOC - Projetos - Cpp]]
-- [[Roteiro Semanal]]
+- [[Roteiro de Estudo - Cpp]]
 - [[Trilha de aprendizado - Cpp]]

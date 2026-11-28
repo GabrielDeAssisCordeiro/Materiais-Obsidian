@@ -1,4 +1,5 @@
 ---
+titulo: "Otimização de desempenho"
 tags: [rust, performance]
 aliases: ["alocações", "cache", "with_capacity"]
 tipo: pratica

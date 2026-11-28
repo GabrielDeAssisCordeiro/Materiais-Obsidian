@@ -1,4 +1,5 @@
 ---
+titulo: "Proxy reverso com Nginx"
 tags:
   - docker
   - redes

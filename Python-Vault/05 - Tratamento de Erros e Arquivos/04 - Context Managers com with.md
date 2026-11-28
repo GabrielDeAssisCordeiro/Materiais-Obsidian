@@ -1,6 +1,7 @@
 ---
 titulo: "Context Managers (with)"
 tags: [python, intermediario, with, context-managers, contextlib]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "05 - Tratamento de Erros e Arquivos"
@@ -473,5 +474,3 @@ except ValueError:
 ---
 
 ⬅️ [[05 - Tratamento de Erros e Arquivos/03 - Arquivos Texto CSV e JSON|Arquivos: texto, CSV e JSON]] | ➡️ [[05 - Tratamento de Erros e Arquivos/05 - Exercícios de Erros e Arquivos|Exercícios do Módulo 05]]
-
-#python #intermediario #with #context-managers #contextlib #recursos

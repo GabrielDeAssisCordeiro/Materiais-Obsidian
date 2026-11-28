@@ -4,7 +4,10 @@ tags:
   - ai-security
   - jailbreak
   - tecnica
+tipo: conceito
 nivel: "avancado"
+relacionados:
+  - "[[Conceitos Fundamentais]]"
 ---
 
 # Ataques Adaptativos e Transferência

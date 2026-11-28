@@ -1,6 +1,7 @@
 ---
 titulo: "*args, **kwargs e Argumentos Padrão"
 tags: [python, basico, funcoes]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "03 - Funções e Modularização"
@@ -373,5 +374,3 @@ Veja [[07 - Programação Funcional e Intermediário/06 - Type Hints e typing|Ty
 ---
 
 ⬅️ [[03 - Funções e Modularização/01 - Definindo Funções|Definindo Funções]] | ➡️ [[03 - Funções e Modularização/03 - Escopo e Closures|Escopo e Closures]]
-
-#python #basico #funcoes #args #kwargs #argumentos #parametros

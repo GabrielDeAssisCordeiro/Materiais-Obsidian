@@ -123,5 +123,3 @@ def carregar() -> Config:
 - [[API Keys e Gestão de Credenciais]]
 - [[OWASP ASVS]]
 - [[MOC - Desenvolvimento de Ferramentas]]
-
-#seguranca/desenvolvimento/logging #seguranca/desenvolvimento/configuracao

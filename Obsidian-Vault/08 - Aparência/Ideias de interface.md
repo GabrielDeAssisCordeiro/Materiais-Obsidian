@@ -1,4 +1,5 @@
 ---
+titulo: "Ideias de interface"
 tags: [aparencia]
 aliases: [Inspiração visual, Interface Minimal, Layouts de interface]
 tipo: guia

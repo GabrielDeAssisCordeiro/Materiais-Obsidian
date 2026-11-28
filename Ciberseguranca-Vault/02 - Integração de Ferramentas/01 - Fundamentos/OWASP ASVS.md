@@ -91,5 +91,3 @@ requisitos:
 - [[SDLC e SSDLC]]
 - [[Ferramentas de Teste de Aplicação - SAST DAST IAST SCA]]
 - [[MOC - Fundamentos - Integração]]
-
-#seguranca/fundamentos/owasp #seguranca/appsec/asvs

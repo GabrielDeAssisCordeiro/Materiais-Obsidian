@@ -65,7 +65,7 @@ Reversão: remover regra pelo identificador registrado no passo 3.
 - Teste o runbook com alguém que não o escreveu.
 - Guarde-os versionados no Git, junto do código de automação.
 - Revise após cada incidente e a cada semestre.
-- Relacione cada runbook a técnicas do [[Framework MITRE ATT&CK]] e a detecções.
+- Relacione cada runbook a técnicas do [[MITRE ATT&CK]] e a detecções.
 
 ## Erros comuns
 - Runbook genérico demais ("investigar o host").
@@ -84,4 +84,4 @@ Reversão: remover regra pelo identificador registrado no passo 3.
 > 4. Por que incluir reversão e verificação?
 
 ## Links relacionados
-[[Playbook de Phishing]], [[Human in the Loop - Automação]], [[Níveis de Maturidade da Automação]], [[Triagem Automática de Alertas]].
+[[Playbook de Phishing]], [[Human-in-the-Loop]], [[Níveis de Maturidade da Automação]], [[Triagem Automática de Alertas]].

@@ -1,4 +1,5 @@
 ---
+titulo: "Lifetimes"
 tags: [rust, ownership, lifetimes]
 aliases: ["lifetime", "tempo de vida", "'a", "anotação de lifetime"]
 tipo: conceito

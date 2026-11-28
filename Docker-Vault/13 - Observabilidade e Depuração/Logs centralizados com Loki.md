@@ -1,4 +1,5 @@
 ---
+titulo: "Logs centralizados com Loki"
 tags:
   - docker
   - observabilidade

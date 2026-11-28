@@ -5,12 +5,17 @@ tags:
   - jailbreak
   - prompt-injection
   - fundamentos-jailbreak
+tipo: conceito
 nivel: iniciante
+relacionados:
+  - "[[Injeção Direta]]"
+  - "[[Injeção Indireta]]"
+  - "[[Taxonomia de Ataques]]"
 ---
 
 # Jailbreak vs Prompt Injection
 
-Pré-requisito: [[O que é AI Jailbreaking]]
+Pré-requisito: [[O que é Jailbreaking de IA]]
 
 ## 1. Definição
 

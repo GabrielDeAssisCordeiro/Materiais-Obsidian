@@ -1,4 +1,5 @@
 ---
+titulo: "Arquivo .dockerignore"
 tags:
   - docker
   - dockerfile

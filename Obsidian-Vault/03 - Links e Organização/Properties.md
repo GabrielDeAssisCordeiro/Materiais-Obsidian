@@ -1,4 +1,5 @@
 ---
+titulo: "Properties"
 tags: [properties]
 aliases: [Propriedades, Frontmatter, Metadados]
 tipo: conceito

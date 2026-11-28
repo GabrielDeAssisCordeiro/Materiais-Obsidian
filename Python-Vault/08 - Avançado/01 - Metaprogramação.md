@@ -1,6 +1,7 @@
 ---
 titulo: "Metaprogramação: Metaclasses e Descriptors"
 tags: [python, avancado, poo]
+tipo: conceito
 nivel: avancado
 criado: 2026-10-09
 modulo: "08 - Avançado"
@@ -114,7 +115,6 @@ class Positivo:
         if valor <= 0:
             raise ValueError(f"{self.nome[1:]} deve ser positivo")
         setattr(obj, self.nome, valor)
-
 
 class Produto:
     preco = Positivo()
@@ -341,5 +341,3 @@ Usuario(nome="Ana", idade="x")         # TypeError
 ---
 
 ⬅️ [[07 - Programação Funcional e Intermediário/07 - Exercícios de Programação Funcional e Intermediário|Exercícios do Módulo 07]] | ➡️ [[08 - Avançado/02 - Asyncio|Asyncio]]
-
-#python #avancado #metaprogramacao #metaclasses #descriptors

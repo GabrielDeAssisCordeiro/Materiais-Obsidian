@@ -1,4 +1,5 @@
 ---
+titulo: "Trait bounds e where"
 tags: [rust, traits, genericos]
 aliases: ["trait bound", "cláusula where", "T: Trait"]
 tipo: conceito

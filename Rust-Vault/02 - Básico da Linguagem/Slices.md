@@ -1,4 +1,5 @@
 ---
+titulo: "Slices"
 tags: [rust, basico, tipos]
 aliases: ["fatias", "&[T]"]
 tipo: conceito

@@ -40,9 +40,6 @@ flowchart LR
 
 ## Relacionados
 - [[]]
-- [[]]
-- [[]]
-- [[]]
 
 ## Exercícios
 1.

@@ -1,6 +1,7 @@
 ---
 titulo: "Packaging e Distribuição"
 tags: [python, avancado, ferramentas-python]
+tipo: conceito
 nivel: avancado
 criado: 2026-10-09
 modulo: "08 - Avançado"
@@ -269,5 +270,3 @@ testpaths = ["tests"]
 ---
 
 ⬅️ [[08 - Avançado/06 - Testes com unittest e pytest|Testes]] | ➡️ [[08 - Avançado/08 - Design Patterns Avançados e Clean Code|Design Patterns Avançados e Clean Code]]
-
-#python #avancado #packaging #pyproject #setuptools #poetry #pypi

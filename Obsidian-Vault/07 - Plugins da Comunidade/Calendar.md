@@ -1,4 +1,5 @@
 ---
+titulo: "Calendar"
 tags: [plugins-comunidade, produtividade]
 aliases: [Calendar plugin, Calendário lateral]
 tipo: plugin

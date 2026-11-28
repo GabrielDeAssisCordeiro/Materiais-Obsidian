@@ -1,4 +1,5 @@
 ---
+titulo: "Cgroups"
 tags:
   - fundamentos
   - linux
@@ -64,3 +65,5 @@ Rode um container com `--pids-limit=20` e tente criar muitos processos com `sh -
 - [[Sandbox por Containers]]
 - [[Isolamento e Contenção]]
 - [[Sandbox vs VM vs Container vs Jail vs chroot]]
+- [[Cgroups - Docker]] — mesmo assunto, visão de Docker
+- [[Cgroups - SO]] — mesmo assunto, visão de Sistemas Operacionais

@@ -1,4 +1,5 @@
 ---
+titulo: "Data races"
 tags: [rust, concorrencia, seguranca]
 aliases: ["condição de corrida", "race condition"]
 tipo: conceito

@@ -5,7 +5,13 @@ tags:
   - defesa
   - agentes
   - ferramentas
+tipo: conceito
 nivel: "avancado"
+relacionados:
+  - "[[Defesa em Camadas]]"
+  - "[[Validação de Entradas e Saídas]]"
+  - "[[Monitoramento e Resposta]]"
+  - "[[Laboratório 03 - Prompt Injection]]"
 ---
 
 # Segurança de Agentes

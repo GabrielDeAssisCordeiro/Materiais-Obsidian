@@ -1,4 +1,5 @@
 ---
+titulo: "Rayon"
 tags: [rust, concorrencia, crates]
 aliases: ["rayon", "par_iter", "paralelismo de dados"]
 tipo: ferramenta

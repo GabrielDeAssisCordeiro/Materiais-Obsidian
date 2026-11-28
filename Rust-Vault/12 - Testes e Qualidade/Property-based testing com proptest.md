@@ -1,4 +1,5 @@
 ---
+titulo: "Property-based testing com proptest"
 tags: [rust, testes, crates]
 aliases: ["proptest", "property-based testing", "quickcheck", "shrinking"]
 tipo: ferramenta

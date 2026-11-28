@@ -1,4 +1,5 @@
 ---
+titulo: "Regras do borrow checker"
 tags: [rust, ownership, borrow-checker]
 aliases: ["borrow checker", "aliasing XOR mutabilidade"]
 tipo: conceito

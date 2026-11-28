@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Properties view"
 tags: [plugins-core, core]
 aliases: [Painel de properties]
 tipo: plugin-core

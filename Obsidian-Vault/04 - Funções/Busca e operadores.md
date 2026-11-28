@@ -1,10 +1,11 @@
 ---
+titulo: "Busca e operadores"
 tags: [funcoes, busca]
 aliases: [Search, Pesquisa, Operadores de busca]
 tipo: funcao
 nivel: intermediario
 criado: 2026-10-23
-relacionados: ["[[Core - Busca]]", "[[Cheat sheet Busca]]", "[[Tags]]"]
+relacionados: ["[[Core - Busca]]", "[[Cheat Sheet - Busca]]", "[[Tags]]"]
 ---
 
 # Busca e operadores
@@ -43,7 +44,7 @@ Abra com `Ctrl/Cmd + Shift + F` ([[Core - Busca]]).
 > Confirme detalhes de `query` embutido e operadores novos na versão atual.
 
 ## Veja também
-- [[Cheat sheet Busca]]
+- [[Cheat Sheet - Busca]]
 - [[Consultas Dataview]]
 - [[Omnisearch]]
 

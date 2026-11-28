@@ -1,4 +1,5 @@
 ---
+titulo: "Ciência de dados com Rust"
 tags: [rust, areas, dados]
 aliases: ["polars", "ndarray", "dataframes", "machine learning", "candle", "burn"]
 tipo: conceito

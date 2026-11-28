@@ -1,4 +1,5 @@
 ---
+titulo: "DNS interno e descoberta de serviços"
 tags:
   - docker
   - redes

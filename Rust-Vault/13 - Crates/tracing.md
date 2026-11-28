@@ -1,4 +1,5 @@
 ---
+titulo: "tracing"
 tags: [rust, crates]
 aliases: ["tracing", "tracing-subscriber", "instrument"]
 tipo: ferramenta

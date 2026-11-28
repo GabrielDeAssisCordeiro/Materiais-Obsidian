@@ -1,4 +1,5 @@
 ---
+titulo: "Shadowing"
 tags: [rust, basico, variaveis]
 aliases: ["Sombreamento", "redeclaração"]
 tipo: conceito

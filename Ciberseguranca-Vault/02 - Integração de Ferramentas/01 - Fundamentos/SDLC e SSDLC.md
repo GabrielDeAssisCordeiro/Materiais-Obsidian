@@ -98,5 +98,3 @@ def gate_aprovado(etapa: str, resultados: dict) -> bool:
 - [[OWASP ASVS]]
 - [[Ferramentas de Teste de Aplicação - SAST DAST IAST SCA]]
 - [[MOC - Fundamentos - Integração]]
-
-#seguranca/fundamentos/sdlc #seguranca/devsecops

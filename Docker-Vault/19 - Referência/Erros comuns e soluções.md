@@ -1,4 +1,5 @@
 ---
+titulo: "Erros comuns e soluções"
 tags:
   - docker
   - referencia
@@ -14,7 +15,7 @@ relacionados:
   - "[[Fluxo de diagnóstico de problemas]]"
   - "[[Containers em loop de reinício]]"
   - "[[Depuração de rede]]"
-  - "[[Cheat sheet de limpeza Docker]]"
+  - "[[Cheat Sheet - limpeza Docker]]"
   - "[[Pós-instalação no Linux]]"
 ---
 
@@ -108,6 +109,6 @@ Provoque três erros desta tabela de propósito (porta ocupada, nome duplicado, 
 - [[Fluxo de diagnóstico de problemas]]
 - [[Containers em loop de reinício]]
 - [[Depuração de rede]]
-- [[Cheat sheet de limpeza Docker]]
+- [[Cheat Sheet - limpeza Docker]]
 - [[Pós-instalação no Linux]]
 - [[MOC - Referência - Docker]]

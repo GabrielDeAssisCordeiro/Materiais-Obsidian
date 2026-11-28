@@ -1,6 +1,7 @@
 ---
 titulo: "Entrada e Saída"
 tags: [python, basico, formatacao]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "01 - Fundamentos"
@@ -189,7 +190,7 @@ print(sys.argv)          # lista com o nome do script e os argumentos
 python ola_args.py Ada 28
 # ['ola_args.py', 'Ada', '28']
 ```
-Para algo mais sofisticado há o módulo `argparse` (usado no [[09 - Projetos Práticos/Projeto 01 - Calculadora CLI|Projeto 01]]).
+Para algo mais sofisticado há o módulo `argparse` (usado no [[09 - Projetos/Projeto 01 - Calculadora CLI|Projeto 01]]).
 
 ---
 
@@ -245,5 +246,3 @@ print(f"  {kelvin:.2f} K")
 ---
 
 ⬅️ [[01 - Fundamentos/04 - Operadores|Operadores]] | ➡️ [[01 - Fundamentos/06 - Comentários e Boas Práticas|Comentários e Boas Práticas]]
-
-#python #basico #input #print #fstrings #formatacao

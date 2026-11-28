@@ -1,6 +1,7 @@
 ---
 titulo: "Loops: for e while"
 tags: [python, basico, controle-de-fluxo]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "02 - Controle de Fluxo e Estruturas de Dados"
@@ -431,5 +432,3 @@ for lote in batched(range(10), 4):
 ---
 
 ⬅️ [[02 - Controle de Fluxo e Estruturas de Dados/01 - if elif else e match case|if/elif/else e match/case]] | ➡️ [[02 - Controle de Fluxo e Estruturas de Dados/03 - Listas|Listas]]
-
-#python #basico #loops #for #while #range #enumerate #zip

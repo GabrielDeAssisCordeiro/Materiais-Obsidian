@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Links de saída"
 tags: [plugins-core, core]
 aliases: []
 tipo: plugin-core

@@ -1,4 +1,5 @@
 ---
+titulo: "Structs"
 tags: [rust, structs, tipos]
 aliases: ["struct", "registro", "struct com campos nomeados"]
 tipo: conceito

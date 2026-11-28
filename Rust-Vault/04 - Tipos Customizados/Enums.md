@@ -1,4 +1,5 @@
 ---
+titulo: "Enums"
 tags: [rust, enums, tipos]
 aliases: ["enum", "variantes", "tipos soma", "ADT"]
 tipo: conceito

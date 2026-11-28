@@ -1,6 +1,7 @@
 ---
 titulo: "Context Managers Avançados"
 tags: [python, intermediario, context-managers, contextlib, with]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-09
 modulo: "07 - Programação Funcional e Intermediário"
@@ -280,7 +281,7 @@ def transacao(conn):
         raise
 ```
 
-(`sqlite3.Connection` já funciona assim como context manager: commit/rollback, **mas não fecha** a conexão! Veja [[09 - Projetos Práticos/Projeto 07 - Login com SQLite|Projeto 07]].)
+(`sqlite3.Connection` já funciona assim como context manager: commit/rollback, **mas não fecha** a conexão! Veja [[09 - Projetos/Projeto 07 - Login com SQLite|Projeto 07]].)
 
 ### Mudar configuração temporariamente
 
@@ -522,5 +523,3 @@ with (
 ---
 
 ⬅️ [[07 - Programação Funcional e Intermediário/04 - Generators e Iterators|Generators e Iterators]] | ➡️ [[07 - Programação Funcional e Intermediário/06 - Type Hints e typing|Type Hints e `typing`]]
-
-#python #intermediario #context-managers #contextlib #with #exitstack

@@ -1,6 +1,7 @@
 ---
 titulo: "Tipos de Dados Primitivos"
 tags: [python, basico, tipos]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "01 - Fundamentos"
@@ -337,5 +338,3 @@ Quando você "altera" um imutável, na verdade cria **outro objeto** e redirecio
 ---
 
 ⬅️ [[01 - Fundamentos/02 - Sintaxe Básica e Variáveis|Sintaxe Básica e Variáveis]] | ➡️ [[01 - Fundamentos/04 - Operadores|Operadores]]
-
-#python #basico #tipos #int #float #str #bool #fstrings

@@ -1,4 +1,5 @@
 ---
+titulo: "API de plugins"
 tags: [avancado, plugin, integracao]
 aliases: [Plugin API, Criar plugin, Desenvolvimento de plugins]
 tipo: guia

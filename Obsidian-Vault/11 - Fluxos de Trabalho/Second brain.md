@@ -1,4 +1,5 @@
 ---
+titulo: "Second brain"
 tags: [fluxos, metodo]
 aliases: [Segundo cérebro, PKM, Building a Second Brain]
 tipo: metodo

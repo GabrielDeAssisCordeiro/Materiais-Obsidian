@@ -1,4 +1,5 @@
 ---
+titulo: "Sobrecarga de operadores"
 tags: [rust, traits, operadores]
 aliases: ["Add", "Mul", "Neg", "Index", "std::ops"]
 tipo: conceito

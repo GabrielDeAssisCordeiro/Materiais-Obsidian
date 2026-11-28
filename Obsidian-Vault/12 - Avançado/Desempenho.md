@@ -1,4 +1,5 @@
 ---
+titulo: "Desempenho"
 tags: [avancado, manutencao]
 aliases: [Lentidão]
 tipo: guia

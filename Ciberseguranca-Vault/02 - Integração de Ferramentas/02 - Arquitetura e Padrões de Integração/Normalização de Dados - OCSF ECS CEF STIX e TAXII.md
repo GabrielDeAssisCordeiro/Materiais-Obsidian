@@ -12,7 +12,7 @@ criado: 2026-10-26
 relacionados:
   - "[[Padrão Adapter e Connector]]"
   - "[[Ferramentas de Detecção e Resposta - EDR SIEM SOAR]]"
-  - "[[MITRE ATT&CK - Integração]]"
+  - "[[MITRE ATT&CK]]"
 ---
 
 # Normalização de Dados - OCSF ECS CEF STIX e TAXII
@@ -103,8 +103,6 @@ print(para_ecs({"src": "10.0.0.5", "usr": "ana", "x": 1}))
 
 - [[Padrão Adapter e Connector]]
 - [[Ferramentas de Detecção e Resposta - EDR SIEM SOAR]]
-- [[MITRE ATT&CK - Integração]]
+- [[MITRE ATT&CK]]
 - [[Padrões de Integração - Point-to-Point Hub-and-Spoke e Event-Driven]]
 - [[MOC - Arquitetura e Padrões de Integração]]
-
-#seguranca/integracao/normalizacao #seguranca/integracao/ocsf #seguranca/integracao/stix

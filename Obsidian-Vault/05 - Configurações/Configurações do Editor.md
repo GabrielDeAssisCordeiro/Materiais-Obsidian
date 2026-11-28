@@ -1,4 +1,5 @@
 ---
+titulo: "Configurações do Editor"
 tags: [configuracoes, editor]
 aliases: [Settings Editor, Opções do editor]
 tipo: referencia

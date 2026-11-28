@@ -11,7 +11,7 @@ nivel: avancado
 criado: 2026-10-26
 relacionados:
   - "[[IaC Scanning - Checkov e tfsec]]"
-  - "[[Security Gates e Shift-Left]]"
+  - "[[Shift Left]]"
   - "[[Assinatura de Artefatos - Sigstore e cosign]]"
 ---
 
@@ -116,9 +116,7 @@ conftest test deployment.yaml --policy politicas/
 ## Veja também
 
 - [[IaC Scanning - Checkov e tfsec]]
-- [[Security Gates e Shift-Left]]
+- [[Shift Left]]
 - [[Assinatura de Artefatos - Sigstore e cosign]]
 - [[SLSA]]
 - [[MOC - DevSecOps e CI-CD]]
-
-#seguranca/devsecops/opa #seguranca/devsecops/policy-as-code

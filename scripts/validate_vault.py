@@ -19,6 +19,8 @@ NO_FRONTMATTER = {"README.md"}
 OLD_KEYS = {"título", "nível", "title", "level", "data", "status"}
 NIVEIS = {"iniciante", "intermediario", "avancado", "todos"}
 ALLOWED_SINGLE_TAGS = {"glossario"}
+SINONIMOS_TIPO = {"lab": "laboratorio", "comparativo": "comparacao", "cheat-sheet": "cheatsheet", "exercicios": "exercicio", "flashcards": "revisao"}
+PADRAO_00 = {"Home - ": "moc", "Índice - ": "indice", "Trilha de aprendizado - ": "trilha"}
 FM = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n", re.S)
 WIKILINK = re.compile(r"\[\[([^\]|#]+)(#[^\]|]*)?(\|[^\]]*)?\]\]")
 FENCE = re.compile(r"^\s*(`{3,}|~{3,})")
@@ -99,8 +101,28 @@ for r, (y, body) in notes.items():
         err(f"{r}: nivel inválido '{y['nivel']}'")
     for t in y.get("tags") or []:
         tags_count[str(t)] += 1
+    if "titulo" not in y:
+        err(f"{r}: falta a propriedade 'titulo'")
+    if not in_templates:
+        for k in ("tipo", "nivel", "tags"):
+            if y.get(k) in (None, "", []):
+                err(f"{r}: falta a propriedade '{k}'")
+    if str(y.get("tipo")) in SINONIMOS_TIPO:
+        err(f"{r}: tipo '{y['tipo']}' é sinônimo de '{SINONIMOS_TIPO[str(y['tipo'])]}'")
+    if re.search(r"\u2014|\(uso dual", os.path.basename(r)[:-3]):
+        err(f"{r}: nome contém '—' ou '(uso dual'; use ' - ' como separador")
+
+    base = os.path.basename(r)[:-3]
+    for pref, tp in PADRAO_00.items():
+        if base.startswith(pref) and "/00 - Início/" in r and str(y.get("tipo")) != tp:
+            err(f"{r}: nota '{pref}...' deve ter tipo '{tp}'")
     if in_templates:
         continue
+    for line in strip_code(body).split("\n"):
+        s = line.strip()
+        if s.startswith("#") and not s.startswith("# ") and re.fullmatch(r"#[A-Za-z][\w/-]*(\s+#[A-Za-z][\w/-]*)*", s) and "#flashcards" not in s:
+            err(f"{r}: linha de tags inline (use a propriedade tags): {s[:50]}")
+            break
     hs = h1s(body)
     if len(hs) != 1:
         err(f"{r}: esperado 1 H1, encontrado {len(hs)}")

@@ -1,4 +1,5 @@
 ---
+titulo: "Fluxo de estudos acadêmicos"
 tags: [fluxos]
 aliases: [Estudos, Faculdade, Notas de aula]
 tipo: fluxo
@@ -24,7 +25,7 @@ Estudos/
 2. **Leitura:** nota de literatura por fonte ([[Fluxo de leitura]], [[Citations e Zotero Integration]]).
 3. **Conceitos:** nota atômica por ideia ([[Notas atômicas]]), com fórmulas em [[Matemática com LaTeX]].
 4. **Conexão:** MOC por disciplina ([[MOCs]]).
-5. **Revisão:** perguntas e respostas em callouts dobráveis ([[Callouts]]) e flashcards ([[Flashcards]]).
+5. **Revisão:** perguntas e respostas em callouts dobráveis ([[Callouts]]) e flashcards ([[Flashcards - Obsidian]]).
 6. **Provas e trabalhos:** consultas por `disciplina` com [[Bases]].
 
 > [!example] Template de aula

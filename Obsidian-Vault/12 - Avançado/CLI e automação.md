@@ -1,4 +1,5 @@
 ---
+titulo: "CLI e automação"
 tags: [avancado, automacao, cli]
 aliases: [Scripts, Automação]
 tipo: guia

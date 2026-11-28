@@ -1,4 +1,5 @@
 ---
+titulo: "Publicar no crates.io"
 tags: [rust, cargo, publicacao]
 aliases: ["cargo publish", "crates.io", "cargo yank"]
 tipo: procedimento

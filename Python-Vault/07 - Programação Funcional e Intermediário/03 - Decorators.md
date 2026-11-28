@@ -1,6 +1,7 @@
 ---
 titulo: "Decorators"
 tags: [python, intermediario, decorators, funcional, functools]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-08
 modulo: "07 - Programação Funcional e Intermediário"
@@ -610,5 +611,3 @@ def cronometro_async(func):
 ---
 
 ⬅️ [[07 - Programação Funcional e Intermediário/02 - Lambda map filter reduce|Lambda, map, filter, reduce]] | ➡️ [[07 - Programação Funcional e Intermediário/04 - Generators e Iterators|Generators e Iterators]]
-
-#python #intermediario #decorators #functools #wraps #closures #cache

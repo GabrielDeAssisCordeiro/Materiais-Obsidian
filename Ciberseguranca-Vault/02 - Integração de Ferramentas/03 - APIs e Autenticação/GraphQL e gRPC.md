@@ -107,5 +107,3 @@ message Resposta { bool ok = 1; }
 - [[mTLS]]
 - [[OWASP Top 10 - Integração]]
 - [[MOC - APIs e Autenticação]]
-
-#seguranca/api/graphql #seguranca/api/grpc

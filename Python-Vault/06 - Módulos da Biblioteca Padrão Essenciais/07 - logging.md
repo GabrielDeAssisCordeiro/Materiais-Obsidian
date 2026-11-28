@@ -1,6 +1,7 @@
 ---
 titulo: "logging"
 tags: [python, intermediario, stdlib, depuracao]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "06 - Módulos da Biblioteca Padrão Essenciais"
@@ -422,7 +423,6 @@ import sys
 
 logger = logging.getLogger("app")
 
-
 def configurar_logs():
     nivel = os.getenv("LOG_LEVEL", "INFO").upper()
     logging.config.dictConfig({
@@ -445,7 +445,6 @@ def configurar_logs():
         "loggers": {"app": {"level": "DEBUG", "handlers": ["console", "arquivo"]}},
     })
 
-
 def dividir(a, b):
     logger.debug("dividir(%s, %s)", a, b)
     try:
@@ -454,7 +453,6 @@ def dividir(a, b):
         logger.exception("Divisão por zero com a=%s", a)
         return None
 
-
 def main():
     configurar_logs()
     logger.info("Aplicação iniciada")
@@ -462,7 +460,6 @@ def main():
         resultado = dividir(a, b)
         logger.info("Resultado: %s", resultado)
     logger.info("Aplicação finalizada")
-
 
 if __name__ == "__main__":
     main()
@@ -543,5 +540,3 @@ LOG_LEVEL=DEBUG python app.py    # console também em DEBUG
 ---
 
 ⬅️ [[06 - Módulos da Biblioteca Padrão Essenciais/06 - concurrent futures e threading|concurrent.futures e threading]] | ➡️ [[06 - Módulos da Biblioteca Padrão Essenciais/08 - Exercícios da Biblioteca Padrão|Exercícios do Módulo 06]]
-
-#python #intermediario #stdlib #logging #depuracao #observabilidade

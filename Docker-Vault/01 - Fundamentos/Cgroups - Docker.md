@@ -1,4 +1,5 @@
 ---
+titulo: "Cgroups - Docker"
 tags:
   - docker
   - fundamentos
@@ -76,3 +77,5 @@ Execute um container com `--memory 64m` rodando `sleep` e confirme o valor de `m
 - [[Union filesystems e OverlayFS]]
 - [[Comando docker run]]
 - [[MOC - Fundamentos - Docker]]
+- [[Cgroups]] — mesmo assunto, visão de Sandbox
+- [[Cgroups - SO]] — mesmo assunto, visão de Sistemas Operacionais

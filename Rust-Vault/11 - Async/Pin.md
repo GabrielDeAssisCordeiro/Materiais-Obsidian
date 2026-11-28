@@ -1,4 +1,5 @@
 ---
+titulo: "Pin"
 tags: [rust, async]
 aliases: ["Pin", "Unpin", "pin!", "Box::pin", "autorreferência"]
 tipo: conceito

@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Traits e Genéricos"
 tags: [moc]
 aliases: ["Traits e Genéricos"]
 tipo: moc

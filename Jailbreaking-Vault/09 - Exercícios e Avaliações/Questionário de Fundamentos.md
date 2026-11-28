@@ -3,7 +3,10 @@ titulo: "Questionário de Fundamentos"
 tags:
   - ai-security
   - avaliacao
+tipo: exercicio
 nivel: "intermediario"
+relacionados:
+  - "[[Desafios Práticos]]"
 ---
 
 # Questionário de Fundamentos

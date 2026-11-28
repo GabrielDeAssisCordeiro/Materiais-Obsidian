@@ -1,4 +1,5 @@
 ---
+titulo: "HashSet"
 tags: [rust, colecoes]
 aliases: ["HashSet<T>", "conjunto"]
 tipo: tipo-de-dado

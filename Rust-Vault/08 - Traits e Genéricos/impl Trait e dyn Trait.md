@@ -1,4 +1,5 @@
 ---
+titulo: "impl Trait e dyn Trait"
 tags: [rust, traits, trait-objects]
 aliases: ["impl Trait", "dyn Trait", "trait objects", "dispatch estático", "dispatch dinâmico"]
 tipo: conceito

@@ -1,4 +1,5 @@
 ---
+titulo: "Sandbox por Virtualização Completa"
 tags:
   - tipos
 aliases:

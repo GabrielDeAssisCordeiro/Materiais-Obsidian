@@ -96,5 +96,3 @@ def isolar_host(edr, host: str, motivo: str, aprovado_por: str | None = None):
 - [[Métricas - MTTD e MTTR]]
 - [[SOAR - Shuffle TheHive Cortex e n8n]]
 - [[MOC - Automação e Orquestração]]
-
-#seguranca/automacao/incident-response #seguranca/resposta-incidentes

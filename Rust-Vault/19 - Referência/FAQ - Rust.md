@@ -1,4 +1,5 @@
 ---
+titulo: "FAQ - Rust"
 tags: [rust, referencia]
 aliases: []
 tipo: referencia
@@ -10,7 +11,7 @@ relacionados: ["[[O que é Rust]]", "[[Glossário#Rust]]", "[[Erros comuns de in
 # FAQ - Rust
 
 > [!question] Rust é difícil?
-> A curva de aprendizado é mais íngreme no início por causa de ownership e borrowing. Depois do "clique", muita gente relata que passa a escrever código mais correto em outras linguagens também. Faça os [[Projeto 1 - Jogo de adivinhação|projetos]] em ordem.
+> A curva de aprendizado é mais íngreme no início por causa de ownership e borrowing. Depois do "clique", muita gente relata que passa a escrever código mais correto em outras linguagens também. Faça os [[Projeto 01 - Jogo de adivinhação|projetos]] em ordem.
 
 > [!question] Rust é mais rápido que C?
 > Está na mesma faixa: ambos compilam para código nativo via LLVM. A vantagem do Rust é entregar esse desempenho **com** segurança de memória. Veja [[Rust vs C, C++, Go, Python e Java]].

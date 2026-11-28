@@ -1,6 +1,7 @@
 ---
 titulo: "Exercícios do Módulo 08"
 tags: [python, avancado, exercicios]
+tipo: exercicio
 nivel: avancado
 criado: 2026-10-09
 modulo: "08 - Avançado"
@@ -265,10 +266,8 @@ Requisitos:
 
 ## 🚀 Próximo módulo
 
-➡️ [[09 - Projetos Práticos/Projeto 01 - Calculadora CLI|Módulo 09 – Projetos Práticos]]
+➡️ [[09 - Projetos/Projeto 01 - Calculadora CLI|Módulo 09 – Projetos Práticos]]
 
 ---
 
 ⬅️ [[08 - Avançado/08 - Design Patterns Avançados e Clean Code|Design Patterns Avançados e Clean Code]]
-
-#python #avancado #exercicios #asyncio #pytest #packaging

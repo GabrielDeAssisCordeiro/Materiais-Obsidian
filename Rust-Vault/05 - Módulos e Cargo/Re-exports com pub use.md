@@ -1,4 +1,5 @@
 ---
+titulo: "Re-exports com pub use"
 tags: [rust, modulos, api]
 aliases: ["pub use", "re-export", "facade"]
 tipo: conceito

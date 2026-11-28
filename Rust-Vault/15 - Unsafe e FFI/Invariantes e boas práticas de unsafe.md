@@ -1,4 +1,5 @@
 ---
+titulo: "Invariantes e boas práticas de unsafe"
 tags: [rust, unsafe, boas-praticas]
 aliases: ["SAFETY", "abstração segura", "invariantes", "forbid(unsafe_code)"]
 tipo: referencia

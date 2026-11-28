@@ -12,7 +12,7 @@ criado: 2026-10-26
 relacionados:
   - "[[Detecção como Código]]"
   - "[[Testes de Regras de Detecção]]"
-  - "[[MITRE ATT&CK - Integração]]"
+  - "[[MITRE ATT&CK]]"
 ---
 
 # Regras Sigma
@@ -112,8 +112,6 @@ sigma convert -t splunk -p splunk_windows regras/powershell_enc.yml
 
 - [[Detecção como Código]]
 - [[Testes de Regras de Detecção]]
-- [[MITRE ATT&CK - Integração]]
+- [[MITRE ATT&CK]]
 - [[YARA - Integração]]
 - [[MOC - Observabilidade e Detecção]]
-
-#seguranca/deteccao/sigma #seguranca/deteccao/regras

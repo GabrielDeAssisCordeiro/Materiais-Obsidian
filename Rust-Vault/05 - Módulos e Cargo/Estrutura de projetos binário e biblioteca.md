@@ -1,4 +1,5 @@
 ---
+titulo: "Estrutura de projetos binário e biblioteca"
 tags: [rust, modulos, cargo, projeto]
 aliases: ["lib.rs", "main.rs", "src/bin", "binário e lib"]
 tipo: procedimento

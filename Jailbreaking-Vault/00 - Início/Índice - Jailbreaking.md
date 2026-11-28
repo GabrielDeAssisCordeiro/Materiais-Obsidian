@@ -4,7 +4,11 @@ tags:
   - ai-security
   - jailbreak
   - indice
+tipo: indice
 nivel: "iniciante"
+relacionados:
+  - "[[Trilha de aprendizado - Jailbreaking]]"
+  - "[[O que é um LLM]]"
 ---
 
 # Índice - Jailbreaking
@@ -19,15 +23,15 @@ nivel: "iniciante"
 
 1. Leia o [[Trilha de aprendizado - Jailbreaking]] para escolher o ritmo.
 2. Siga as pastas na ordem numérica; cada nota lista pré-requisitos, conceitos relacionados e próximos passos.
-3. Faça os laboratórios em ambiente isolado e registre tudo com o [[Template de Laboratório]].
-4. Use o [[Template de Estudo]] para suas próprias anotações e o [[Template de Vulnerabilidade]] para relatar achados.
-5. Consulte o [[Glossário#Segurança de IA (jailbreaking e prompt injection)]] sempre que um termo novo aparecer.
+3. Faça os laboratórios em ambiente isolado e registre tudo com o [[Template - Laboratório]].
+4. Use o [[Template - Estudo]] para suas próprias anotações e o [[Template - Vulnerabilidade]] para relatar achados.
+5. Consulte o [[Glossário#Jailbreaking]] sempre que um termo novo aparecer.
 
 ## Mapa do curso
 
 ```mermaid
 flowchart LR
-    A[01 Fundamentos] --> B[02 Fundamentos de Jailbreak]
+    A[01 Fundamentos de LLMs] --> B[02 Fundamentos de Jailbreak]
     B --> C[03 Técnicas]
     B --> D[04 Prompt Injection]
     C --> E[05 Red Teaming]
@@ -44,7 +48,7 @@ flowchart LR
 
 Legenda de status: ✅ concluída · 🚧 em desenvolvimento · ⏳ pendente
 
-### 01 — Fundamentos
+### 01 — Fundamentos de LLMs
 
 | Nota | Status |
 |---|---|
@@ -58,7 +62,7 @@ Legenda de status: ✅ concluída · 🚧 em desenvolvimento · ⏳ pendente
 
 | Nota | Status |
 |---|---|
-| [[O que é AI Jailbreaking]] | ✅ |
+| [[O que é Jailbreaking de IA]] | ✅ |
 | [[Jailbreak vs Prompt Injection]] | ✅ |
 | [[Taxonomia de Ataques]] | ✅ |
 | [[Limitações dos Modelos]] | ✅ |
@@ -116,14 +120,14 @@ Legenda de status: ✅ concluída · 🚧 em desenvolvimento · ⏳ pendente
 
 Código de apoio do módulo (testado, só biblioteca padrão): `07 - Defesa e Mitigação/codigo/` com `contrato_saida.py`, `politica_ferramentas.py`, `alertas.py`, `gate_regressao.py` e `test_defesas.py` (31 testes; `python3 -I -m unittest` dentro da pasta).
 
-### 08 — Pesquisa e Referências
+### 08 — Referência
 
 | Nota | Status |
 |---|---|
 | [[OWASP para Aplicações de LLM]] | ✅ |
 | [[MITRE ATLAS]] | ✅ |
 | [[Artigos Científicos]] | ✅ |
-| [[Glossário#Segurança de IA (jailbreaking e prompt injection)]] | ✅ |
+| [[Glossário#Jailbreaking]] | ✅ |
 
 ### 09 — Exercícios e Avaliações
 
@@ -138,9 +142,9 @@ Código de apoio do módulo (testado, só biblioteca padrão): `07 - Defesa e Mi
 | Nota | Status |
 |---|---|
 | [[Trilha de aprendizado - Jailbreaking]] | ✅ |
-| [[Template de Estudo]] | ✅ |
-| [[Template de Laboratório]] | ✅ |
-| [[Template de Vulnerabilidade]] | ✅ |
+| [[Template - Estudo]] | ✅ |
+| [[Template - Laboratório]] | ✅ |
+| [[Template - Vulnerabilidade]] | ✅ |
 
 ## Acompanhamento pessoal
 

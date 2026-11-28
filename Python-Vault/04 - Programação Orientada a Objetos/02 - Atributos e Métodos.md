@@ -1,6 +1,7 @@
 ---
 titulo: "Atributos e Métodos"
 tags: [python, intermediario, poo]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "04 - Programação Orientada a Objetos"
@@ -344,7 +345,6 @@ class Produto:
     def __repr__(self):
         return f"Produto(id={self.id}, nome={self.nome!r}, preco={self.preco})"
 
-
 p1 = Produto("Café", 12.5)
 p2 = Produto.de_dict({"nome": "Pão", "preco": 1.5})
 
@@ -425,5 +425,3 @@ for p in (p1, p2):
 ---
 
 ⬅️ [[04 - Programação Orientada a Objetos/01 - Classes e Objetos|Classes e Objetos]] | ➡️ [[04 - Programação Orientada a Objetos/03 - Herança Polimorfismo e Encapsulamento|Herança, Polimorfismo e Encapsulamento]]
-
-#python #intermediario #poo #atributos #metodos #classmethod #staticmethod

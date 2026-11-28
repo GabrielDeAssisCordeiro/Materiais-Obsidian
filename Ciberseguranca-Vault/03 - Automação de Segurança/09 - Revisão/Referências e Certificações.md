@@ -9,7 +9,7 @@ tipo: revisao
 nivel: iniciante
 relacionados:
   - "[[MOC - Revisão - Automação]]"
-  - "[[Roteiro de Estudos de 8 Semanas]]"
+  - "[[Roteiro de Estudo - Automação]]"
   - "[[MOC - Automação de Segurança]]"
   - "[[Glossário#Cibersegurança]]"
 ---
@@ -26,9 +26,9 @@ Indicar fontes primárias para aprofundamento e certificações coerentes com a 
 Priorize **fontes primárias** (padrões, documentação oficial, publicações de órgãos de referência) sobre resumos de terceiros. Organize o estudo conectando cada fonte às notas do vault.
 
 ### Frameworks e padrões
-- **NIST Cybersecurity Framework 2.0** e publicações NIST SP 800 (por exemplo, SP 800-61 sobre resposta a incidentes): [[Framework NIST CSF]].
-- **MITRE ATT&CK** e o ATT&CK Navigator: [[Framework MITRE ATT&CK]].
-- **CIS Controls v8** e **CIS Benchmarks**: [[Framework CIS Controls]], [[Hardening com CIS Benchmarks]].
+- **NIST Cybersecurity Framework 2.0** e publicações NIST SP 800 (por exemplo, SP 800-61 sobre resposta a incidentes): [[NIST CSF]].
+- **MITRE ATT&CK** e o ATT&CK Navigator: [[MITRE ATT&CK]].
+- **CIS Controls v8** e **CIS Benchmarks**: [[CIS Controls]], [[Hardening com CIS Benchmarks]].
 - **OWASP**: Top 10, ASVS, SAMM e DevSecOps Guideline: [[SAST]], [[DAST]].
 - **FIRST**: CVSS e EPSS; **CISA**: catálogo KEV: [[Priorização com CVSS, EPSS e KEV]].
 - **OASIS**: especificações STIX e TAXII: [[STIX e TAXII]].
@@ -60,7 +60,7 @@ Escolha pelo objetivo: operações (CySA+, GIAC), engenharia (nuvem e DevSecOps)
 
 ## Exemplo prático
 > [!example] Plano de certificação em 6 meses
-> Meses 1 e 2: concluir este vault e o [[Roteiro de Estudos de 8 Semanas]]. Meses 3 a 5: estudar o conteúdo do exame escolhido, usando o vault como mapa e o [[Banco de Exercícios]] para prática. Mês 6: simulados e exame.
+> Meses 1 e 2: concluir este vault e o [[Roteiro de Estudo - Automação]]. Meses 3 a 5: estudar o conteúdo do exame escolhido, usando o vault como mapa e o [[Banco de Exercícios]] para prática. Mês 6: simulados e exame.
 
 ## Boas práticas
 - Prefira laboratórios práticos próprios a apenas leitura de resumos.

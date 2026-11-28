@@ -10,7 +10,7 @@ tipo: conceito
 nivel: avancado
 relacionados:
   - "[[MOC - SOC e Resposta a Incidentes]]"
-  - "[[Human in the Loop - Automação]]"
+  - "[[Human-in-the-Loop]]"
   - "[[Rollback]]"
   - "[[EDR e XDR]]"
 ---
@@ -101,4 +101,4 @@ class LimiteDeTaxa:
 > 5. O que é um kill switch?
 
 ## Links relacionados
-[[SOAR]], [[Playbook de Malware]], [[Playbook de Conta Comprometida]], [[Lab - Bloqueio Automatizado]], [[Governança da Automação]].
+[[SOAR]], [[Playbook de Malware]], [[Playbook de Conta Comprometida]], [[Laboratório 06 - Bloqueio Automatizado]], [[Governança da Automação]].

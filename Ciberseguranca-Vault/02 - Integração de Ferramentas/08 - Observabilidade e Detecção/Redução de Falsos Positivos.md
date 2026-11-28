@@ -107,5 +107,3 @@ def deve_alertar(alerta: dict) -> bool:
 - [[Testes de Regras de Detecção]]
 - [[Detecção como Código]]
 - [[MOC - Observabilidade e Detecção]]
-
-#seguranca/deteccao/falsos-positivos #seguranca/operacoes/tuning

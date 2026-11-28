@@ -1,4 +1,5 @@
 ---
+titulo: "Atalhos de teclado"
 tags: [referencia, atalhos]
 aliases: [Keyboard shortcuts, Atalhos Windows Mac]
 tipo: referencia

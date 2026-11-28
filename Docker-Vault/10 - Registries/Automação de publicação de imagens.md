@@ -1,4 +1,5 @@
 ---
+titulo: "Automação de publicação de imagens"
 tags:
   - docker
   - registries

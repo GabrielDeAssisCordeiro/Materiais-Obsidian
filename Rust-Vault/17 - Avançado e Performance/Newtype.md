@@ -1,4 +1,5 @@
 ---
+titulo: "Newtype"
 tags: [rust, avancado, padroes, tipos]
 aliases: ["newtype pattern", "wrapper", "tipos fortes"]
 tipo: padrao

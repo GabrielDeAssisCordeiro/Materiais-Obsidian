@@ -26,7 +26,7 @@ Automações de segurança operam com privilégios altos e agem em escala. Sem g
 **Elementos centrais:**
 
 1. **Inventário de automações:** catálogo com dono, finalidade, sistemas acessados, privilégios, nível de risco e data da última revisão. Funciona como o [[Inventário de Ativos]], mas para fluxos.
-2. **Classificação de risco das ações:** escada de impacto ([[Contenção Automatizada]]) que define o nível de aprovação exigido ([[Human in the Loop - Automação]]).
+2. **Classificação de risco das ações:** escada de impacto ([[Contenção Automatizada]]) que define o nível de aprovação exigido ([[Human-in-the-Loop]]).
 3. **Papéis e responsabilidades (RACI):** dono do processo, desenvolvedor, revisor, aprovador e operador ([[Segregação de Funções]]).
 4. **Gestão de mudanças:** alterações em playbooks passam por revisão, teste e aprovação, como código ([[Ciclo de Vida da Automação]]).
 5. **Privilégio mínimo e gestão de segredos** ([[Gestão de Segredos]]).
@@ -69,7 +69,7 @@ kill_switch: flag_pausa_global
 - Revise acessos e utilidade a cada trimestre.
 - Teste periodicamente o kill switch e a operação manual de contingência.
 - Documente exceções com validade.
-- Integre a governança ao [[Framework NIST CSF]] (função Govern) e à [[Auditoria Contínua]].
+- Integre a governança ao [[NIST CSF]] (função Govern) e à [[Auditoria Contínua]].
 
 ## Erros comuns
 - Governança "de papel", sem inventário real.

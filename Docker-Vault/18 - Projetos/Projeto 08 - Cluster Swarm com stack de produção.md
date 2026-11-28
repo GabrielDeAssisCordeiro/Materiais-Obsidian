@@ -1,4 +1,5 @@
 ---
+titulo: "Projeto 08 - Cluster Swarm com stack de produção"
 tags:
   - docker
   - projetos

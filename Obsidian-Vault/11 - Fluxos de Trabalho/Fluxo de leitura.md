@@ -1,4 +1,5 @@
 ---
+titulo: "Fluxo de leitura"
 tags: [fluxos]
 aliases: [Leitura, Notas de literatura, Livros]
 tipo: fluxo

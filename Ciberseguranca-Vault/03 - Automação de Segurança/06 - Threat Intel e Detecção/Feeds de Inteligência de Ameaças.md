@@ -28,7 +28,7 @@ Um **feed** é uma fonte contínua de informação sobre ameaças. Há quatro n�
 |---|---|---|
 | Estratégico | Tendências, motivações, setores alvo | Gestão e investimento |
 | Operacional | Campanhas e atores em andamento | Planejamento de defesa |
-| Tático | TTPs ([[Framework MITRE ATT&CK]]) | Engenharia de detecção |
+| Tático | TTPs ([[MITRE ATT&CK]]) | Engenharia de detecção |
 | Técnico | IOCs: IPs, domínios, hashes | Bloqueio e correlação |
 
 **Tipos de fonte:** comerciais, comunitárias e abertas (como listas de reputação e plataformas colaborativas), governamentais e setoriais (ISACs, CERTs, como o CTIR Gov e o CERT.br), e internas (seus próprios incidentes, a mais relevante de todas).

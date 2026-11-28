@@ -1,4 +1,5 @@
 ---
+titulo: "Admonition"
 tags: [plugins-comunidade, plugin]
 aliases: [Admonition plugin, Callouts personalizados]
 tipo: plugin

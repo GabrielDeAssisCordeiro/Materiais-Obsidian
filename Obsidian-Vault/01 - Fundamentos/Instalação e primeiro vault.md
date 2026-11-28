@@ -1,4 +1,5 @@
 ---
+titulo: "Instalação e primeiro vault"
 tags: [fundamentos, instalacao, tutorial]
 aliases: [Instalar Obsidian, Primeiro cofre]
 tipo: tutorial

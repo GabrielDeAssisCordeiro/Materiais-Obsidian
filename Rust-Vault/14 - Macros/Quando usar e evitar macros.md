@@ -1,4 +1,5 @@
 ---
+titulo: "Quando usar e evitar macros"
 tags: [rust, macros, boas-praticas]
 aliases: ["macros: quando usar", "alternativas a macros"]
 tipo: comparacao

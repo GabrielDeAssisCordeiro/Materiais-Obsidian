@@ -1,4 +1,5 @@
 ---
+titulo: "Box dyn Error"
 tags: [rust, erros, trait-objects]
 aliases: ["Box<dyn Error>", "erro dinâmico", "downcast"]
 tipo: conceito

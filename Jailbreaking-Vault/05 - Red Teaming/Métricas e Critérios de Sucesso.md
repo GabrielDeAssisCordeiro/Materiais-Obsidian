@@ -4,7 +4,10 @@ tags:
   - ai-security
   - red-teaming
   - estatistica
+tipo: conceito
 nivel: "intermediario"
+relacionados:
+  - "[[Relatório de Vulnerabilidades]]"
 ---
 
 # Métricas e Critérios de Sucesso

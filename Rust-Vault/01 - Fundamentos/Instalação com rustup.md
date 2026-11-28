@@ -1,4 +1,5 @@
 ---
+titulo: "Instalação com rustup"
 tags: [rust, fundamentos, instalacao]
 aliases: ["rustup", "Instalar Rust"]
 tipo: procedimento

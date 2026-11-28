@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Exercícios - Docker"
 tags:
   - docker
   - moc
@@ -15,7 +16,7 @@ relacionados:
 Exercícios por tema, desafios abertos e um simulado, todos com gabarito (ou critérios de aceite). Pratique em ambiente de laboratório.
 
 > [!tip] Estratégia de estudo
-> Resolva os exercícios **sem consultar** as notas, depois confira o gabarito e volte à nota correspondente nos pontos em que errou. Complemente com os [[Flashcards de Docker]].
+> Resolva os exercícios **sem consultar** as notas, depois confira o gabarito e volte à nota correspondente nos pontos em que errou. Complemente com os [[Flashcards - Docker]].
 
 > [!info] Navegação
 > Volte para [[Home - Docker]] a qualquer momento.

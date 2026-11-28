@@ -1,4 +1,5 @@
 ---
+titulo: "Combinadores de Option e Result"
 tags: [rust, option, result, erros]
 aliases: ["unwrap_or", "ok_or", "combinadores"]
 tipo: referencia

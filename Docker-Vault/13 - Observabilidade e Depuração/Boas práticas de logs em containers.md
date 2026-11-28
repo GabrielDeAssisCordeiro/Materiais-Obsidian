@@ -1,4 +1,5 @@
 ---
+titulo: "Boas práticas de logs em containers"
 tags:
   - docker
   - observabilidade

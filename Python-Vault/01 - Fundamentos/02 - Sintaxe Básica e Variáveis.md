@@ -1,6 +1,7 @@
 ---
 titulo: "Sintaxe Básica e Variáveis"
 tags: [python, basico, sintaxe]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "01 - Fundamentos"
@@ -262,5 +263,3 @@ Detalhes em [[07 - Programação Funcional e Intermediário/06 - Type Hints e ty
 ---
 
 ⬅️ [[01 - Fundamentos/01 - Instalação e Ambiente|Instalação e Ambiente]] | ➡️ [[01 - Fundamentos/03 - Tipos de Dados Primitivos|Tipos de Dados Primitivos]]
-
-#python #basico #sintaxe #variaveis #indentacao #pep8

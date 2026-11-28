@@ -1,4 +1,5 @@
 ---
+titulo: "Core - Outline"
 tags: [plugins-core, core]
 aliases: []
 tipo: plugin-core

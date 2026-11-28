@@ -1,4 +1,5 @@
 ---
+titulo: "sqlx e diesel"
 tags: [rust, crates, banco-de-dados]
 aliases: ["sqlx", "diesel", "ORM", "banco de dados"]
 tipo: ferramenta

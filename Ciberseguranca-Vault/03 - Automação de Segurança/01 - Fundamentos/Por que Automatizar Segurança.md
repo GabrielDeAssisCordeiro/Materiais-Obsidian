@@ -48,7 +48,7 @@ flowchart LR
 - Comece por tarefas de alto volume e baixo risco, como enriquecimento de IOCs ([[Enriquecimento de IOCs]]).
 - Meça o antes e o depois com métricas objetivas.
 - Documente cada automação como código versionado ([[Infrastructure as Code]]).
-- Mantenha humanos no circuito para decisões de alto impacto ([[Human in the Loop - Automação]]).
+- Mantenha humanos no circuito para decisões de alto impacto ([[Human-in-the-Loop]]).
 
 ## Erros comuns
 - Automatizar um processo mal definido: o erro apenas acontece mais rápido.

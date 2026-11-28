@@ -1,6 +1,7 @@
 ---
 titulo: "Design Patterns Básicos em Python"
 tags: [python, intermediario, poo, design-patterns]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "04 - Programação Orientada a Objetos"
@@ -368,7 +369,6 @@ class Evento:
         for ouvinte in list(self._ouvintes):
             ouvinte(*args, **kwargs)
 
-
 class Termostato:
     def __init__(self):
         self.temperatura_mudou = Evento()
@@ -382,7 +382,6 @@ class Termostato:
     def temperatura(self, valor):
         self._temp = valor
         self.temperatura_mudou.emitir(valor)
-
 
 def alerta(t):
     if t > 30:
@@ -433,7 +432,6 @@ class Editor:
         if self._historico:
             self._historico.pop().desfazer(self)
 
-
 class Inserir:
     def __init__(self, trecho):
         self.trecho = trecho
@@ -441,7 +439,6 @@ class Inserir:
         editor.texto += self.trecho
     def desfazer(self, editor):
         editor.texto = editor.texto[: -len(self.trecho)]
-
 
 ed = Editor()
 ed.executar(Inserir("Olá"))
@@ -602,5 +599,3 @@ Subclasses preenchem só os passos que variam ([[04 - Programação Orientada a 
 ---
 
 ⬅️ [[04 - Programação Orientada a Objetos/05 - Dataclasses e Slots|Dataclasses e Slots]] | ➡️ [[04 - Programação Orientada a Objetos/07 - Exercícios de POO|Exercícios de POO]]
-
-#python #intermediario #poo #design-patterns #padroes-de-projeto #singleton #factory #strategy #observer

@@ -4,7 +4,10 @@ tags:
   - ai-security
   - jailbreak
   - tecnica
+tipo: conceito
 nivel: "avancado"
+relacionados:
+  - "[[Ataques Adaptativos e Transferência]]"
 ---
 
 # Jailbreak Multimodal

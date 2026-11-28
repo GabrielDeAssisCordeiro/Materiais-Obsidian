@@ -1,4 +1,5 @@
 ---
+titulo: "Overflow aritmético"
 tags: [rust, basico, tipos]
 aliases: ["overflow", "wrapping", "checked", "saturating"]
 tipo: conceito

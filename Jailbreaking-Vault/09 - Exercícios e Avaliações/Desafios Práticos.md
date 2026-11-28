@@ -3,7 +3,10 @@ titulo: "Desafios Práticos"
 tags:
   - ai-security
   - avaliacao
+tipo: exercicio
 nivel: "intermediario"
+relacionados:
+  - "[[Projeto Final]]"
 ---
 
 # Desafios Práticos

@@ -1,4 +1,5 @@
 ---
+titulo: "deploy.resources e limites"
 tags:
   - docker
   - compose

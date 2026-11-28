@@ -102,5 +102,3 @@ async def receber(req: Request):
 - [[Rate Limiting]]
 - [[Idempotência]]
 - [[MOC - Arquitetura e Padrões de Integração]]
-
-#seguranca/integracao/webhook #seguranca/integracao/polling

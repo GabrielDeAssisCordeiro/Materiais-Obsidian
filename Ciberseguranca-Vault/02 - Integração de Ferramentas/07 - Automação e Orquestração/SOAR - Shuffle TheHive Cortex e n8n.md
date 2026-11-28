@@ -109,5 +109,3 @@ curl -X POST "https://orquestrador.local/webhook/alerta-siem" -H "Content-Type: 
 - [[Enriquecimento de Alertas e Escalonamento]]
 - [[Integração com Threat Intelligence - MISP OpenCTI e VirusTotal]]
 - [[MOC - Automação e Orquestração]]
-
-#seguranca/automacao/soar #seguranca/automacao/shuffle #seguranca/automacao/thehive

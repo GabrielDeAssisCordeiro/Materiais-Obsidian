@@ -1,4 +1,5 @@
 ---
+titulo: "Rc"
 tags: [rust, memoria, ponteiros, rc]
 aliases: ["Rc<T>", "ownership compartilhado"]
 tipo: tipo-de-dado

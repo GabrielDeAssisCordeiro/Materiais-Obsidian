@@ -1,10 +1,11 @@
 ---
+titulo: "Comparativos rápidos"
 tags:
   - docker
   - referencia
   - comparativo
 aliases: []
-tipo: comparativo
+tipo: comparacao
 nivel: iniciante
 criado: 2026-10-24
 relacionados:

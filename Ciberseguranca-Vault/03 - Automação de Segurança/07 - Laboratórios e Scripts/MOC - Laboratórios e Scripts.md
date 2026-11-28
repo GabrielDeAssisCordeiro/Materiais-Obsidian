@@ -20,12 +20,12 @@ Mapa de conteúdo da pasta `07_Laboratorios_e_Scripts`. Retorne à [[MOC - Autom
 
 ## Notas
 
-- [[Lab - Parsing de Logs]]
-- [[Lab - Enriquecimento de IOCs]]
-- [[Lab - Verificação de Hardening]]
-- [[Lab - Rotação de Credenciais]]
-- [[Lab - Relatórios Automáticos]]
-- [[Lab - Bloqueio Automatizado]]
+- [[Laboratório 01 - Parsing de Logs]]
+- [[Laboratório 02 - Enriquecimento de IOCs]]
+- [[Laboratório 03 - Verificação de Hardening]]
+- [[Laboratório 04 - Rotação de Credenciais]]
+- [[Laboratório 05 - Relatórios Automáticos]]
+- [[Laboratório 06 - Bloqueio Automatizado]]
 - [[Laboratório Guiado]]
 
 > [!warning] Somente código defensivo

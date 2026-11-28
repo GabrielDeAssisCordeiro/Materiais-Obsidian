@@ -9,9 +9,9 @@ tipo: laboratorio
 nivel: intermediario
 relacionados:
   - "[[MOC - Laboratórios e Scripts]]"
-  - "[[Lab - Parsing de Logs]]"
-  - "[[Lab - Enriquecimento de IOCs]]"
-  - "[[Lab - Bloqueio Automatizado]]"
+  - "[[Laboratório 01 - Parsing de Logs]]"
+  - "[[Laboratório 02 - Enriquecimento de IOCs]]"
+  - "[[Laboratório 06 - Bloqueio Automatizado]]"
 ---
 
 # Laboratório Guiado
@@ -40,7 +40,7 @@ Cada etapa recebe a saída da anterior por arquivo, o que facilita inspecionar, 
 
 ## Exemplo prático (passo a passo)
 
-**Passo 1 — Preparar a pasta.** Crie `lab/` e salve nela os scripts: `parse_logs.py` ([[Lab - Parsing de Logs]]), `enriquecer_iocs.py` ([[Lab - Enriquecimento de IOCs]]), `bloquear.py` ([[Lab - Bloqueio Automatizado]]) e `relatorio.py` ([[Lab - Relatórios Automáticos]]).
+**Passo 1 — Preparar a pasta.** Crie `lab/` e salve nela os scripts: `parse_logs.py` ([[Laboratório 01 - Parsing de Logs]]), `enriquecer_iocs.py` ([[Laboratório 02 - Enriquecimento de IOCs]]), `bloquear.py` ([[Laboratório 06 - Bloqueio Automatizado]]) e `relatorio.py` ([[Laboratório 05 - Relatórios Automáticos]]).
 
 **Passo 2 — Gerar o log sintético.**
 
@@ -86,7 +86,7 @@ Esperado: o primeiro IP como `malicioso` (14 tentativas) e o segundo como `suspe
 python3 bloquear.py enriquecidos.csv
 ```
 
-Esperado: uma única linha `[DRY-RUN] bloquearia 203.0.113.50`. O suspeito de menor confiança vai para revisão humana ([[Human in the Loop - Automação]]).
+Esperado: uma única linha `[DRY-RUN] bloquearia 203.0.113.50`. O suspeito de menor confiança vai para revisão humana ([[Human-in-the-Loop]]).
 
 **Passo 6 — Gerar o relatório.**
 
@@ -119,4 +119,4 @@ Abra `relatorio.md` e confira resumo e detalhe.
 > 4. Que métricas você mediria ([[Métricas - MTTD, MTTR, Falso Positivo e ROI]])?
 
 ## Links relacionados
-[[Lab - Verificação de Hardening]], [[Lab - Rotação de Credenciais]], [[Contenção Automatizada]], [[Triagem Automática de Alertas]].
+[[Laboratório 03 - Verificação de Hardening]], [[Laboratório 04 - Rotação de Credenciais]], [[Contenção Automatizada]], [[Triagem Automática de Alertas]].

@@ -1,4 +1,5 @@
 ---
+titulo: "Caso Real - Spectre e Meltdown"
 tags:
   - estudos-de-caso
   - incidentes

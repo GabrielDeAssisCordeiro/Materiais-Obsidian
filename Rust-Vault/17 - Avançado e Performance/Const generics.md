@@ -1,4 +1,5 @@
 ---
+titulo: "Const generics"
 tags: [rust, avancado, genericos]
 aliases: ["const generics", "const N", "arrays genéricos", "const fn"]
 tipo: conceito

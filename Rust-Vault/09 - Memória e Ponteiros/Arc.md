@@ -1,4 +1,5 @@
 ---
+titulo: "Arc"
 tags: [rust, memoria, ponteiros, concorrencia]
 aliases: ["Arc<T>", "Rc atômico", "ownership compartilhado entre threads"]
 tipo: tipo-de-dado

@@ -1,6 +1,7 @@
 ---
 titulo: "re: Expressões Regulares"
 tags: [python, intermediario, stdlib]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-05
 modulo: "06 - Módulos da Biblioteca Padrão Essenciais"
@@ -417,5 +418,3 @@ print("Telefones:", telefones)
 ---
 
 ⬅️ [[06 - Módulos da Biblioteca Padrão Essenciais/03 - collections itertools e functools|collections, itertools e functools]] | ➡️ [[06 - Módulos da Biblioteca Padrão Essenciais/05 - json csv e pickle|json, csv e pickle]]
-
-#python #intermediario #stdlib #regex #re #expressoes-regulares #texto

@@ -1,4 +1,5 @@
 ---
+titulo: "Cache de camadas e ordem das instruções"
 tags:
   - docker
   - dockerfile

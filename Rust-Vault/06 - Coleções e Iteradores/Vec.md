@@ -1,4 +1,5 @@
 ---
+titulo: "Vec"
 tags: [rust, colecoes]
 aliases: ["Vec<T>", "vetor", "lista dinâmica"]
 tipo: tipo-de-dado

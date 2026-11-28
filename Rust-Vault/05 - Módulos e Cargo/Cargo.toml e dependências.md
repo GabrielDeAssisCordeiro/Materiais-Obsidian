@@ -1,4 +1,5 @@
 ---
+titulo: "Cargo.toml e dependências"
 tags: [rust, cargo]
 aliases: ["Cargo.toml", "manifesto", "dependencies", "dev-dependencies", "build-dependencies"]
 tipo: referencia

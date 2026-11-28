@@ -1,4 +1,5 @@
 ---
+titulo: "loop e break"
 tags: [rust, basico, controle-de-fluxo]
 aliases: ["loop", "break com valor", "rótulos"]
 tipo: conceito

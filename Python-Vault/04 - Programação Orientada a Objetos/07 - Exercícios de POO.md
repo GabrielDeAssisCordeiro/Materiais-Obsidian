@@ -1,6 +1,7 @@
 ---
 titulo: "Exercícios de Programação Orientada a Objetos"
 tags: [python, intermediario, exercicios, pratica, poo]
+tipo: exercicio
 nivel: intermediario
 criado: 2026-10-05
 modulo: "04 - Programação Orientada a Objetos"
@@ -664,5 +665,3 @@ Exercícios **progressivos** para fixar o **Módulo 04**. Resolva sozinho(a) ant
 ➡️ [[05 - Tratamento de Erros e Arquivos/01 - try except else finally|Módulo 05: Tratamento de Erros e Arquivos]]
 
 ⬅️ [[04 - Programação Orientada a Objetos/06 - Design Patterns Básicos|Design Patterns Básicos]] · ⬆️ [[Índice - Python|Índice]]
-
-#python #intermediario #exercicios #pratica #poo #dataclasses #design-patterns

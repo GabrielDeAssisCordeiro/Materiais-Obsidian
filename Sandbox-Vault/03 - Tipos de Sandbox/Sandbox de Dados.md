@@ -1,4 +1,5 @@
 ---
+titulo: "Sandbox de Dados"
 tags:
   - tipos
 aliases:

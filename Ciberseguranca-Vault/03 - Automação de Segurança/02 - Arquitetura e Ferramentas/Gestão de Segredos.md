@@ -11,7 +11,7 @@ nivel: intermediario
 relacionados:
   - "[[MOC - Arquitetura e Ferramentas]]"
   - "[[Secret Scanning]]"
-  - "[[Lab - Rotação de Credenciais]]"
+  - "[[Laboratório 04 - Rotação de Credenciais]]"
   - "[[Orquestração via APIs]]"
 ---
 
@@ -28,7 +28,7 @@ Princípios:
 - **Nenhum segredo no código ou no Git.** Verifique com [[Secret Scanning]].
 - **Menor privilégio:** cada automação acessa só os segredos de que precisa.
 - **Segredos de vida curta:** prefira credenciais dinâmicas e tokens temporários a chaves estáticas.
-- **Rotação automática:** troca periódica e imediata após suspeita de vazamento ([[Lab - Rotação de Credenciais]]).
+- **Rotação automática:** troca periódica e imediata após suspeita de vazamento ([[Laboratório 04 - Rotação de Credenciais]]).
 - **Auditoria:** todo acesso ao cofre é registrado ([[Trilha de Auditoria]]).
 - **Identidade de carga de trabalho:** autenticar a automação por identidade (papel, conta de serviço do orquestrador), e não por outro segredo guardado em arquivo.
 
@@ -89,3 +89,5 @@ Ao registrar eventos, mascare qualquer campo sensível antes de escrever em log.
 
 ## Links relacionados
 [[Infrastructure as Code]], [[Segurança em Pipelines CI-CD]], [[Orquestração via APIs]], [[Governança da Automação]].
+- [[Gerenciamento de segredos]] — mesmo assunto, visão de Docker
+- [[Gerenciamento de Segredos e Credenciais]] — mesmo assunto, visão de Sandbox

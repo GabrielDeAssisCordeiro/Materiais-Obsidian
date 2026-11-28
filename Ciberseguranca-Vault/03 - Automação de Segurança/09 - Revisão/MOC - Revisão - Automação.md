@@ -22,7 +22,7 @@ Mapa de conteúdo da pasta `09_Revisao`. Retorne à [[MOC - Automação de Segur
 - [[Glossário#Cibersegurança]]
 - [[Flashcards - Automação]]
 - [[Banco de Exercícios]]
-- [[Roteiro de Estudos de 8 Semanas]]
+- [[Roteiro de Estudo - Automação]]
 - [[Referências e Certificações]]
 
 ## Navegação

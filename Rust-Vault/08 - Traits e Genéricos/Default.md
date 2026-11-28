@@ -1,4 +1,5 @@
 ---
+titulo: "Default"
 tags: [rust, traits]
 aliases: ["valor padrão", "Default::default"]
 tipo: conceito

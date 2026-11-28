@@ -1,4 +1,5 @@
 ---
+titulo: "Rust API Guidelines"
 tags: [rust, avancado, boas-praticas, api]
 aliases: ["API Guidelines", "design de API", "convenções de nomes", "C-CONV"]
 tipo: referencia

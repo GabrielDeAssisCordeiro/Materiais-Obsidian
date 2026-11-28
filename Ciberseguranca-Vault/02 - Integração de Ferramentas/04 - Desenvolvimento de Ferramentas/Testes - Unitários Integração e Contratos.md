@@ -104,5 +104,3 @@ class FakeHTTP:
 - [[Parsing de Formatos - SARIF JSON e XML]]
 - [[Idempotência]]
 - [[MOC - Desenvolvimento de Ferramentas]]
-
-#seguranca/desenvolvimento/testes #seguranca/qualidade

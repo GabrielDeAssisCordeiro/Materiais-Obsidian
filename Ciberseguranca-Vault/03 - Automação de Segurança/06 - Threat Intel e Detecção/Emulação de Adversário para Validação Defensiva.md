@@ -12,7 +12,7 @@ nivel: avancado
 relacionados:
   - "[[MOC - Threat Intel e Detecção]]"
   - "[[Testes de Detecção]]"
-  - "[[Framework MITRE ATT&CK]]"
+  - "[[MITRE ATT&CK]]"
   - "[[Detection as Code]]"
 ---
 
@@ -22,7 +22,7 @@ relacionados:
 Usar emulação controlada e autorizada de comportamentos de adversários para validar detecções e respostas, sempre com foco defensivo. Mapa: [[MOC - Threat Intel e Detecção]].
 
 ## Conceito
-A **emulação de adversário** reproduz, de forma controlada, **comportamentos** (técnicas do [[Framework MITRE ATT&CK]]) descritos em inteligência sobre atores relevantes, para responder a uma pergunta defensiva: *nossas detecções e processos teriam enxergado isso?* Quando equipes ofensiva e defensiva trabalham juntas, fala-se em **purple team**: cada passo da emulação é seguido de verificação imediata se houve telemetria, alerta e resposta.
+A **emulação de adversário** reproduz, de forma controlada, **comportamentos** (técnicas do [[MITRE ATT&CK]]) descritos em inteligência sobre atores relevantes, para responder a uma pergunta defensiva: *nossas detecções e processos teriam enxergado isso?* Quando equipes ofensiva e defensiva trabalham juntas, fala-se em **purple team**: cada passo da emulação é seguido de verificação imediata se houve telemetria, alerta e resposta.
 
 **Princípios:**
 

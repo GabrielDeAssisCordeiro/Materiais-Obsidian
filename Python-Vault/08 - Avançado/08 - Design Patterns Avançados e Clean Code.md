@@ -1,6 +1,7 @@
 ---
 titulo: "Design Patterns Avançados e Clean Code"
 tags: [python, avancado, design-patterns]
+tipo: conceito
 nivel: avancado
 criado: 2026-10-09
 modulo: "08 - Avançado"
@@ -156,7 +157,7 @@ class RepoMemoria:
     def salvar(self, u): self._d[u["id"]] = u
 ```
 
-Reaparece em [[09 - Projetos Práticos/Projeto 07 - Login com SQLite|Login com SQLite]].
+Reaparece em [[09 - Projetos/Projeto 07 - Login com SQLite|Login com SQLite]].
 
 ## 8. Builder (fluent) e Registry
 
@@ -399,5 +400,3 @@ Veja [[03 - Funções e Modularização/07 - Exercícios de Funções e Modulari
 ---
 
 ⬅️ [[08 - Avançado/07 - Packaging e Distribuição|Packaging e Distribuição]] | ➡️ [[08 - Avançado/09 - Exercícios de Python Avançado|Exercícios do Módulo 08]]
-
-#python #avancado #design-patterns #clean-code #solid #refatoracao

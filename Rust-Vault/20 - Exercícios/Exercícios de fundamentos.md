@@ -1,10 +1,11 @@
 ---
+titulo: "Exercícios de fundamentos"
 tags: [rust, exercicios, fundamentos]
 aliases: []
 tipo: exercicio
 nivel: iniciante
 criado: 2026-10-24
-relacionados: ["[[Variáveis e mutabilidade]]", "[[Funções]]", "[[if e else]]", "[[Cheat sheet de sintaxe]]", "[[Exercícios de ownership]]"]
+relacionados: ["[[Variáveis e mutabilidade]]", "[[Funções]]", "[[if e else]]", "[[Cheat Sheet - sintaxe]]", "[[Exercícios de ownership]]"]
 ---
 
 # Exercícios de fundamentos
@@ -162,5 +163,5 @@ fn main() {
 - [[Variáveis e mutabilidade]]
 - [[Funções]]
 - [[if e else]]
-- [[Cheat sheet de sintaxe]]
+- [[Cheat Sheet - sintaxe]]
 - [[Exercícios de ownership]]

@@ -4,7 +4,10 @@ tags:
   - ai-security
   - laboratorio
   - ferramentas
+tipo: referencia
 nivel: "intermediario"
+relacionados:
+  - "[[Laboratório 01 - Comportamento de Recusa]]"
 ---
 
 # Kit de Laboratório (`labkit`)

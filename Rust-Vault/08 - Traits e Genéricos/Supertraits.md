@@ -1,4 +1,5 @@
 ---
+titulo: "Supertraits"
 tags: [rust, traits]
 aliases: ["supertrait", "herança de traits", "trait Foo: Bar"]
 tipo: conceito

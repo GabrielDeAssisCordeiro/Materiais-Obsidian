@@ -1,4 +1,5 @@
 ---
+titulo: "Padrões de Projeto para Sandboxes"
 tags:
   - boas-praticas
   - arquitetura

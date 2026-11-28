@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Referência"
 tags:
   - moc
   - referencia
@@ -21,16 +22,16 @@ Consulta rápida.
 - [[Atalhos de teclado]]
 
 ## Cheat sheets
-- [[Cheat sheet Markdown]]
-- [[Cheat sheet Dataview]]
-- [[Cheat sheet Busca]]
+- [[Cheat Sheet - Markdown]]
+- [[Cheat Sheet - Dataview]]
+- [[Cheat Sheet - Busca]]
 
 ## Dúvidas
-- [[FAQ]]
+- [[FAQ - Obsidian]]
 - [[Erros comuns]]
 
 ## Revisão
-- [[Flashcards]]
+- [[Flashcards - Obsidian]]
 
 > [!info] Próximo passo
 > Continue em [[MOC - Exercícios]].

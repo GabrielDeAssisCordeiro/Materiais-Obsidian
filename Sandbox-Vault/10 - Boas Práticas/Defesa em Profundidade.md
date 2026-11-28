@@ -1,4 +1,5 @@
 ---
+titulo: "Defesa em Profundidade"
 tags:
   - boas-praticas
   - arquitetura
@@ -50,3 +51,4 @@ Para um container que roda código de terceiros, liste uma camada de cada nível
 - [[Endurecimento (Hardening)]]
 - [[Checklist de Criação de Sandbox]]
 - [[MOC - Boas Práticas]]
+- [[Defesa em Camadas]] — mesmo assunto, visão de Jailbreaking

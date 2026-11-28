@@ -104,5 +104,3 @@ usar = cfg.jira_token.get_secret_value()   # só no ponto de uso
 - [[Privilégio Mínimo e Hardening de Containers]]
 - [[Supply Chain da Ferramenta]]
 - [[MOC - Segurança da Própria Ferramenta]]
-
-#seguranca/ferramenta/segredos #seguranca/segredos

@@ -1,10 +1,11 @@
 ---
+titulo: "Core - Busca"
 tags: [plugins-core, core]
 aliases: [Pesquisa global]
 tipo: plugin-core
 nivel: iniciante
 criado: 2026-10-23
-relacionados: ["[[Busca e operadores]]", "[[Cheat sheet Busca]]", "[[MOC - Plugins Core]]"]
+relacionados: ["[[Busca e operadores]]", "[[Cheat Sheet - Busca]]", "[[MOC - Plugins Core]]"]
 ---
 
 # Core - Busca
@@ -26,7 +27,7 @@ Busca em todo o vault, com operadores e resultados com contexto.
 
 ## Veja também
 - [[Busca e operadores]]
-- [[Cheat sheet Busca]]
+- [[Cheat Sheet - Busca]]
 - [[MOC - Plugins Core]]
 
 ## Exercício

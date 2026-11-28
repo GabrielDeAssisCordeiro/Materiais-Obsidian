@@ -1,4 +1,5 @@
 ---
+titulo: "thiserror e anyhow"
 tags: [rust, erros, crates]
 aliases: ["thiserror", "anyhow"]
 tipo: ferramenta

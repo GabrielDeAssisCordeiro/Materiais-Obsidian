@@ -5,7 +5,10 @@ tags:
   - laboratorio
   - defesa
   - guardrails
+tipo: laboratorio
 nivel: "avancado"
+relacionados:
+  - "[[Laboratório 05 - Avaliação Comparativa]]"
 ---
 
 # Laboratório 04 — Defesa em Camadas

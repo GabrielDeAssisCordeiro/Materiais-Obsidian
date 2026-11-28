@@ -1,4 +1,5 @@
 ---
+titulo: "BTreeMap"
 tags: [rust, colecoes]
 aliases: ["BTreeMap", "BTreeSet", "mapa ordenado"]
 tipo: tipo-de-dado

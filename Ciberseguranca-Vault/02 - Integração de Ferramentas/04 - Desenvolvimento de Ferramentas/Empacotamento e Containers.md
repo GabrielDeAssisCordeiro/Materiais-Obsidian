@@ -108,5 +108,3 @@ ENTRYPOINT ["conector"]
 - [[Estrutura de Projeto]]
 - [[Ferramentas de Postura e Proteção - CSPM WAF Scanners e Segredos]]
 - [[MOC - Desenvolvimento de Ferramentas]]
-
-#seguranca/desenvolvimento/empacotamento #seguranca/containers

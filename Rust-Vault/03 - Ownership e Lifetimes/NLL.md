@@ -1,4 +1,5 @@
 ---
+titulo: "NLL"
 tags: [rust, ownership, borrow-checker]
 aliases: ["Non-Lexical Lifetimes", "lifetimes não lexicais"]
 tipo: conceito

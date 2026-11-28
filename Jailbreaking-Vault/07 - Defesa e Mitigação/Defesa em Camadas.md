@@ -5,7 +5,13 @@ tags:
   - defesa
   - arquitetura
   - guardrails
+tipo: conceito
 nivel: "intermediario"
+relacionados:
+  - "[[Validação de Entradas e Saídas]]"
+  - "[[Segurança de Agentes]]"
+  - "[[Monitoramento e Resposta]]"
+  - "[[Alinhamento e Guardrails]]"
 ---
 
 # Defesa em Camadas
@@ -187,3 +193,7 @@ Código de referência (testado): `codigo/politica_ferramentas.py`, `codigo/cont
 
 ## Próximos passos
 - [[Validação de Entradas e Saídas]]
+
+## Veja também
+
+- [[Defesa em Profundidade]] — mesmo assunto, visão de Sandbox

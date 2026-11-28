@@ -1,6 +1,7 @@
 ---
 titulo: "λ Lambda, map, filter e reduce"
 tags: [python, intermediario, funcional]
+tipo: conceito
 nivel: intermediario
 criado: 2026-10-08
 modulo: "07 - Programação Funcional e Intermediário"
@@ -345,5 +346,3 @@ receita = sum(v["qtd"] * v["preco"] for v in vendas if v["ativo"])
 ---
 
 ⬅️ [[07 - Programação Funcional e Intermediário/01 - Funções de Ordem Superior|Funções de Ordem Superior]] | ➡️ [[07 - Programação Funcional e Intermediário/03 - Decorators|Decorators]]
-
-#python #intermediario #funcional #lambda #map #filter #reduce #itertools

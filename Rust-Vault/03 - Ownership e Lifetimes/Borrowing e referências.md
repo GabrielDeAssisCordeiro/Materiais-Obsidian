@@ -1,4 +1,5 @@
 ---
+titulo: "Borrowing e referências"
 tags: [rust, ownership]
 aliases: ["borrowing", "empréstimo", "&", "&mut"]
 tipo: conceito

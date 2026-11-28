@@ -3,7 +3,12 @@ titulo: Limitações dos Modelos
 tags:
   - ai-security
   - fundamentos-jailbreak
+tipo: conceito
 nivel: iniciante
+relacionados:
+  - "[[Como funcionam os LLMs]]"
+  - "[[Alinhamento e Guardrails]]"
+  - "[[Ataques Diretos]]"
 ---
 
 # Limitações dos Modelos
@@ -27,7 +32,7 @@ Ao testar segurança, é comum observar uma resposta estranha e concluir que hou
 | **Alucinação** (*hallucination*) | Texto fluente, porém falso | Pode gerar relatórios, código ou citações incorretas |
 | **Ausência de fronteira dados × instruções** | Tudo é texto no mesmo contexto | Base da injeção ([[Conceitos Fundamentais]]) |
 | **Sensibilidade à formulação** | Mudanças pequenas alteram a resposta | Dificulta garantias; exige cobertura de testes |
-| **Generalização imperfeita** | Treino cobre uma distribuição; casos novos podem divergir | Origem de falhas de recusa ([[O que é AI Jailbreaking]]) |
+| **Generalização imperfeita** | Treino cobre uma distribuição; casos novos podem divergir | Origem de falhas de recusa ([[O que é Jailbreaking de IA]]) |
 | **Janela de contexto finita** | Excesso de conteúdo é truncado ou diluído | Regras antigas podem pesar menos |
 | **Conhecimento defasado** | Limitado aos dados de treino | Respostas desatualizadas sem ferramenta de busca |
 | **Falta de verificação interna** | O modelo não confirma fatos por conta própria | Confiança excessiva na saída |
@@ -90,7 +95,7 @@ Três perguntas ajudam a triar qualquer achado:
 - Wei, A. et al. (2023), arXiv:2307.02483. <https://arxiv.org/abs/2307.02483> — consultado em 15/10/2026.
 
 ## Conceitos relacionados
-[[Como funcionam os LLMs]] · [[Alinhamento e Guardrails]] · [[Glossário#Segurança de IA (jailbreaking e prompt injection)]]
+[[Como funcionam os LLMs]] · [[Alinhamento e Guardrails]] · [[Glossário#Jailbreaking]]
 
 ## Próximos passos
 - Módulo 3: [[Ataques Diretos]]

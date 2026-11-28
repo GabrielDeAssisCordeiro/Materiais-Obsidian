@@ -1,4 +1,5 @@
 ---
+titulo: "Home"
 tags:
   - moc
   - inicio
@@ -43,7 +44,7 @@ Bem-vindo(a)! Este vault é um curso completo de **Obsidian** escrito no própri
 ## Recursos do vault
 - Mapas: [[Mapa conceitual do Obsidian.canvas]] e [[Mapa de organização do conhecimento.canvas]]
 - Base de exemplo: [[Exemplo de Base.base]]
-- Templates: [[Template de nota padrão]], [[Template de nota de plugin]], [[Template de nota diária]]
+- Templates: [[Template - nota padrão]], [[Template - nota de plugin]], [[Template - nota diária]]
 
 ## Veja também
 - [[O que é o Obsidian]]

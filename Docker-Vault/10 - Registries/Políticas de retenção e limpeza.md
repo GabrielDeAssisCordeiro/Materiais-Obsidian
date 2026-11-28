@@ -1,4 +1,5 @@
 ---
+titulo: "Políticas de retenção e limpeza"
 tags:
   - docker
   - registries

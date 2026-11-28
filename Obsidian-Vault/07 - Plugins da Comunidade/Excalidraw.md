@@ -1,4 +1,5 @@
 ---
+titulo: "Excalidraw"
 tags: [plugins-comunidade, diagramas]
 aliases: [Excalidraw plugin, Desenho à mão livre]
 tipo: plugin

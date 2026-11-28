@@ -1,6 +1,7 @@
 ---
 titulo: "CPython Internals: GIL, memória e bytecode"
 tags: [python, avancado, gil, memoria]
+tipo: conceito
 nivel: avancado
 criado: 2026-10-09
 modulo: "08 - Avançado"
@@ -249,5 +250,3 @@ for stat in tracemalloc.take_snapshot().statistics("lineno")[:3]:
 ---
 
 ⬅️ [[08 - Avançado/03 - Multiprocessing|Multiprocessing]] | ➡️ [[08 - Avançado/05 - Performance e Profiling|Performance e Profiling]]
-
-#python #avancado #cpython #gil #memoria #bytecode #gc

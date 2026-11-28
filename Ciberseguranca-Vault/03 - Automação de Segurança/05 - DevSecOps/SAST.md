@@ -84,4 +84,4 @@ O `--baseline-commit` limita o resultado ao que mudou. Ajuste a ferramenta e reg
 > 4. Como lidar com falsos positivos de forma sustentável?
 
 ## Links relacionados
-[[SCA]], [[Secret Scanning]], [[Políticas como Código com OPA]], [[Framework NIST CSF]].
+[[SCA]], [[Secret Scanning]], [[Políticas como Código com OPA]], [[NIST CSF]].

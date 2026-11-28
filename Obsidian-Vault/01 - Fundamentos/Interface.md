@@ -1,4 +1,5 @@
 ---
+titulo: "Interface"
 tags: [fundamentos, interface]
 aliases: [Tela principal, UI do Obsidian]
 tipo: conceito

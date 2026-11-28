@@ -11,7 +11,7 @@ nivel: iniciante
 criado: 2026-10-26
 relacionados:
   - "[[MOC - Integração de Ferramentas]]"
-  - "[[MOC - Projetos Práticos]]"
+  - "[[MOC - Projetos - Integração]]"
 ---
 
 # MOC - Revisão - Integração
@@ -30,15 +30,15 @@ Use os flashcards diariamente (plugin Spaced Repetition) e as questões ao final
 
 ## Flashcards
 
-- [[Flashcards - 01 Fundamentos]]
-- [[Flashcards - 02 Arquitetura e Padrões de Integração]]
-- [[Flashcards - 03 APIs e Autenticação]]
-- [[Flashcards - 04 Desenvolvimento de Ferramentas]]
-- [[Flashcards - 05 Integração com Ferramentas]]
-- [[Flashcards - 06 DevSecOps e CI-CD]]
-- [[Flashcards - 07 Automação e Orquestração]]
-- [[Flashcards - 08 Observabilidade e Detecção]]
-- [[Flashcards - 09 Segurança da Própria Ferramenta]]
+- [[Flashcards - 01 - Fundamentos]]
+- [[Flashcards - 02 - Arquitetura e Padrões de Integração]]
+- [[Flashcards - 03 - APIs e Autenticação]]
+- [[Flashcards - 04 - Desenvolvimento de Ferramentas]]
+- [[Flashcards - 05 - Integração com Ferramentas]]
+- [[Flashcards - 06 - DevSecOps e CI-CD]]
+- [[Flashcards - 07 - Automação e Orquestração]]
+- [[Flashcards - 08 - Observabilidade e Detecção]]
+- [[Flashcards - 09 - Segurança da Própria Ferramenta]]
 
 ## Questões
 
@@ -66,5 +66,5 @@ Revisar só o que já se sabe.
 ## Veja também
 
 - [[MOC - Integração de Ferramentas]]
-- [[MOC - Projetos Práticos]]
+- [[MOC - Projetos - Integração]]
 - [[Glossário#Cibersegurança]]

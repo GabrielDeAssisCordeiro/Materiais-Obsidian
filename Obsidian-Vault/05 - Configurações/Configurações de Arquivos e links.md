@@ -1,4 +1,5 @@
 ---
+titulo: "Configurações de Arquivos e links"
 tags: [configuracoes, arquivos, links]
 aliases: [Settings Files and links, Files and links]
 tipo: referencia

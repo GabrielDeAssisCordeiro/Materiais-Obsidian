@@ -1,4 +1,5 @@
 ---
+titulo: "use e caminhos"
 tags: [rust, modulos]
 aliases: ["use", "crate::", "self::", "super::", "glob import"]
 tipo: conceito

@@ -1,4 +1,5 @@
 ---
+titulo: "Testes de integração"
 tags: [rust, testes, qualidade]
 aliases: ["tests/", "integration tests", "testes de integração"]
 tipo: conceito

@@ -98,4 +98,6 @@ def criar_ticket(claims, dados):
 - [[OWASP ASVS]]
 - [[MOC - APIs e Autenticação]]
 
-#seguranca/api/autorizacao #seguranca/principios/menor-privilegio
+- [[Princípio do Menor Privilégio]] — mesmo assunto, visão de Sandbox
+- [[Princípio do menor privilégio - Docker]] — mesmo assunto, visão de Docker
+- [[Privilégio Mínimo e Hardening de Containers]] — mesmo assunto, visão de Cibersegurança

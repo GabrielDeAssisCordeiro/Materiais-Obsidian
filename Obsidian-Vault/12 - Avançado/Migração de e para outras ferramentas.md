@@ -1,4 +1,5 @@
 ---
+titulo: "Migração de e para outras ferramentas"
 tags: [avancado, integracao]
 aliases: [Migrar para Obsidian, Sair do Obsidian, Notion Evernote Logseq]
 tipo: guia

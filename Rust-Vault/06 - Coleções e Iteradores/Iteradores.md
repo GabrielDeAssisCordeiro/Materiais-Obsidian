@@ -1,4 +1,5 @@
 ---
+titulo: "Iteradores"
 tags: [rust, iteradores]
 aliases: ["Iterator", "iter", "iter_mut", "into_iter", "next"]
 tipo: conceito

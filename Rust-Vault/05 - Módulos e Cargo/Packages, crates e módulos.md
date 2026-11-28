@@ -1,4 +1,5 @@
 ---
+titulo: "Packages, crates e módulos"
 tags: [rust, modulos, organizacao]
 aliases: ["package", "crate", "módulo", "sistema de módulos"]
 tipo: conceito

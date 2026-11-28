@@ -114,5 +114,3 @@ arvore = ET.parse("relatorio.nessus")       # bloqueia entidades externas
 - [[CLI de Segurança]]
 - [[Integração com SAST e SCA - Semgrep SonarQube Dependabot e Snyk]]
 - [[MOC - Desenvolvimento de Ferramentas]]
-
-#seguranca/desenvolvimento/parsing #seguranca/desenvolvimento/sarif

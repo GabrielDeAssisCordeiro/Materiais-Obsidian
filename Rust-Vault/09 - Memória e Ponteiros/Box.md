@@ -1,4 +1,5 @@
 ---
+titulo: "Box"
 tags: [rust, memoria, ponteiros]
 aliases: ["Box<T>", "alocação na heap", "tipo recursivo"]
 tipo: tipo-de-dado

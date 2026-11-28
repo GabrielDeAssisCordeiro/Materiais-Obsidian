@@ -112,5 +112,3 @@ print(varrer(b"conteudo com MARCADOR-DE-TESTE-LAB-123 aqui"))
 - [[Detecção como Código]]
 - [[Integração com Threat Intelligence - MISP OpenCTI e VirusTotal]]
 - [[MOC - Observabilidade e Detecção]]
-
-#seguranca/deteccao/yara #seguranca/deteccao/regras

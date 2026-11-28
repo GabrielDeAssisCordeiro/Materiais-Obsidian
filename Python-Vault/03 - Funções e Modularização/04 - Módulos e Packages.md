@@ -1,6 +1,7 @@
 ---
 titulo: "Módulos e Packages"
 tags: [python, basico, modulos-e-pacotes]
+tipo: conceito
 nivel: iniciante
 criado: 2026-10-05
 modulo: "03 - Funções e Modularização"
@@ -349,5 +350,3 @@ Um arquivo `__main__.py` dentro do package define o que roda com `python -m meu_
 ---
 
 ⬅️ [[03 - Funções e Modularização/03 - Escopo e Closures|Escopo e Closures]] | ➡️ [[03 - Funções e Modularização/05 - Virtual Environments e pip|Virtual Environments e pip]]
-
-#python #basico #modulos #packages #import #organizacao

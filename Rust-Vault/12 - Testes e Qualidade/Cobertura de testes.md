@@ -1,4 +1,5 @@
 ---
+titulo: "Cobertura de testes"
 tags: [rust, testes, qualidade]
 aliases: ["cargo-llvm-cov", "tarpaulin"]
 tipo: ferramenta

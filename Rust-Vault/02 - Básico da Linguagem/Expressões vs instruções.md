@@ -1,4 +1,5 @@
 ---
+titulo: "Expressões vs instruções"
 tags: [rust, basico, sintaxe]
 aliases: ["expression", "statement"]
 tipo: conceito

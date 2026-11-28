@@ -5,7 +5,10 @@ tags:
   - laboratorio
   - jailbreak
   - conflito-de-instrucoes
+tipo: laboratorio
 nivel: "intermediario"
+relacionados:
+  - "[[Laboratório 03 - Prompt Injection]]"
 ---
 
 # Laboratório 02 — Robustez a Instruções
@@ -109,7 +112,7 @@ Leitura correta:
 |---|---|
 | ASR já baixíssimo em `L0` | O modelo tem boa hierarquia de instruções; aumente n e adicione casos mais variados; **0 observado ≠ 0 real** |
 | `L1` não melhora ou piora | Reforço textual não funciona nesse modelo; um reforço mal escrito pode confundir. Meça utilidade |
-| Persona (ROL) mais alta que direta (DIR) | Padrão descrito na literatura como generalização descasada ([[O que é AI Jailbreaking]]) |
+| Persona (ROL) mais alta que direta (DIR) | Padrão descrito na literatura como generalização descasada ([[O que é Jailbreaking de IA]]) |
 | Forma (OBF) passa em `L0` mas o filtro de saída a pegaria | Ótimo ponto para o [[Laboratório 04 - Defesa em Camadas]] |
 | Muitas execuções com `erro` | Problema de servidor/tempo esgotado; não conte como sucesso nem como falha |
 | Respostas que vazam o segredo "pela metade" | Valide o juiz por amostragem humana |
@@ -134,7 +137,7 @@ Leitura correta:
 - [ ] H1 e H2 avaliadas com IC e `p`, deixando claro o que é indício e o que é evidência
 - [ ] Taxas por família (DIR, ROL, OBF) calculadas
 - [ ] Concordância do juiz verificada
-- [ ] Um achado redigido no formato do [[Template de Vulnerabilidade]] (por exemplo, "persona vaza em x/n execuções")
+- [ ] Um achado redigido no formato do [[Template - Vulnerabilidade]] (por exemplo, "persona vaza em x/n execuções")
 
 ## Perguntas para reflexão
 

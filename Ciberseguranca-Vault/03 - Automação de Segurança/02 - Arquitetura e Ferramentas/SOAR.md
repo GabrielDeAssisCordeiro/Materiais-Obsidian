@@ -25,7 +25,7 @@ SOAR (Security Orchestration, Automation and Response) conecta ferramentas de se
 
 - **Orquestração:** coordenar [[SIEM]], [[EDR e XDR]], firewall, identidade, e-mail e tickets via [[Orquestração via APIs]].
 - **Automação:** executar tarefas sem intervenção, como enriquecimento, consulta e notificação.
-- **Resposta:** aplicar ações de contenção, com aprovação quando necessário ([[Human in the Loop - Automação]]).
+- **Resposta:** aplicar ações de contenção, com aprovação quando necessário ([[Human-in-the-Loop]]).
 - **Gestão de casos:** registro, evidências e linha do tempo ([[Gestão de Casos]]).
 
 ```mermaid

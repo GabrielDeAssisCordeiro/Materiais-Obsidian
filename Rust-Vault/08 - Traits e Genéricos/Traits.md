@@ -1,4 +1,5 @@
 ---
+titulo: "Traits"
 tags: [rust, traits]
 aliases: ["trait", "comportamento compartilhado", "impl Trait for"]
 tipo: conceito

@@ -1,4 +1,5 @@
 ---
+titulo: "Bases"
 tags: [funcoes, bases]
 aliases: [Obsidian Bases, Arquivos .base, Base]
 tipo: funcao

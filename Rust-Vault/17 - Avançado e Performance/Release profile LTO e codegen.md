@@ -1,4 +1,5 @@
 ---
+titulo: "Release profile LTO e codegen"
 tags: [rust, performance, cargo]
 aliases: ["codegen-units", "opt-level", "panic abort", "strip", "target-cpu"]
 tipo: referencia

@@ -1,4 +1,5 @@
 ---
+titulo: "Redes bridge"
 tags:
   - docker
   - redes

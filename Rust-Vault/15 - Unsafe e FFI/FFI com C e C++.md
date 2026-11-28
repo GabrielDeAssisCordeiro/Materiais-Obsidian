@@ -1,4 +1,5 @@
 ---
+titulo: "FFI com C e C++"
 tags: [rust, unsafe, ffi]
 aliases: ["FFI", "extern \"C\"", "repr(C)", "CString", "CStr", "no_mangle", "cdylib"]
 tipo: conceito

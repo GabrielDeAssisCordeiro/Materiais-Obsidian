@@ -1,4 +1,5 @@
 ---
+titulo: "Send e Sync"
 tags: [rust, concorrencia, traits]
 aliases: ["Send", "auto traits", "unsafe impl Send"]
 tipo: conceito

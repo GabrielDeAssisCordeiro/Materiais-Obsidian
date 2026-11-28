@@ -11,7 +11,7 @@ nivel: iniciante
 criado: 2026-10-26
 relacionados:
   - "[[Panorama de Ferramentas de Segurança]]"
-  - "[[MITRE ATT&CK - Integração]]"
+  - "[[MITRE ATT&CK]]"
   - "[[NIST CSF]]"
 ---
 
@@ -89,9 +89,7 @@ def normalizar_alerta(bruto: dict) -> dict:
 ## Veja também
 
 - [[Panorama de Ferramentas de Segurança]]
-- [[MITRE ATT&CK - Integração]]
+- [[MITRE ATT&CK]]
 - [[NIST CSF]]
 - [[Ferramentas de Postura e Proteção - CSPM WAF Scanners e Segredos]]
 - [[MOC - Fundamentos - Integração]]
-
-#seguranca/fundamentos/siem #seguranca/deteccao #seguranca/soar

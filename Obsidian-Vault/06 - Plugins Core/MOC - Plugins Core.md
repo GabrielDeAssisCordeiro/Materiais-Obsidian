@@ -1,4 +1,5 @@
 ---
+titulo: "MOC - Plugins Core"
 tags:
   - moc
   - plugins-core

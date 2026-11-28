@@ -24,9 +24,9 @@ Mapa de conteúdo da pasta `01_Fundamentos`. Retorne à [[MOC - Automação de S
 - [[Ciclo de Vida da Automação]]
 - [[Níveis de Maturidade da Automação]]
 - [[Métricas - MTTD, MTTR, Falso Positivo e ROI]]
-- [[Framework NIST CSF]]
-- [[Framework MITRE ATT&CK]]
-- [[Framework CIS Controls]]
+- [[NIST CSF]]
+- [[MITRE ATT&CK]]
+- [[CIS Controls]]
 
 ## Próximo mapa
 

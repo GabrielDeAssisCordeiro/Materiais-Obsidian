@@ -96,5 +96,3 @@ ch.start_consuming()
 - [[Retries com Backoff e Tratamento de Falhas]]
 - [[Webhooks e Polling]]
 - [[MOC - Arquitetura e Padrões de Integração]]
-
-#seguranca/integracao/mensageria #seguranca/integracao/kafka #seguranca/integracao/rabbitmq

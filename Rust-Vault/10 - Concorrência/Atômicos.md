@@ -1,4 +1,5 @@
 ---
+titulo: "Atômicos"
 tags: [rust, concorrencia]
 aliases: ["AtomicUsize", "AtomicBool", "Ordering"]
 tipo: conceito

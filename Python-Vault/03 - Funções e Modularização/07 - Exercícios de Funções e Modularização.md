@@ -1,6 +1,7 @@
 ---
 titulo: "Exercícios de Funções e Modularização"
 tags: [python, basico, exercicios, pratica, funcoes]
+tipo: exercicio
 nivel: iniciante
 criado: 2026-10-05
 modulo: "03 - Funções e Modularização"
@@ -518,5 +519,3 @@ Exercícios **progressivos** para fixar o **Módulo 03**. Resolva sozinho(a) ant
 ➡️ [[04 - Programação Orientada a Objetos/01 - Classes e Objetos|Módulo 04: Programação Orientada a Objetos]]
 
 ⬅️ [[03 - Funções e Modularização/06 - Docstrings|Docstrings]] · ⬆️ [[Índice - Python|Índice]]
-
-#python #basico #exercicios #pratica #funcoes #modulos #closures
