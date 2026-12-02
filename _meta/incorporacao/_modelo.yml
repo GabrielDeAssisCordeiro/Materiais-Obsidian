@@ -1,0 +1,75 @@
+# Mapeamento de incorporação — preencha uma cópia deste arquivo para cada vault novo.
+# Gerado por: scripts/analisar_vault_novo.py (rascunho) + revisão manual (Fase 3).
+
+# ── Identificação ─────────────────────────────────────────────────────────────
+nome: "Nome do Material"          # rótulo humano (ex.: "Docker")
+pasta: "Nome-Vault"               # pasta no repositório (ex.: "Docker-Vault")
+rotulo_readme: "Nome do Material" # como aparece na tabela Materiais do README
+rotulo_glossario: "Nome"          # título da seção ## no Glossário
+cor_grafo: "0x000000"             # cor hexadecimal para o grupo no graph.json
+
+# ── Estrutura de pastas ────────────────────────────────────────────────────────
+# mapa: "nome da pasta original" → "NN - Nome novo"
+pastas:
+  "00 - Inicio": "00 - Início"   # pasta de entrada (sempre 00)
+  "01 - Fundamentos": "01 - Fundamentos"
+  # adicione as demais pastas aqui
+
+# ── Propriedades ──────────────────────────────────────────────────────────────
+# sufixo adicionado a nomes que colidem com notas existentes (ex.: " - Docker")
+sufixo_colisoes: " - Nome"
+
+# padrão de caixa para novos títulos: "Title Case" ou "sentence case"
+caixa_titulos: "Title Case"
+
+# mapa de valores antigos de tipo → tipo padrão do README
+tipo:
+  "note": "conceito"
+  "tool": "ferramenta"
+  # adicione outros mapeamentos conforme o relatório da Fase 2
+
+# mapa de valores antigos de nivel → nivel padrão
+nivel:
+  "básico": "iniciante"
+  "basic": "iniciante"
+  "intermediário": "intermediario"
+  "advanced": "avancado"
+
+# mapa de tags antigas → tags padrão (ou remover se a tag não tiver equivalente)
+tags:
+  "ferramenta": "ferramenta"     # exemplo: mantém
+  "tool": "ferramenta"           # exemplo: normaliza
+  # tags não listadas aqui serão mantidas como estão
+
+# ── Arquivos descartados (Fase 1) ─────────────────────────────────────────────
+# notas que não entram no vault (guias de uso, convenções internas, etc.)
+descartados:
+  - "00 - Inicio/Como usar este vault.md"
+  - "00 - Inicio/Convencoes.md"
+  # adicione os demais
+
+# ── Glossário ─────────────────────────────────────────────────────────────────
+# arquivo do glossário interno do vault (será mesclado na Fase 6, não importado)
+glossario_interno: "19 - Referência/Glossário.md"
+
+# tópicos ### a criar na seção ## do Glossário principal
+glossario_topicos:
+  - "Fundamentos e conceitos"
+  - "Ferramentas"
+  # adicione conforme os termos do vault
+
+# ── Duplicados ────────────────────────────────────────────────────────────────
+# Para cada candidato a duplicado identificado na Fase 2:
+#   acao: mesclar  → nota unificada (seção por parte, aliases com nomes antigos)
+#   acao: ligar    → "Veja também" em cada nota
+#   acao: ignorar  → são diferentes, nenhuma ação
+duplicados:
+  - nome_novo: "Nome da nota nova"
+    nome_existente: "Nome da nota existente"
+    material_existente: "Nome-Vault"
+    acao: mesclar        # mesclar | ligar | ignorar
+    nota: ""             # observação opcional
+
+# ── Observações ───────────────────────────────────────────────────────────────
+observacoes: |
+  Registre aqui decisões específicas deste vault que não se encaixam nos campos acima.

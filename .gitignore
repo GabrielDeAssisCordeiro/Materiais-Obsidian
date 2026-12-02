@@ -15,3 +15,6 @@ desktop.ini
 # Python (script de validação)
 __pycache__/
 *.pyc
+
+# Entrada de vaults em análise (não versionado)
+_entrada/

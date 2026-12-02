@@ -1,0 +1,65 @@
+# Progresso — Materiais-Obsidian
+
+Histórico completo: `RELATORIO-MUDANCAS.md`. Este arquivo só guarda o estado atual, decisões e pendências.
+
+## Estado atual
+
+- **Notas:** 1.998 | **Validador:** 0 erros | **Última atualização:** 2026-11-21
+- **Materiais:** Assembly-Vault, Python-Vault, Rust-Vault, Cpp-Vault, Docker-Vault, Obsidian-Vault, Sandbox-Vault, OpenClaw-Vault, SO-Vault, Jailbreaking-Vault, Ciberseguranca-Vault
+
+## Passos concluídos
+
+0. Decisões de nomenclatura e estrutura (rótulo Jailbreaking, pasta SO-Vault, caixa por material, padrões de tipo).
+1. Padronização de `00 - Início` (Home, Índice, Trilha de aprendizado) em todos os 11 materiais.
+2. Renomeação de pastas e vaults (`Assembly-Vault`, `SO-Vault`, renumeração Arsenal, unificação Cibersegurança).
+3. Metadados: `titulo` em 100% das notas; `tipo` inferido onde faltava; tags inline removidas.
+4. Nomes por tipo: 130 notas com `Cheat Sheet - X`, `Projeto NN - X`, `Laboratório NN - X`, `FAQ - <Material>`, `Flashcards - X`, `Template - X`, `Roteiro de Estudo - <Material>`, `Exercícios - <Nível> - <Material>`.
+5. Conceitos duplicados: 5 grupos mesclados em Cibersegurança; 10 grupos ligados com "Veja também" entre materiais.
+6. Correções pontuais: Validação, Cgroups, `AI` → `IA`, vírgulas, 7 notas "uso dual" sem travessão.
+7. README e validador atualizados com todas as convenções definidas.
+
+## Decisões que afetam trabalho futuro
+
+| Decisão | Regra |
+|---|---|
+| Pasta de SO | `SO-Vault` (sufixo ` - SO`) |
+| Pasta de Assembly | `Assembly-Vault` (sem espaço) |
+| Rótulo de Jailbreaking | `Jailbreaking` no README e Glossário; pasta continua `Jailbreaking-Vault` |
+| `CI-CD` | Mantido com hífen (barra `/` proibida em nomes de arquivo) |
+| Arsenal | Renumerado: `01 - Fundamentos` … `10 - Plataformas, Distros e Labs` |
+| Cibersegurança | Um vault com 3 partes: `01 - Arsenal`, `02 - Integração de Ferramentas`, `03 - Automação de Segurança` |
+| `titulo` | Obrigatório em todas as notas, igual ao H1 sem emoji |
+| `tipo` | Sem sinônimos (`lab`→`laboratorio`, `comparativo`→`comparacao` etc.) |
+| Tags inline | Proibidas (exceto `#flashcards/…` para revisão espaçada) |
+| Notas mescladas | Preservam todo o texto original; trechos repetidos não foram removidos |
+| `criado` | Opcional; nunca inventar datas |
+| Caixa dos títulos | Title Case: C++, Assembly, Python, Sandbox, SO, Jailbreaking, Cibersegurança; sentence case: Rust, Docker, Obsidian, OpenClaw |
+| Numeração de módulos | Python e Assembly mantêm numeração no nome do módulo (ex.: `01 - Introdução`); não padronizado com outros materiais |
+
+## Pendências
+
+- [ ] **Revisão editorial das 5 notas mescladas em Cibersegurança** (NIST CSF, CIS Controls, MITRE ATT&CK, Human-in-the-Loop, Shift Left): trechos repetidos entre as seções Arsenal/Integração/Automação precisam de enxugamento manual.
+- [ ] **Revisar as Home/Índice/Trilha criadas sem conteúdo novo** (Assembly, Python, Jailbreaking, SO, OpenClaw, Cibersegurança): montadas a partir da estrutura existente; verificar se o conteúdo é adequado.
+- [ ] **`relacionados` ausente** em ~94% das notas de Assembly, ~98% de Python e ~51% de Cibersegurança. Preencher exige revisão manual.
+- [ ] **`criado` ausente** em OpenClaw, SO e parte de Cibersegurança. Deixar opcional até haver data real.
+- [ ] **Caixa dos títulos** só documentada no README; notas existentes não foram uniformizadas.
+- [ ] **`Jailbreaking-Vault/02 - Fundamentos de Jailbreak`** quase homônima com `01 - Fundamentos de LLMs`; aguarda decisão editorial (renomear ou mesclar).
+- [ ] **MOCs por pasta** ausentes em Assembly, Python e Jailbreaking (outros 8 materiais têm).
+- [ ] **Pastas `Exercícios e Casos`** (Sandbox) e **`Exercícios e Avaliações`** (Jailbreaking) têm conteúdo além de exercícios; nome não padronizado com os demais.
+- [ ] **Aliases** nas 10 notas ligadas por "Veja também" mas com nomes diferentes (Capabilities, AppArmor/SELinux, Hipervisores, Defesa em camadas, Menor privilégio, IaC, ANY.RUN, Cgroups, Gestão de segredos, Cheat Sheet de GDB).
+- [ ] **`Estrutura de Projeto`** (Docker) vs **`Estrutura de Projetos`** (C++): sufixar ou ligar.
+- [ ] **LICENSE**: seção "A definir" no README; aguarda decisão do usuário.
+- [ ] **Prefixos por tipo no validador**: `validate_vault.py` não recusa nomes fora dos padrões definidos (ex.: `Roteiro Semanal` em vez de `Roteiro de Estudo - X`).
+
+## Incorporações
+
+| Material | Pasta | Fase atual | Pendências | Data |
+|---|---|---|---|---|
+| _(nenhuma incorporação registrada)_ | — | — | — | — |
+
+## Registro
+
+| Data | O que foi feito | Notas afetadas |
+|---|---|---|
+| 2026-11-21 | Auditoria completa e aplicação dos passos 1–7 (estrutura, metadados, nomes, duplicados, pontuais, README, validador) | 2.005 → 1.998 notas |
+| 2026-11-21 | Geração do bootstrap: CLAUDE.md, _meta/, scripts/ adicionais, patch no validador | Nenhuma nota alterada |

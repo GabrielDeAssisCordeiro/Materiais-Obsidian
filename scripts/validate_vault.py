@@ -14,8 +14,8 @@ import unicodedata
 import yaml
 
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), ".."))
-SKIP_DIRS = {".obsidian", ".trash", ".git", ".github", "scripts", "node_modules"}
-NO_FRONTMATTER = {"README.md"}
+SKIP_DIRS = {".obsidian", ".trash", ".git", ".github", "scripts", "node_modules", "_meta", "_entrada"}
+NO_FRONTMATTER = {"README.md", "CLAUDE.md"}
 OLD_KEYS = {"título", "nível", "title", "level", "data", "status"}
 NIVEIS = {"iniciante", "intermediario", "avancado", "todos"}
 ALLOWED_SINGLE_TAGS = {"glossario"}
