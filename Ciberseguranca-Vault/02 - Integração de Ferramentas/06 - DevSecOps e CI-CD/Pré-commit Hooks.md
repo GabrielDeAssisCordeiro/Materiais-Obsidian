@@ -1,6 +1,6 @@
 ---
 titulo: "Pré-commit Hooks"
-aliases: ["pre-commit", "Git hooks", "Hooks locais"]
+aliases: ["pre-commit", "Hooks locais"]
 tags:
   - ciberseguranca
   - integracao-de-ferramentas
@@ -107,3 +107,4 @@ pre-commit run --all-files
 - [[GitHub Actions]]
 - [[GitLab CI e Jenkins]]
 - [[MOC - DevSecOps e CI-CD]]
+- [[Git hooks]]

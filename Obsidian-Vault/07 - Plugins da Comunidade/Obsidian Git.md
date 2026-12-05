@@ -37,6 +37,7 @@ Commit manual: comando *Obsidian Git: Commit all changes*.
 - [[Backup]]
 - [[Conflitos de sincronização]]
 - [[MOC - Plugins da Comunidade]]
+- [[git push]]
 
 ## Exercício
 Instale em um vault de teste, execute o exemplo e decida se vale manter no vault principal.

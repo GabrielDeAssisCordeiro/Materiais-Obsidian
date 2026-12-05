@@ -37,6 +37,7 @@ Detalhes: [[Sintaxe básica]], [[Sintaxe estendida]], [[Tabelas]], [[Matemática
 ## Veja também
 - [[Callouts]]
 - [[Embeds]]
+- [[Cheat Sheet - Markdown, callouts e Mermaid]]
 
 ## Exercício
 Escreva uma nota usando ao menos 10 itens da tabela sem consultar as notas detalhadas.

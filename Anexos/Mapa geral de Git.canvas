@@ -1,0 +1,437 @@
+{
+  "nodes": [
+    {
+      "id": "9499bf5224e3ee66",
+      "type": "file",
+      "file": "Git-GitHub-Vault/01 - Fundamentos/MOC 01 - Fundamentos.md",
+      "x": 0,
+      "y": 140,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "84485899f7d2276e",
+      "type": "file",
+      "file": "Git-GitHub-Vault/02 - Configuração/MOC 02 - Configuração.md",
+      "x": 360,
+      "y": 140,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "64ee170311cc48ce",
+      "type": "file",
+      "file": "Git-GitHub-Vault/03 - Fluxo Básico/MOC 03 - Fluxo Básico.md",
+      "x": 720,
+      "y": 140,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "458c7a51946b0524",
+      "type": "file",
+      "file": "Git-GitHub-Vault/04 - Branches e Merge/MOC 04 - Branches e Merge.md",
+      "x": 1080,
+      "y": 140,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "3f654a592908a897",
+      "type": "file",
+      "file": "Git-GitHub-Vault/05 - Rebase e Histórico/MOC 05 - Rebase e Histórico.md",
+      "x": 1440,
+      "y": 140,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "d62b5abda3eee36d",
+      "type": "file",
+      "file": "Git-GitHub-Vault/06 - Desfazendo Mudanças/MOC 06 - Desfazendo Mudanças.md",
+      "x": 1800,
+      "y": 140,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "e3dd997e16ac7a90",
+      "type": "group",
+      "label": "Git local: do zero ao histórico limpo",
+      "color": "4",
+      "x": -40,
+      "y": 80,
+      "width": 2180,
+      "height": 190
+    },
+    {
+      "id": "c3bcc61b48347ff3",
+      "type": "file",
+      "file": "Git-GitHub-Vault/07 - Repositórios Remotos/MOC 07 - Repositórios Remotos.md",
+      "x": 0,
+      "y": 400,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "dc58ac81779d66e5",
+      "type": "file",
+      "file": "Git-GitHub-Vault/08 - GitHub Fundamentos/MOC 08 - GitHub Fundamentos.md",
+      "x": 360,
+      "y": 400,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "8164fcc967deb241",
+      "type": "file",
+      "file": "Git-GitHub-Vault/09 - Pull Requests e Code Review/MOC 09 - Pull Requests e Code Review.md",
+      "x": 720,
+      "y": 400,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "0f0d24b46a223a70",
+      "type": "file",
+      "file": "Git-GitHub-Vault/10 - Fluxos de Trabalho/MOC 10 - Fluxos de Trabalho.md",
+      "x": 1080,
+      "y": 400,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "81f6979f739e1d25",
+      "type": "file",
+      "file": "Git-GitHub-Vault/11 - Issues e Projects/MOC 11 - Issues e Projects.md",
+      "x": 1440,
+      "y": 400,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "e0c3a14a0ba41d32",
+      "type": "group",
+      "label": "Remotos e colaboração no GitHub",
+      "color": "5",
+      "x": -40,
+      "y": 340,
+      "width": 1820,
+      "height": 190
+    },
+    {
+      "id": "fa4999003973755d",
+      "type": "file",
+      "file": "Git-GitHub-Vault/12 - GitHub Actions/MOC 12 - GitHub Actions.md",
+      "x": 0,
+      "y": 660,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "1f540a1e1a396297",
+      "type": "file",
+      "file": "Git-GitHub-Vault/13 - Segurança/MOC 13 - Segurança.md",
+      "x": 360,
+      "y": 660,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "931d56540fa8be83",
+      "type": "file",
+      "file": "Git-GitHub-Vault/14 - Git Avançado/MOC 14 - Git Avançado.md",
+      "x": 720,
+      "y": 660,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "c326a0265d80b271",
+      "type": "file",
+      "file": "Git-GitHub-Vault/15 - Boas Práticas/MOC 15 - Boas Práticas.md",
+      "x": 1080,
+      "y": 660,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "09b26ba349e190e9",
+      "type": "file",
+      "file": "Git-GitHub-Vault/16 - Solução de Problemas/MOC 16 - Solução de Problemas.md",
+      "x": 1440,
+      "y": 660,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "bed93ae9aeda5e5e",
+      "type": "group",
+      "label": "Automação, segurança e maestria",
+      "color": "6",
+      "x": -40,
+      "y": 600,
+      "width": 1820,
+      "height": 190
+    },
+    {
+      "id": "2a8f4e759ba3fed2",
+      "type": "file",
+      "file": "Git-GitHub-Vault/17 - Projetos Práticos/MOC 17 - Projetos Práticos.md",
+      "x": 0,
+      "y": 920,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "84ca5ba6217d273b",
+      "type": "file",
+      "file": "Git-GitHub-Vault/18 - Exercícios/MOC 18 - Exercícios.md",
+      "x": 360,
+      "y": 920,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "86ddba3b87f74ab3",
+      "type": "file",
+      "file": "Anexos/MOC - Anexos.md",
+      "x": 720,
+      "y": 920,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "ad655c1b803eed06",
+      "type": "file",
+      "file": "MOC - Templates.md",
+      "x": 1080,
+      "y": 920,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "2cfe5e1aa019050c",
+      "type": "file",
+      "file": "Glossário.md",
+      "x": 1440,
+      "y": 920,
+      "width": 300,
+      "height": 90
+    },
+    {
+      "id": "125205a962fd5e0d",
+      "type": "group",
+      "label": "Prática e referência",
+      "color": "2",
+      "x": -40,
+      "y": 860,
+      "width": 1820,
+      "height": 190
+    },
+    {
+      "id": "9484c73d200423b7",
+      "type": "text",
+      "text": "# Git e GitHub\n**Do zero ao avançado**\n\nSiga a ordem das setas. Clique em um MOC para abrir a pasta.",
+      "x": 660,
+      "y": -120,
+      "width": 420,
+      "height": 160,
+      "color": "3"
+    },
+    {
+      "id": "106a6c241b8797f5",
+      "type": "file",
+      "file": "Git-GitHub-Vault/00 - Início/Home - Git e GitHub.md",
+      "x": 0,
+      "y": -100,
+      "width": 300,
+      "height": 120,
+      "color": "3"
+    },
+    {
+      "id": "ad8a6a69b39f09ca",
+      "type": "file",
+      "file": "Git-GitHub-Vault/00 - Início/Trilha de aprendizado - Git e GitHub.md",
+      "x": 1500,
+      "y": -100,
+      "width": 300,
+      "height": 120,
+      "color": "3"
+    }
+  ],
+  "edges": [
+    {
+      "id": "fc5735f08c453e9d",
+      "fromNode": "9499bf5224e3ee66",
+      "fromSide": "right",
+      "toNode": "84485899f7d2276e",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "f2113fb8fc018bac",
+      "fromNode": "84485899f7d2276e",
+      "fromSide": "right",
+      "toNode": "64ee170311cc48ce",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "d41dc1eadfcb7090",
+      "fromNode": "64ee170311cc48ce",
+      "fromSide": "right",
+      "toNode": "458c7a51946b0524",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "b46d62814c995b26",
+      "fromNode": "458c7a51946b0524",
+      "fromSide": "right",
+      "toNode": "3f654a592908a897",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "10d07a05ac01564a",
+      "fromNode": "3f654a592908a897",
+      "fromSide": "right",
+      "toNode": "d62b5abda3eee36d",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "9db4a8991b5bf0fe",
+      "fromNode": "c3bcc61b48347ff3",
+      "fromSide": "right",
+      "toNode": "dc58ac81779d66e5",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "2cf8b18dd372a0ff",
+      "fromNode": "dc58ac81779d66e5",
+      "fromSide": "right",
+      "toNode": "8164fcc967deb241",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "bdbc555507861c37",
+      "fromNode": "8164fcc967deb241",
+      "fromSide": "right",
+      "toNode": "0f0d24b46a223a70",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "d0b1844d53b9842e",
+      "fromNode": "0f0d24b46a223a70",
+      "fromSide": "right",
+      "toNode": "81f6979f739e1d25",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "573d10da5d59698f",
+      "fromNode": "fa4999003973755d",
+      "fromSide": "right",
+      "toNode": "1f540a1e1a396297",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "72764d2f943f16b2",
+      "fromNode": "1f540a1e1a396297",
+      "fromSide": "right",
+      "toNode": "931d56540fa8be83",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "43c79c91e87e8422",
+      "fromNode": "931d56540fa8be83",
+      "fromSide": "right",
+      "toNode": "c326a0265d80b271",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "c16915304fc429df",
+      "fromNode": "c326a0265d80b271",
+      "fromSide": "right",
+      "toNode": "09b26ba349e190e9",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "db3ac8a3aba3c41d",
+      "fromNode": "d62b5abda3eee36d",
+      "fromSide": "bottom",
+      "toNode": "c3bcc61b48347ff3",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "compartilhar"
+    },
+    {
+      "id": "d6d753e4781e473f",
+      "fromNode": "81f6979f739e1d25",
+      "fromSide": "bottom",
+      "toNode": "fa4999003973755d",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "automatizar"
+    },
+    {
+      "id": "55003af13c44a7ff",
+      "fromNode": "09b26ba349e190e9",
+      "fromSide": "bottom",
+      "toNode": "2a8f4e759ba3fed2",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "praticar"
+    },
+    {
+      "id": "1f7d2607b5362f37",
+      "fromNode": "2a8f4e759ba3fed2",
+      "fromSide": "right",
+      "toNode": "84ca5ba6217d273b",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "9a67686c96cec326",
+      "fromNode": "84ca5ba6217d273b",
+      "fromSide": "right",
+      "toNode": "86ddba3b87f74ab3",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "45089c838b079d03",
+      "fromNode": "86ddba3b87f74ab3",
+      "fromSide": "right",
+      "toNode": "ad655c1b803eed06",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "171def39ea68e6c2",
+      "fromNode": "ad655c1b803eed06",
+      "fromSide": "right",
+      "toNode": "2cfe5e1aa019050c",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "cac5c1c2b26ca96a",
+      "fromNode": "106a6c241b8797f5",
+      "fromSide": "bottom",
+      "toNode": "9499bf5224e3ee66",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "começar"
+    }
+  ]
+}

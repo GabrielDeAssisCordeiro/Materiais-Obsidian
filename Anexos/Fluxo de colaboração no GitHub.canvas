@@ -1,0 +1,417 @@
+{
+  "nodes": [
+    {
+      "id": "ffb15f1617630fa4",
+      "type": "text",
+      "text": "## 1. Issue\nPlaneje: abra uma issue com contexto e critérios (`#12`).",
+      "x": 0,
+      "y": 0,
+      "width": 340,
+      "height": 150,
+      "color": "2"
+    },
+    {
+      "id": "c4e092d6efd32279",
+      "type": "file",
+      "file": "Git-GitHub-Vault/11 - Issues e Projects/Issues.md",
+      "x": 0,
+      "y": 230,
+      "width": 340,
+      "height": 110
+    },
+    {
+      "id": "82d6fca01197cdec",
+      "type": "text",
+      "text": "## 2. Branch\n`git switch -c feature/12-busca` a partir da `main` atualizada.",
+      "x": 400,
+      "y": 0,
+      "width": 340,
+      "height": 150,
+      "color": "4"
+    },
+    {
+      "id": "44dc7927e335ca7c",
+      "type": "file",
+      "file": "Git-GitHub-Vault/04 - Branches e Merge/git switch.md",
+      "x": 400,
+      "y": 230,
+      "width": 340,
+      "height": 110
+    },
+    {
+      "id": "4fad5567be9cb8c8",
+      "type": "text",
+      "text": "## 3. Commits\n`git add -p` e `git commit` com mensagens claras.",
+      "x": 800,
+      "y": 0,
+      "width": 340,
+      "height": 150,
+      "color": "4"
+    },
+    {
+      "id": "eb34dae8220b9d51",
+      "type": "file",
+      "file": "Git-GitHub-Vault/15 - Boas Práticas/Mensagens de commit.md",
+      "x": 800,
+      "y": 230,
+      "width": 340,
+      "height": 110
+    },
+    {
+      "id": "76233e5924fcb1bc",
+      "type": "text",
+      "text": "## 4. Push\n`git push -u origin feature/12-busca`",
+      "x": 1200,
+      "y": 0,
+      "width": 340,
+      "height": 150,
+      "color": "4"
+    },
+    {
+      "id": "706b31b5f1c166fb",
+      "type": "file",
+      "file": "Git-GitHub-Vault/07 - Repositórios Remotos/git push.md",
+      "x": 1200,
+      "y": 230,
+      "width": 340,
+      "height": 110
+    },
+    {
+      "id": "ba3efc3e6b773161",
+      "type": "text",
+      "text": "## 5. Pull Request\nAbra o PR com `Closes #12`. Pode ser *draft*.",
+      "x": 1600,
+      "y": 0,
+      "width": 340,
+      "height": 150,
+      "color": "5"
+    },
+    {
+      "id": "d81526dae637573f",
+      "type": "file",
+      "file": "Git-GitHub-Vault/09 - Pull Requests e Code Review/Criando um Pull Request.md",
+      "x": 1600,
+      "y": 230,
+      "width": 340,
+      "height": 110
+    },
+    {
+      "id": "a53900a2b696f51b",
+      "type": "text",
+      "text": "## 6. CI\nGitHub Actions roda lint e testes.",
+      "x": 2000,
+      "y": 0,
+      "width": 340,
+      "height": 150,
+      "color": "6"
+    },
+    {
+      "id": "66f4d640548c3649",
+      "type": "file",
+      "file": "Git-GitHub-Vault/12 - GitHub Actions/CI na prática - testes e lint.md",
+      "x": 2000,
+      "y": 230,
+      "width": 340,
+      "height": 110
+    },
+    {
+      "id": "4c248ef489646c3f",
+      "type": "text",
+      "text": "## 7. Revisão\nComentários, sugestões e *Approve*.",
+      "x": 2400,
+      "y": 0,
+      "width": 340,
+      "height": 150,
+      "color": "5"
+    },
+    {
+      "id": "14335dfdcbe79530",
+      "type": "file",
+      "file": "Git-GitHub-Vault/09 - Pull Requests e Code Review/Code review.md",
+      "x": 2400,
+      "y": 230,
+      "width": 340,
+      "height": 110
+    },
+    {
+      "id": "211c3e7a85371531",
+      "type": "text",
+      "text": "## 8. Merge\n*Squash and merge* com a branch protegida.",
+      "x": 2800,
+      "y": 0,
+      "width": 340,
+      "height": 150,
+      "color": "5"
+    },
+    {
+      "id": "399e8f0aa4520990",
+      "type": "file",
+      "file": "Git-GitHub-Vault/09 - Pull Requests e Code Review/Estratégias de merge em Pull Requests.md",
+      "x": 2800,
+      "y": 230,
+      "width": 340,
+      "height": 110
+    },
+    {
+      "id": "842f0097493a9583",
+      "type": "text",
+      "text": "## 9. Release\nTag `vX.Y.Z` e GitHub Release.",
+      "x": 3200,
+      "y": 0,
+      "width": 340,
+      "height": 150,
+      "color": "1"
+    },
+    {
+      "id": "bc0991f2108eb706",
+      "type": "file",
+      "file": "Git-GitHub-Vault/07 - Repositórios Remotos/Releases com tags e GitHub Releases.md",
+      "x": 3200,
+      "y": 230,
+      "width": 340,
+      "height": 110
+    },
+    {
+      "id": "448725115a83c589",
+      "type": "file",
+      "file": "Git-GitHub-Vault/08 - GitHub Fundamentos/Forks.md",
+      "x": 0,
+      "y": -330,
+      "width": 340,
+      "height": 110,
+      "color": "3"
+    },
+    {
+      "id": "20f6c27311d51d9c",
+      "type": "text",
+      "text": "### Sem permissão de escrita?\nFaça **fork**, trabalhe no seu fork e abra o PR para o repositório original (`upstream`).",
+      "x": 400,
+      "y": -330,
+      "width": 400,
+      "height": 110,
+      "color": "3"
+    },
+    {
+      "id": "02a42284998e2ce6",
+      "type": "file",
+      "file": "Git-GitHub-Vault/09 - Pull Requests e Code Review/Proteção de branch e rulesets.md",
+      "x": 2800,
+      "y": 430,
+      "width": 340,
+      "height": 110,
+      "color": "5"
+    },
+    {
+      "id": "ab6c040066603ef2",
+      "type": "file",
+      "file": "Git-GitHub-Vault/09 - Pull Requests e Code Review/CODEOWNERS.md",
+      "x": 2400,
+      "y": 430,
+      "width": 340,
+      "height": 110,
+      "color": "5"
+    },
+    {
+      "id": "4e1df3d256693afb",
+      "type": "text",
+      "text": "# Fluxo de colaboração no GitHub\nDa ideia à release, no estilo **GitHub Flow**. Os cartões inferiores abrem as notas de cada etapa; as setas curvas mostram os ciclos de correção.",
+      "x": 0,
+      "y": -560,
+      "width": 760,
+      "height": 150,
+      "color": "6"
+    },
+    {
+      "id": "e5bb23797bfea314",
+      "type": "file",
+      "file": "Git-GitHub-Vault/10 - Fluxos de Trabalho/GitHub Flow.md",
+      "x": 820,
+      "y": -560,
+      "width": 340,
+      "height": 110
+    }
+  ],
+  "edges": [
+    {
+      "id": "223a274063076f84",
+      "fromNode": "ffb15f1617630fa4",
+      "fromSide": "bottom",
+      "toNode": "c4e092d6efd32279",
+      "toSide": "top"
+    },
+    {
+      "id": "9a0f8cacc9101a4c",
+      "fromNode": "82d6fca01197cdec",
+      "fromSide": "bottom",
+      "toNode": "44dc7927e335ca7c",
+      "toSide": "top"
+    },
+    {
+      "id": "39259a9f3ce6f480",
+      "fromNode": "4fad5567be9cb8c8",
+      "fromSide": "bottom",
+      "toNode": "eb34dae8220b9d51",
+      "toSide": "top"
+    },
+    {
+      "id": "465d6191ce77a772",
+      "fromNode": "76233e5924fcb1bc",
+      "fromSide": "bottom",
+      "toNode": "706b31b5f1c166fb",
+      "toSide": "top"
+    },
+    {
+      "id": "e1f30cd0a5a22309",
+      "fromNode": "ba3efc3e6b773161",
+      "fromSide": "bottom",
+      "toNode": "d81526dae637573f",
+      "toSide": "top"
+    },
+    {
+      "id": "b19edb3b0bd02362",
+      "fromNode": "a53900a2b696f51b",
+      "fromSide": "bottom",
+      "toNode": "66f4d640548c3649",
+      "toSide": "top"
+    },
+    {
+      "id": "6512521423bbb59b",
+      "fromNode": "4c248ef489646c3f",
+      "fromSide": "bottom",
+      "toNode": "14335dfdcbe79530",
+      "toSide": "top"
+    },
+    {
+      "id": "d7f2299649c9ecc2",
+      "fromNode": "211c3e7a85371531",
+      "fromSide": "bottom",
+      "toNode": "399e8f0aa4520990",
+      "toSide": "top"
+    },
+    {
+      "id": "0dfc6b448d786994",
+      "fromNode": "842f0097493a9583",
+      "fromSide": "bottom",
+      "toNode": "bc0991f2108eb706",
+      "toSide": "top"
+    },
+    {
+      "id": "a702595f1983f65d",
+      "fromNode": "ffb15f1617630fa4",
+      "fromSide": "right",
+      "toNode": "82d6fca01197cdec",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "0d5fe4f79462043c",
+      "fromNode": "82d6fca01197cdec",
+      "fromSide": "right",
+      "toNode": "4fad5567be9cb8c8",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "1f739731c1d673ac",
+      "fromNode": "4fad5567be9cb8c8",
+      "fromSide": "right",
+      "toNode": "76233e5924fcb1bc",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "9c8689730d38f981",
+      "fromNode": "76233e5924fcb1bc",
+      "fromSide": "right",
+      "toNode": "ba3efc3e6b773161",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "2a5c93e13fa91869",
+      "fromNode": "ba3efc3e6b773161",
+      "fromSide": "right",
+      "toNode": "a53900a2b696f51b",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "a3fea1b5522935f1",
+      "fromNode": "a53900a2b696f51b",
+      "fromSide": "right",
+      "toNode": "4c248ef489646c3f",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "90cb90c2afe0b3f3",
+      "fromNode": "4c248ef489646c3f",
+      "fromSide": "right",
+      "toNode": "211c3e7a85371531",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "669c469a211c7e4b",
+      "fromNode": "211c3e7a85371531",
+      "fromSide": "right",
+      "toNode": "842f0097493a9583",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "0f7818d05dfd5ad9",
+      "fromNode": "a53900a2b696f51b",
+      "fromSide": "top",
+      "toNode": "4fad5567be9cb8c8",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "CI falhou: corrigir"
+    },
+    {
+      "id": "9c52e9a6e789499d",
+      "fromNode": "4c248ef489646c3f",
+      "fromSide": "top",
+      "toNode": "4fad5567be9cb8c8",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "pedido de ajustes"
+    },
+    {
+      "id": "cb308f4d11826073",
+      "fromNode": "20f6c27311d51d9c",
+      "fromSide": "left",
+      "toNode": "448725115a83c589",
+      "toSide": "right",
+      "toEnd": "arrow",
+      "label": "veja"
+    },
+    {
+      "id": "5bbd36bd4ee896f4",
+      "fromNode": "448725115a83c589",
+      "fromSide": "bottom",
+      "toNode": "82d6fca01197cdec",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "cria branch no fork"
+    },
+    {
+      "id": "dbfd3b1019bee974",
+      "fromNode": "02a42284998e2ce6",
+      "fromSide": "top",
+      "toNode": "211c3e7a85371531",
+      "toSide": "bottom",
+      "toEnd": "arrow",
+      "label": "exige PR + CI"
+    },
+    {
+      "id": "cce87f98e161ab5a",
+      "fromNode": "ab6c040066603ef2",
+      "fromSide": "top",
+      "toNode": "4c248ef489646c3f",
+      "toSide": "bottom",
+      "toEnd": "arrow",
+      "label": "revisores automáticos"
+    }
+  ]
+}

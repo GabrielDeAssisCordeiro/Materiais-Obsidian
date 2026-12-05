@@ -1,0 +1,409 @@
+# Mapeamento de incorporação: Git e GitHub
+# Segue _modelo.yml. Fase 3 aprovada em 2026-12-02; reescrito no formato do modelo em 2026-12-03.
+
+# ── Identificação ─────────────────────────────────────────────────────────────
+nome: "Git e GitHub"
+pasta: "Git-GitHub-Vault"
+rotulo_readme: "Git e GitHub"
+rotulo_glossario: "Git e GitHub"
+cor_grafo: "0xF05032"             # laranja do logo do Git; conferir na Fase 6 contra os grupos já usados em .obsidian/graph.json
+
+# ── Estrutura de pastas ────────────────────────────────────────────────────────
+# Wrapper "Git-GitHub-Material-de-Estudos" ignorado (as pastas abaixo estão dentro dele).
+# "Templates" e canvases são tratados pelo script (Fase 4, passo 5).
+pastas:
+  00 - Início: 00 - Início
+  01 - Fundamentos: 01 - Fundamentos
+  02 - Configuração: 02 - Configuração
+  03 - Fluxo Básico: 03 - Fluxo Básico
+  04 - Branches e Merge: 04 - Branches e Merge
+  05 - Rebase e Histórico: 05 - Rebase e Histórico
+  06 - Desfazendo Mudanças: 06 - Desfazendo Mudanças
+  07 - Repositórios Remotos: 07 - Repositórios Remotos
+  08 - GitHub Fundamentos: 08 - GitHub Fundamentos
+  09 - Pull Requests e Code Review: 09 - Pull Requests e Code Review
+  10 - Fluxos de Trabalho: 10 - Fluxos de Trabalho
+  11 - Issues e Projects: 11 - Issues e Projects
+  12 - GitHub Actions: 12 - GitHub Actions
+  13 - Segurança: 13 - Segurança
+  14 - Git Avançado: 14 - Git Avançado
+  15 - Boas Práticas: 15 - Boas Práticas
+  16 - Solução de Problemas: 16 - Solução de Problemas
+  17 - Projetos Práticos: 17 - Projetos Práticos
+  18 - Exercícios: 18 - Exercícios
+  Anexos: 19 - Referências
+
+# ── Propriedades ──────────────────────────────────────────────────────────────
+sufixo_colisoes: " - Git e GitHub"
+
+caixa_titulos: "sentence case"
+
+# 39 notas com tipo "comando" (fora do vocabulário do README) -> conceito (decisão aprovada).
+tipo:
+  "comando": "conceito"
+
+nivel:
+  "iniciante": "iniciante"
+  "intermediário": "intermediario"
+  "avançado": "avancado"
+
+# Todas as tags de origem estão listadas; null = remover (ver observacoes, item 7).
+tags:
+  2fa: seguranca
+  a-z: referencia
+  actions: actions
+  add: fluxo-basico
+  advisories: seguranca
+  alias: configuracao
+  amend: rebase
+  anexos: git
+  arquitetura: boas-praticas
+  arquivos: solucao-de-problemas
+  arquivos-grandes: git-avancado
+  artefatos: actions
+  assinatura: seguranca
+  atualizar: pull-request
+  autenticacao: seguranca
+  automacao: actions
+  avancado: null
+  basico: fundamentos
+  bisect: git-avancado
+  bitbucket: fundamentos
+  blame: historico
+  boas-praticas: boas-praticas
+  branch: branches
+  branch-protection: pull-request
+  branches: branches
+  busca: historico
+  cache: actions
+  cd: actions
+  changelog: release
+  chaves: seguranca
+  cheatsheet: cheat-sheet
+  checklist: boas-praticas
+  checkout: branches
+  cherry-pick: git-avancado
+  ci: actions
+  ci-cd: actions
+  clean: desfazer
+  cli: github
+  clone: fluxo-basico
+  code-review: pull-request
+  codeowners: pull-request
+  codeql: seguranca
+  colaboracao: workflow
+  comando: null
+  comandos: referencia
+  commit: commit
+  commitlint: boas-praticas
+  commits: commit
+  composite: actions
+  comunidade: github
+  conceito: null
+  conceitos: exercicios
+  configuracao: configuracao
+  conflito: merge
+  conta: github
+  contribuicao: open-source
+  controle-de-versao: fundamentos
+  conventional-commits: boas-praticas
+  credenciais: seguranca
+  crlf: configuracao
+  debug: solucao-de-problemas
+  decisao: workflow
+  dependabot: seguranca
+  dependencias: seguranca
+  deploy: actions
+  depuracao: solucao-de-problemas
+  desempenho: solucao-de-problemas
+  desfazer: desfazer
+  detached-head: branches
+  diagnostico: solucao-de-problemas
+  diff: fluxo-basico
+  discussions: github
+  editor: configuracao
+  environments: actions
+  equipe: workflow
+  eventos: actions
+  exercicio: exercicios
+  exercicios: exercicios
+  extra: git
+  fast-forward: branches
+  ferramentas: fundamentos
+  fetch: remoto
+  filter-repo: seguranca
+  fixup: rebase
+  fluxo: workflow
+  fluxo-basico: fluxo-basico
+  fluxo-de-trabalho: workflow
+  force-push: rebase
+  fork: open-source
+  fundamentos: fundamentos
+  gabarito: exercicios
+  gh: github
+  git: git
+  git-config: configuracao
+  git-flow: workflow
+  git-interno: fundamentos
+  gitconfig: configuracao
+  github: github
+  github-cli: github
+  github-flow: workflow
+  github-pages: github
+  gitignore: fluxo-basico
+  gitlab: fundamentos
+  glossario: git
+  gpg: seguranca
+  gui: fundamentos
+  guia: null
+  hash: fundamentos
+  head: branches
+  historia: fundamentos
+  historico: historico
+  home: git
+  hooks: git-avancado
+  hotfix: workflow
+  html: github
+  https: seguranca
+  identidade: configuracao
+  index: fluxo-basico
+  iniciante: null
+  inicio: git
+  init: fluxo-basico
+  injecao: seguranca
+  instalacao: fundamentos
+  interativo: rebase
+  intermediario: null
+  issues: issues
+  jobs: actions
+  kanban: issues
+  labels: issues
+  legado: branches
+  lfs: git-avancado
+  licenca: github
+  line-endings: configuracao
+  links: referencia
+  lint: actions
+  linux: fundamentos
+  log: fluxo-basico
+  macos: fundamentos
+  main: configuracao
+  manutencao: issues
+  markdown: markdown
+  matrix: actions
+  mensagem: commit
+  merge: merge
+  mermaid: markdown
+  milestones: issues
+  moc: null
+  monorepo: git-avancado
+  mv: fluxo-basico
+  niveis: configuracao
+  nomes: boas-praticas
+  objetos: fundamentos
+  obsidian: markdown
+  'on': null
+  'True': null
+  open-source: open-source
+  organizacao: github
+  origin: remoto
+  pages: github
+  passkey: seguranca
+  pat: seguranca
+  perfil: github
+  permissoes: seguranca
+  planejamento: issues
+  portfolio: github
+  pratica: projetos
+  produtividade: configuracao
+  projects: issues
+  projeto: projetos
+  projeto-final: exercicios
+  projetos: projetos
+  pull: remoto
+  pull-request: pull-request
+  push: remoto
+  python: null
+  quiz: exercicios
+  readme: github
+  rebase: rebase
+  recuperacao: desfazer
+  recursos: referencia
+  referencia: referencia
+  reflog: desfazer
+  release: release
+  release-please: release
+  remote: remoto
+  remoto: remoto
+  repositorio: github
+  reset: desfazer
+  restore: desfazer
+  reutilizacao: actions
+  revert: desfazer
+  rm: fluxo-basico
+  runners: actions
+  secrets: actions
+  security-md: seguranca
+  segredos: seguranca
+  seguranca: seguranca
+  seguranca-do-historico: historico
+  semver: release
+  sha: fundamentos
+  shell: fundamentos
+  show: fluxo-basico
+  simulado: exercicios
+  site: github
+  snapshots: fundamentos
+  solucao-de-problemas: solucao-de-problemas
+  sparse-checkout: git-avancado
+  squash: rebase
+  ssh: seguranca
+  staging: fluxo-basico
+  stash: git-avancado
+  status: fluxo-basico
+  submodule: git-avancado
+  switch: branches
+  tag: release
+  tags: release
+  tamanho: solucao-de-problemas
+  template: template
+  templates: template
+  terminal: fundamentos
+  testes: actions
+  token: seguranca
+  tracking: remoto
+  triagem: issues
+  trilha: git
+  trunk-based: workflow
+  upstream: remoto
+  user: configuracao
+  utilitarios: git-avancado
+  variaveis: actions
+  vazamento: seguranca
+  vcs: fundamentos
+  versao: release
+  windows: fundamentos
+  workflow: workflow
+  worktree: git-avancado
+  yaml: actions
+
+# ── Arquivos descartados (Fase 1, lista confirmada) ───────────────────────────
+# Ficam em _entrada; nada é apagado. Home, Trilhas e MOC 00 NÃO são descartados (ver observacoes, item 4).
+descartados:
+  - "00 - Início/Como usar o vault.md"
+  - "Templates/MOC Templates.md"
+  - "Anexos/MOC Anexos.md"
+
+# ── Glossário ─────────────────────────────────────────────────────────────────
+glossario_interno: "00 - Início/Glossário.md"
+
+# Seção ## "Git e GitHub"; tópicos ### agrupam os 80 termos do glossário interno (A-Z hoje).
+glossario_topicos:
+  - "Fundamentos e objetos do Git"
+  - "Branches, merge e rebase"
+  - "Histórico e desfazer mudanças"
+  - "Repositórios remotos"
+  - "GitHub: colaboração"
+  - "GitHub Actions e automação"
+  - "Segurança e autenticação"
+  - "Git avançado"
+
+# ── Duplicados ────────────────────────────────────────────────────────────────
+# A tabela de similaridade da Fase 2 original era falsa; estes pares vêm de grep no vault principal.
+duplicados:
+  - nome_novo: git tag
+    nome_existente: Tags
+    material_existente: Obsidian-Vault
+    acao: ligar
+    nota: Obsidian-Vault/03 - Links e Organização/Tags. Conflito era com o NOME da nota existente; o alias "Tags" da nota nova é removido (ver observacoes).
+  - nome_novo: O que é GitHub Actions
+    nome_existente: GitHub Actions
+    material_existente: Ciberseguranca-Vault
+    acao: ligar
+    nota: Ciberseguranca-Vault/02 - Integração de Ferramentas/06 - DevSecOps e CI-CD/GitHub Actions. Alias "GitHub Actions" da nota nova é removido.
+  - nome_novo: Vazamento de segredos e credenciais
+    nome_existente: Secret Scanning
+    material_existente: Ciberseguranca-Vault
+    acao: ligar
+    nota: Ciberseguranca-Vault/03 - Automação de Segurança/05 - DevSecOps/Secret Scanning. Alias "secret scanning" da nota nova é removido.
+  - nome_novo: Simulado prático final
+    nome_existente: Projeto Final
+    material_existente: Jailbreaking-Vault
+    acao: ignorar
+    nota: Homônimo só no alias "Projeto final" (Git x Jailbreaking). Sem ligação; só remover o alias. Se preferir "Veja também", trocar para ligar.
+  - nome_novo: Cheat Sheet - Markdown, callouts e Mermaid
+    nome_existente: Cheat Sheet - Markdown
+    material_existente: Obsidian-Vault
+    acao: ligar
+    nota: 'Nome original da nota nova: "Cheatsheet - Markdown, callouts e Mermaid" (renomeada pelo prefixo). Existente em Obsidian-Vault/13 - Referência. Alias "Cheatsheet Markdown" removido.'
+  - nome_novo: Git hooks
+    nome_existente: Pré-commit Hooks
+    material_existente: Ciberseguranca-Vault
+    acao: ligar
+    nota: Ligação extra aprovada em 2026-12-02. Existente em 02 - Integração de Ferramentas/06 - DevSecOps e CI-CD.
+  - nome_novo: Vazamento de segredos e credenciais
+    nome_existente: Gestão de Segredos
+    material_existente: Ciberseguranca-Vault
+    acao: ligar
+    nota: Ligação extra aprovada em 2026-12-02. Existente em 03 - Automação de Segurança/02 - Arquitetura e Ferramentas.
+  - nome_novo: Dependabot e alertas de segurança
+    nome_existente: Integração com SAST e SCA - Semgrep SonarQube Dependabot e Snyk
+    material_existente: Ciberseguranca-Vault
+    acao: ligar
+    nota: Ligação extra aprovada em 2026-12-02. Existente em 02 - Integração de Ferramentas/05 - Integração com Ferramentas de Segurança.
+  - nome_novo: git push
+    nome_existente: Sincronizar com Git
+    material_existente: Obsidian-Vault
+    acao: ligar
+    nota: Ligação extra aprovada em 2026-12-02. Nota nova "git push" escolhida por Claude (nenhuma nota do Git-GitHub trata de sincronizar vault do Obsidian); trocar se preferir outra. Existente em 09 - Sync e Publish.
+  - nome_novo: git push
+    nome_existente: Obsidian Git
+    material_existente: Obsidian-Vault
+    acao: ligar
+    nota: Ligação extra aprovada em 2026-12-02. Mesma nota nova da linha anterior. Existente em 07 - Plugins da Comunidade.
+
+# ── Observações ───────────────────────────────────────────────────────────────
+observacoes: |
+  Decisões deste vault (Fase 3 aprovada em 2026-12-02; formato conforme _modelo.yml).
+
+  1. O _modelo.yml não tem campos para os itens 2 a 7 abaixo. Eles ficam registrados aqui e devem ser conferidos
+     no dry-run da Fase 4; o que o script não aplicar sozinho é feito por script complementar.
+
+  2. Renomeações (links, titulo e H1 reescritos; nome antigo vira alias):
+     - Parênteses proibidos em nomes: "git checkout (legado)" -> "git checkout - legado";
+       "Referência de comandos Git (A-Z)" -> "Referência de comandos Git - A-Z";
+       "Autenticação em dois fatores (2FA)" -> "Autenticação em dois fatores - 2FA";
+       "Gatilhos (on)" -> "Gatilhos - on"; "GitHub CLI (gh)" -> "GitHub CLI - gh".
+     - "Exercícios - Nível 1 (Iniciante)" / "Nível 2 (Intermediário)" / "Nível 3 (Avançado)"
+       -> "Exercícios - Iniciante - Git e GitHub" / "Exercícios - Intermediário - Git e GitHub" / "Exercícios - Avançado - Git e GitHub".
+     - 6 notas "Cheatsheet - X" -> "Cheat Sheet - X" (Branches, merge e rebase; Comandos essenciais; Desfazer e recuperar;
+       GitHub Actions; GitHub CLI; Markdown, callouts e Mermaid).
+     - "Template - Nota de comando" colide com "Template - nota de comando" (Docker-Vault, específico de Docker): fica com o
+       sufixo de colisão -> "Template - Nota de comando - Git e GitHub".
+
+  3. Aliases a remover das notas novas (o validador comparou também com aliases de notas existentes: 27 no total):
+     a lista completa, nota por nota, está em _meta/incorporacao/Git-GitHub.pos.yml (aliases_remover).
+     Alias "Git hooks" da nota EXISTENTE "Pré-commit Hooks" (Ciberseguranca-Vault) também é removido (decisão 3a, 2026-12-03).
+
+  4. 00 - Início (aprovado): reaproveitar o corpo para não perder texto.
+     "🏠 Home.md" -> "Home - Git e GitHub"; "Trilhas de estudo.md" -> "Trilha de aprendizado - Git e GitHub";
+     "MOC 00 - Início.md" -> seção do "Índice - Git e GitHub". Se novo_material.py gerar notas vazias, o texto original fica em _entrada e a Fase 5 recompõe.
+     Links para notas descartadas: "Como usar o vault" -> remover o link e manter o texto; "[[Glossário]]" -> Glossário da raiz;
+     "[[MOC Templates]]" -> "[[MOC - Templates]]"; "[[MOC Anexos]]" -> "[[MOC - Anexos]]".
+
+  5. Pasta "Anexos" de origem: as 9 notas de referência (cheat sheets, Referência de configuração, Links oficiais etc.) vão para
+     "19 - Referências" dentro de Git-GitHub-Vault, NÃO para Anexos/ da raiz. Conferir no dry-run, porque o script pode tratar
+     uma pasta chamada Anexos como pasta de anexos. Só os 2 canvases vão para Anexos/ da raiz (36 nós de arquivo a reescrever:
+     Mapa geral de Git.canvas = 23, Fluxo de colaboração no GitHub.canvas = 13).
+
+  6. Templates (4 + MOC Templates descartado): vão para Templates/ da raiz, com {{title}} e {{date}} intocados.
+
+  7. Tags: como "tags não listadas são mantidas", TODAS as 236 tags de origem estão listadas. `null` = remover.
+     Removidas: guia, comando, conceito, moc, iniciante, intermediario, avancado (repetem tipo/nivel), python e on.
+   O script lê a tag `on` como a string 'True'; por isso o mapa tem 'on' e 'True' com null.
+     Demais tags de uso único viram um dos 28 temas amplos. A tag `on` (Gatilhos) vira booleano True em YAML 1.1: ler o frontmatter
+     com loader que preserve strings. Notas que ficam sem tag: só "MOC 14 - Git Avançado" (MOCs do vault principal também têm tags vazias).
+     Confirmar no dry-run se o script aceita `null` como remoção.
+
+  8. Análise (Fase 2): a análise original estava com defeitos (532 links "quebrados" e tabela de duplicados falsa);
+     o analisar_vault_novo.py foi corrigido em 2026-12-03 e agora dá 0 links quebrados nas 203 notas.

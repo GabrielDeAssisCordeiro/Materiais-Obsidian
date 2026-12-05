@@ -91,3 +91,7 @@ Ao registrar eventos, mascare qualquer campo sensível antes de escrever em log.
 [[Infrastructure as Code]], [[Segurança em Pipelines CI-CD]], [[Orquestração via APIs]], [[Governança da Automação]].
 - [[Gerenciamento de segredos]] — mesmo assunto, visão de Docker
 - [[Gerenciamento de Segredos e Credenciais]] — mesmo assunto, visão de Sandbox
+
+## Veja também
+
+- [[Vazamento de segredos e credenciais]]

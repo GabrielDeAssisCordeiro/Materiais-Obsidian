@@ -1,0 +1,101 @@
+# Complemento da Fase 4 para Git-GitHub (usado por scripts/pos_incorporacao.py).
+# O incorporar_vault.py não aplica estes itens; ver _meta/incorporacao/Git-GitHub.yml (observacoes).
+pasta: "Git-GitHub-Vault"
+embrulho: "Git-GitHub-Material-de-Estudos"      # pasta extra criada dentro de Git-GitHub-Vault; o conteúdo sobe um nível
+descartados_destino: "_entrada/Git-GitHub_descartados"   # notas retiradas do vault são movidas para cá, nada é apagado
+
+# caminhos relativos a Git-GitHub-Vault depois de achatar
+descartar:
+  - "00 - Início/Como usar o vault.md"
+  - "00 - Início/Glossário - Git e GitHub.md"
+  - "19 - Referências/MOC Anexos - Git e GitHub.md"
+  - "Templates/MOC Templates - Git e GitHub.md"
+
+# nome atual (sem .md) -> nome final. O nome antigo vira alias se não conflitar.
+renomear:
+  "git checkout (legado)": "git checkout - legado"
+  "Referência de comandos Git (A-Z)": "Referência de comandos Git - A-Z"
+  "Autenticação em dois fatores (2FA)": "Autenticação em dois fatores - 2FA"
+  "Gatilhos (on)": "Gatilhos - on"
+  "GitHub CLI (gh)": "GitHub CLI - gh"
+  "Exercícios - Nível 1 (Iniciante)": "Exercícios - Iniciante - Git e GitHub"
+  "Exercícios - Nível 2 (Intermediário)": "Exercícios - Intermediário - Git e GitHub"
+  "Exercícios - Nível 3 (Avançado)": "Exercícios - Avançado - Git e GitHub"
+  "Cheatsheet - Branches, merge e rebase": "Cheat Sheet - Branches, merge e rebase"
+  "Cheatsheet - Comandos essenciais": "Cheat Sheet - Comandos essenciais"
+  "Cheatsheet - Desfazer e recuperar": "Cheat Sheet - Desfazer e recuperar"
+  "Cheatsheet - GitHub Actions": "Cheat Sheet - GitHub Actions"
+  "Cheatsheet - GitHub CLI": "Cheat Sheet - GitHub CLI"
+  "Cheatsheet - Markdown, callouts e Mermaid": "Cheat Sheet - Markdown, callouts e Mermaid"
+  "🏠 Home": "Home - Git e GitHub"
+  "Trilhas de estudo": "Trilha de aprendizado - Git e GitHub"
+  "MOC 00 - Início": "Índice - Git e GitHub"
+
+# validate_vault.py exige tipo 'trilha' e 'indice' nessas notas de 00 - Início
+tipos:
+  "Trilha de aprendizado - Git e GitHub": "trilha"
+  "Índice - Git e GitHub": "indice"
+
+# links para notas que não existem mais no vault: nome -> nome novo; null = remover o link (mantém o texto; em relacionados, apaga o item)
+links:
+  "MOC Anexos": "MOC - Anexos"
+  "MOC Templates": "MOC - Templates"
+  "MOC Anexos - Git e GitHub": "MOC - Anexos"
+  "MOC Templates - Git e GitHub": "MOC - Templates"
+  "Glossário - Git e GitHub": "Glossário"
+  "Como usar o vault": null
+
+# aliases a remover das notas novas (valem pelo nome atual ou final da nota)
+aliases_remover:
+  - {nota: "Links oficiais e recursos", alias: "recursos"}
+  - {nota: "Terminal básico para Git", alias: "linha de comando"}
+  - {nota: "Dependabot e alertas de segurança", alias: "dependabot"}
+  - {nota: "Git hooks", alias: "pre-commit"}
+  - {nota: "CI na prática - testes e lint", alias: "pipeline de ci"}
+  - {nota: "Projeto 01 - Primeiro repositório", alias: "projeto 1"}
+  - {nota: "Projeto 02 - Resolver conflito de merge", alias: "projeto 2"}
+  - {nota: "Projeto 03 - Feature branch com Pull Request", alias: "projeto 3"}
+  - {nota: "Projeto 04 - Limpar histórico com rebase interativo", alias: "projeto 4"}
+  - {nota: "Projeto 05 - Recuperar commit perdido com reflog", alias: "projeto 5"}
+  - {nota: "Projeto 06 - SSH e commits assinados", alias: "projeto 6"}
+  - {nota: "Projeto 07 - Pipeline de CI com GitHub Actions", alias: "projeto 7"}
+  - {nota: "Projeto 08 - Publicar site com GitHub Pages", alias: "projeto 8"}
+  - {nota: "Projeto 09 - Contribuir via fork em projeto open source", alias: "projeto 9"}
+  - {nota: "As três áreas do Git", alias: "index"}
+  - {nota: "Como o Git pensa - snapshots", alias: "snapshots"}
+  - {nota: "git add", alias: "staging"}
+  - {nota: "git tag", alias: "tags"}
+  - {nota: "Arquivos de saúde da comunidade", alias: "security.md"}
+  - {nota: "Labels", alias: "rótulos"}
+  - {nota: "Labels", alias: "etiquetas"}
+  - {nota: "O que é GitHub Actions", alias: "github actions"}
+  - {nota: "Vazamento de segredos e credenciais", alias: "secret scanning"}
+  - {nota: "Versionamento semântico e changelog", alias: "semver"}
+  - {nota: "Guia de diagnóstico", alias: "troubleshooting"}
+  - {nota: "Simulado prático final", alias: "projeto final"}
+  - {nota: "Cheat Sheet - Markdown, callouts e Mermaid", alias: "Cheatsheet Markdown"}
+
+# alias a remover de nota EXISTENTE (decisão 3a de 2026-12-03): a nota nova "Git hooks" passa a ser dona do nome
+aliases_remover_existentes:
+  - {material: "Ciberseguranca-Vault", nota: "Pré-commit Hooks", alias: "Git hooks"}
+
+tags_remover: ["True"]
+
+# canvases: movidos para Anexos/ da raiz; caminhos de arquivo reescritos como Git-GitHub-Vault/<pasta>/<nota>.md
+canvas_destino: "Anexos"
+canvas_alvos_especiais:
+  "Anexos/MOC Anexos.md": "Anexos/MOC - Anexos.md"
+  "Templates/MOC Templates.md": "MOC - Templates.md"
+  "00 - Início/Glossário.md": "Glossário.md"
+
+# "Veja também" nos dois lados (só roda com --ligar). nova = nome final da nota do Git-GitHub.
+ligar:
+  - {nova: "git tag", material: "Obsidian-Vault", existente: "Tags"}
+  - {nova: "O que é GitHub Actions", material: "Ciberseguranca-Vault", existente: "GitHub Actions"}
+  - {nova: "Vazamento de segredos e credenciais", material: "Ciberseguranca-Vault", existente: "Secret Scanning"}
+  - {nova: "Cheat Sheet - Markdown, callouts e Mermaid", material: "Obsidian-Vault", existente: "Cheat Sheet - Markdown"}
+  - {nova: "Git hooks", material: "Ciberseguranca-Vault", existente: "Pré-commit Hooks"}
+  - {nova: "Vazamento de segredos e credenciais", material: "Ciberseguranca-Vault", existente: "Gestão de Segredos"}
+  - {nova: "Dependabot e alertas de segurança", material: "Ciberseguranca-Vault", existente: "Integração com SAST e SCA - Semgrep SonarQube Dependabot e Snyk"}
+  - {nova: "git push", material: "Obsidian-Vault", existente: "Sincronizar com Git"}
+  - {nova: "git push", material: "Obsidian-Vault", existente: "Obsidian Git"}

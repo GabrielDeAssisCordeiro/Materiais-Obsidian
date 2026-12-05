@@ -40,6 +40,7 @@ Em properties **não** se usa `#` ([[Propriedades padrão]]).
 ## Veja também
 - [[Properties]]
 - [[Nomenclatura de propriedades]]
+- [[git tag]]
 
 ## Exercício
 Aplique a tag `#revisar` a três notas e liste-as pela busca.

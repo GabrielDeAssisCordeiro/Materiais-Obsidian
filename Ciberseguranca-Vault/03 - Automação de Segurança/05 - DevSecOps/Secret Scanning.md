@@ -90,3 +90,7 @@ A opção `--redact` evita que o valor do segredo apareça nos logs do pipeline.
 
 ## Links relacionados
 [[SAST]], [[Laboratório 04 - Rotação de Credenciais]], [[Infrastructure as Code]], [[Trilha de Auditoria]].
+
+## Veja também
+
+- [[Vazamento de segredos e credenciais]]

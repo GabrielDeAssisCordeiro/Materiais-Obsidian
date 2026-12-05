@@ -37,6 +37,7 @@ O plugin [[Obsidian Git]] automatiza commit, pull e push.
 ## Veja também
 - [[Backup]]
 - [[Conflitos de sincronização]]
+- [[git push]]
 
 ## Exercício
 Inicialize um repositório no vault de teste e faça três commits.

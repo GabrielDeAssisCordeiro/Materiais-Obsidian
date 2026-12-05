@@ -122,3 +122,4 @@ curl -s -u "$SONAR_TOKEN:" \
 - [[Integração com Ticketing - Jira e GitHub Issues]]
 - [[Integração com Scanners - Nessus OpenVAS Trivy e Nuclei]]
 - [[MOC - Integração com Ferramentas de Segurança]]
+- [[Dependabot e alertas de segurança]]

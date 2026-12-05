@@ -1,6 +1,6 @@
 # Progresso — Materiais-Obsidian
 
-Histórico completo: `RELATORIO-MUDANCAS.md`. Este arquivo só guarda o estado atual, decisões e pendências.
+Histórico completo: `_meta/RELATORIO-MUDANCAS.md`. Este arquivo só guarda o estado atual, decisões e pendências.
 
 ## Estado atual
 
@@ -53,9 +53,10 @@ Histórico completo: `RELATORIO-MUDANCAS.md`. Este arquivo só guarda o estado a
 
 ## Incorporações
 
-| Material | Pasta | Fase atual | Pendências | Data |
-|---|---|---|---|---|
-| _(nenhuma incorporação registrada)_ | — | — | — | — |
+| Material   | Pasta            | Fase atual                                         | Pendências | Data |
+| ---------- | ---------------- | -------------------------------------------------- | ---------- | ---- |
+| Git-GitHub | Git-GitHub-Vault	| Fase 5 em andamento (4 de 20 pastas: 00, 01, 02 e 19)| Pastas 03–18; ajuste do Glossário no Índice na Fase 6; bugs do incorporar_vault.py | 2026-12-04 |
+| Arquitetura-de-Computadores | Arquitetura-de-Computadores-Vault | Fase 3 | A iniciar | 2026-12-05 |
 
 ## Registro
 
@@ -63,3 +64,23 @@ Histórico completo: `RELATORIO-MUDANCAS.md`. Este arquivo só guarda o estado a
 |---|---|---|
 | 2026-11-21 | Auditoria completa e aplicação dos passos 1–7 (estrutura, metadados, nomes, duplicados, pontuais, README, validador) | 2.005 → 1.998 notas |
 | 2026-11-21 | Geração do bootstrap: CLAUDE.md, _meta/, scripts/ adicionais, patch no validador | Nenhuma nota alterada |
+| 2026-12-02 | Git-GitHub, Fase 3: Git-GitHub.yml rascunhado | Nenhuma nota alterada |
+| 2026-12-02 | Git-GitHub, Fase 3: Git-GitHub.yml aprovado com decisões 1–7 e duplicados preenchidos | Nenhuma nota alterada |
+| 2026-12-02 | Git-GitHub, Fase 3 fechada: Git-GitHub.yml com 5 ligações e 4 extras aprovadas | Nenhuma nota alterada |
+| 2026-12-03 | analisar_vault_novo.py corrigido (links, similaridade, aliases, pasta embrulho) | Nenhuma nota alterada |
+| 2026-12-03 | Git-GitHub, Fase 3: Git-GitHub.yml reescrito conforme _modelo.yml | Nenhuma nota alterada |
+| 2026-12-03 | Git-GitHub: diagnóstico dos erros do validador após a Fase 4 | Nenhuma nota alterada |
+| 2026-12-03 | Git-GitHub: pos_incorporacao.py e Git-GitHub.pos.yml entregues; Git-GitHub.yml atualizado | Nenhuma nota alterada |
+| 2026-12-03 | Git-GitHub: pos_incorporacao.py com passo 4b (tipos trilha e indice) | Nenhuma nota alterada |
+| 2026-12-03 | Git-GitHub, Fase 4 fechada: pos_incorporacao.py aplicado; RELATORIO-MUDANCAS.md movido para _meta/ | 203 notas incorporadas, 2 canvases, 4 templates |
+| 2026-12-04 | Git-GitHub, Fase 5, lote 00 - Início: Home, Índice e Trilha revisados | 3 |
+| 2026-12-04 | Git-GitHub, Fase 5, lote 19 - Referências: MOC 19 - Referências criado a partir do MOC Anexos original; rodapés e títulos ajustados; Home com título Home - Git e GitHub | 12 (1 nova) |
+| 2026-12-04 | Git-GitHub, Fase 5, lotes 01 - Fundamentos e 02 - Configuração: revisados; MOC 01 com Índice em relacionados | 25 revisadas, 1 alterada |
+| 2026-12-04 | Git-GitHub, Fase 5, lotes 03 - Fluxo Básico e 04 - Branches e Merge: revisados, sem alterações | 21 revisadas, 0 alteradas |
+| 2026-12-04 | Git-GitHub, Fase 5, lotes 05 - Rebase e Histórico e 06 - Desfazendo Mudanças: revisados, sem alterações | 15 revisadas, 0 alteradas |
+| 2026-12-04 | Git-GitHub, Fase 5, lotes 07 - Repositórios Remotos e 08 - GitHub Fundamentos: "Veja também" reposicionado e relacionados completado em git tag e git push | 21 revisadas, 2 alteradas |
+| 2026-12-04 | Git-GitHub, Fase 5, lotes 09 - Pull Requests e Code Review e 10 - Fluxos de Trabalho: revisados; MOC 10 com o canvas em relacionados | 18 revisadas, 1 alterada |
+| 2026-12-04	Git-GitHub, Fase 5, lotes 11 - Issues e Projects e 12 - GitHub Actions: revisados; "Veja também" reposicionado e relacionados completado em O que é GitHub Actions	20 revisadas, 1 alterada |
+| 2026-12-04 | Git-GitHub, Fase 5, lotes 13 - Segurança e 14 - Git Avançado: revisados; "Veja também" reposicionado e relacionados completado em 3 notas | 22 revisadas, 3 alteradas |
+| 2026-12-04 | Git-GitHub, Fase 5, lotes 15 - Boas Práticas e 16 - Solução de Problemas: revisados, sem alterações | 21 revisadas, 0 alteradas |
+| 
