@@ -6,7 +6,7 @@ nome: "Git e GitHub"
 pasta: "Git-GitHub-Vault"
 rotulo_readme: "Git e GitHub"
 rotulo_glossario: "Git e GitHub"
-cor_grafo: "0xF05032"             # laranja do logo do Git; conferir na Fase 6 contra os grupos já usados em .obsidian/graph.json
+cor_grafo: "0x84CC16"             # verde-limão (rgb 8702998); 0xF05032 ficava perto do vermelho do Jailbreaking e do laranja do OpenClaw
 
 # ── Estrutura de pastas ────────────────────────────────────────────────────────
 # Wrapper "Git-GitHub-Material-de-Estudos" ignorado (as pastas abaixo estão dentro dele).

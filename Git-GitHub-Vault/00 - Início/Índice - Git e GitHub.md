@@ -25,7 +25,7 @@ relacionados:
 |---|---|
 | [[Home - Git e GitHub]] | Página inicial com o mapa de todas as pastas |
 | [[Trilha de aprendizado - Git e GitHub]] | Roteiros sugeridos por perfil e nível |
-| [[Glossário]] | Termos de Git e GitHub em ordem alfabética |
+| [[Glossário]] | Glossário do repositório, com os termos de Git e GitHub na seção [[Glossário#Git e GitHub]] |
 
 ## Mapas visuais (Canvas)
 | Canvas | Conteúdo |

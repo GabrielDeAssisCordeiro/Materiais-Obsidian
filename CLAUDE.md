@@ -12,17 +12,17 @@ Repositório: https://github.com/GabrielDeAssisCordeiro/Materiais-Obsidian (bran
 
 - **Com acesso à web:** leia arquivos individuais por `https://raw.githubusercontent.com/GabrielDeAssisCordeiro/Materiais-Obsidian/main/<caminho>` (encode espaços como `%20`). Leia só o necessário.
 - **Sem acesso à web:** peça ao usuário o lote de arquivos como anexo. Arquivos anexados são cópias de trabalho; o estado válido é sempre o de main.
-- **Nunca releia o vault inteiro.** Trabalhe por material ou pasta. O Glossário.md tem ~92 KB; use grep/sed por seção `##`, nunca carregue o arquivo inteiro.
+- **Nunca releia o vault inteiro.** Trabalhe por material ou pasta. O Glossário.md tem ~100 KB; use grep/sed por seção `##`, nunca carregue o arquivo inteiro.
 
 ## Estrutura resumida
 
 ```
 Materiais-Obsidian/
-├── <Nome>-Vault/          # 11 materiais (Assembly-Vault, Python-Vault, …)
+├── <Nome>-Vault/          # 12 materiais (Assembly-Vault, Python-Vault, …)
 │   └── 00 - Início/       # Home - X, Índice - X, Trilha de aprendizado - X (somente esses 3)
 ├── Templates/             # Template - X (todos os materiais)
 ├── Anexos/                # canvases, .base (todos os materiais)
-├── Glossário.md           # 11 seções ## por assunto, ~92 KB
+├── Glossário.md           # 12 seções ## por assunto, ~100 KB
 ├── MOC - Templates.md
 ├── README.md              # convenções, como adicionar material, tabela de materiais
 ├── scripts/               # validate_vault.py, gerar_indice.py, etc.
@@ -42,7 +42,7 @@ Materiais-Obsidian/
 
 | Situação | Regra |
 |---|---|
-| Renomear uma nota | Atualizar: wikilinks (com `\|alias` e `#âncora`), aliases no frontmatter, `titulo` e H1, caminhos em canvases (235 nós de arquivo), Índice do material, MOCs |
+| Renomear uma nota | Atualizar: wikilinks (com `\|alias` e `#âncora`), aliases no frontmatter, `titulo` e H1, caminhos em canvases (271 nós de arquivo), Índice do material, MOCs |
 | Nome de nota novo | Verificar unicidade no vault todo (sem distinção de maiúsculas e acentos) |
 | Nomes de arquivo | Sem `—` nem `()`. Separador: ` - `. Acentos em UTF-8 |
 | Tags | Só no frontmatter; sem `#tags` inline no corpo (exceto `#flashcards/…`) |

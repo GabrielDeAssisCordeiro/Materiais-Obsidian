@@ -48,4 +48,4 @@ Os cheatsheets foram escritos para caber em uma ou duas telas. No Obsidian, abra
 > Com a teoria completa, vá para os projetos: [[MOC 17 - Projetos Práticos]].
 
 ---
-⬅️ Voltar à [[Home - Git e GitHub]]
+⬅️ Voltar à [[Home - Git e GitHub]] · Anterior: [[MOC 18 - Exercícios]]

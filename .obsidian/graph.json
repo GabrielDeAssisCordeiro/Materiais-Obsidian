@@ -1,11 +1,11 @@
 {
-  "collapse-filter": false,
+  "collapse-filter": true,
   "search": "",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": false,
-  "collapse-color-groups": false,
+  "collapse-color-groups": true,
   "colorGroups": [
     {
       "query": "path:\"Assembly-Vault/\"",
@@ -83,6 +83,13 @@
         "a": 1,
         "rgb": 16347926
       }
+    },
+    {
+      "query": "path:\"Git-GitHub-Vault/\"",
+      "color": {
+        "a": 1,
+        "rgb": 8702998
+      }
     }
   ],
   "collapse-display": true,
@@ -95,6 +102,6 @@
   "repelStrength": 10.259512195122,
   "linkStrength": 1,
   "linkDistance": 252,
-  "scale": 0.1316872427983531,
+  "scale": 0.09392927902846918,
   "close": false
 }

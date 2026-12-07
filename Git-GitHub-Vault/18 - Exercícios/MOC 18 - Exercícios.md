@@ -11,6 +11,7 @@ relacionados:
   - "[[Home - Git e GitHub]]"
   - "[[MOC 17 - Projetos Práticos]]"
   - "[[MOC - Templates]]"
+  - "[[MOC 19 - Referências]]"
 ---
 # MOC 18 - Exercícios
 
@@ -81,7 +82,7 @@ flowchart LR
 - [ ] Simulado com 75+ pontos
 
 > [!tip] Próxima pasta
-> Para criar suas próprias notas e exercícios, veja [[MOC - Templates]].
+> Para consultar cheatsheets e referências, veja [[MOC 19 - Referências]]. Para criar suas próprias notas e exercícios, veja [[MOC - Templates]].
 
 ---
 ⬅️ Voltar à [[Home - Git e GitHub]] · Anterior: [[MOC 17 - Projetos Práticos]]

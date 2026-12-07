@@ -8,6 +8,11 @@ no vault principal. Use --aplicar para copiar o resultado para o vault.
 Uso:
   python scripts/incorporar_vault.py _entrada/Nome/ --mapa _meta/incorporacao/Nome.yml [--aplicar]
   --aplicar   copia a cópia transformada para o vault principal
+
+Correções (2026-12): desce sozinho na pasta embrulho do zip; `descartados` e `glossario_interno`
+valem para caminhos relativos à pasta interna; o mapa de links usa a mesma chave na gravação e na
+leitura e preserva a barra invertida de `[[Nome\\|alias]]`; `on`/`off`/`yes`/`no` no frontmatter
+continuam texto (não viram booleano); a pasta de destino não conta como "nota existente" ao reaplicar.
 """
 import argparse
 import json
@@ -36,17 +41,50 @@ PREFIXOS = {
 }
 
 
+class _Loader(yaml.SafeLoader):
+    """YAML 1.2 para booleanos: só true/false; `on`, `off`, `yes`, `no` ficam como texto."""
+
+
+_Loader.yaml_implicit_resolvers = {
+    k: [(tag, rx) for tag, rx in v if tag != "tag:yaml.org,2002:bool"]
+    for k, v in yaml.SafeLoader.yaml_implicit_resolvers.items()}
+_Loader.add_implicit_resolver("tag:yaml.org,2002:bool",
+                              re.compile(r"^(?:true|True|TRUE|false|False|FALSE)$"), list("tTfF"))
+
+
+def yload(texto):
+    return yaml.load(texto, Loader=_Loader)
+
+
+def lk(s):
+    return unicodedata.normalize("NFC", s).casefold().strip()
+
+
+def descer_embrulho(path):
+    """Se a pasta tiver uma única subpasta e nenhuma nota, usa a subpasta (pasta embrulho do zip)."""
+    while True:
+        itens = [e for e in os.listdir(path) if not e.startswith(".")]
+        pastas = [e for e in itens if os.path.isdir(os.path.join(path, e))]
+        arqs = [e for e in itens if not os.path.isdir(os.path.join(path, e))]
+        if len(pastas) == 1 and not any(a.endswith((".md", ".canvas")) for a in arqs):
+            path = os.path.join(path, pastas[0])
+        else:
+            return path
+
+
 def norm(s):
     return re.sub(r"[^a-z0-9]", "",
                   unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower())
 
 
-def load_existing_names():
+def load_existing_names(excluir=None):
+    """Nomes de notas do vault principal; `excluir` = pasta do material que está sendo (re)aplicado."""
     names = {}
     for dp, dn, fn in os.walk(ROOT):
         dn[:] = sorted(d for d in dn
                        if d not in {".obsidian", ".trash", ".git", ".github",
-                                    "scripts", "_meta", "_entrada"})
+                                    "scripts", "_meta", "_entrada"}
+                       and not (dp == ROOT and d == excluir))
         for f in fn:
             if f.endswith(".md") and f != "README.md":
                 names[norm(f[:-3])] = f[:-3]
@@ -77,9 +115,14 @@ def rewrite_links(text, mapping):
     def mask(m): codes.append(m.group(0)); return "\x00%d\x00" % (len(codes)-1)
     tm = re.sub(r"```.*?```|`[^`\n]*`", mask, text, flags=re.S)
     def rep(m):
-        k = m.group(1).strip().rstrip("\\").lower()
+        alvo = m.group(1)
+        barra = re.search(r"\\+$", alvo)
+        limpo = alvo.strip().rstrip("\\").strip()
+        prefixo, _, nome = limpo.rpartition("/")
+        k = lk(nome[:-3] if nome.lower().endswith(".md") else nome)
         if k in mapping:
-            return "[[" + mapping[k] + (m.group(2) or "") + (m.group(3) or "") + "]]"
+            novo = (prefixo + "/" if prefixo else "") + mapping[k]
+            return "[[" + novo + (barra.group(0) if barra else "") + (m.group(2) or "") + (m.group(3) or "") + "]]"
         return m.group(0)
     tm2 = WL.sub(rep, tm)
     return re.sub(r"\x00(\d+)\x00", lambda m: codes[int(m.group(1))], tm2)
@@ -154,21 +197,32 @@ def main():
                     help="copia o resultado para o vault principal")
     args = ap.parse_args()
 
-    mapa = yaml.safe_load(open(args.mapa, encoding="utf-8").read()) or {}
+    mapa = yload(open(args.mapa, encoding="utf-8").read()) or {}
     pasta_dest = mapa.get("pasta", os.path.basename(args.pasta.rstrip("/\\")))
     sufixo = mapa.get("sufixo_colisoes", " - " + mapa.get("nome", ""))
     pastas_map = mapa.get("pastas", {})
     descartados = set(mapa.get("descartados") or [])
+    if mapa.get("glossario_interno"):
+        descartados.add(mapa["glossario_interno"])   # mesclado na Fase 6; não é importado
     dups = {d["nome_novo"]: d for d in (mapa.get("duplicados") or [])}
 
-    existing = load_existing_names()
-    work = os.path.join(os.path.dirname(args.pasta.rstrip("/\\")),
-                        os.path.basename(args.pasta.rstrip("/\\")) + "_transformado")
+    # `descartados` usa os nomes ORIGINAIS das pastas; as pastas são renomeadas antes, então vale também o nome novo
+    for d in list(descartados):
+        partes = d.split("/")
+        partes[0] = pastas_map.get(partes[0], partes[0])
+        descartados.add("/".join(partes))
+
+    existing = load_existing_names(excluir=pasta_dest)
+    origem = args.pasta.rstrip("/\\")
+    work = os.path.join(os.path.dirname(origem), os.path.basename(origem) + "_transformado")
+    interna = descer_embrulho(origem)
     if os.path.exists(work): shutil.rmtree(work)
-    shutil.copytree(args.pasta, work)
+    shutil.copytree(interna, work)
+    if interna != origem:
+        print(f"Pasta embrulho ignorada: {os.path.relpath(interna, origem)}")
 
     link_map = {}  # old_lower -> new
-    stats = {"renomeados": 0, "fm": 0, "tags_inline": 0, "colisoes": 0, "erros": []}
+    stats = {"renomeados": 0, "fm": 0, "tags_inline": 0, "colisoes": 0, "descartados": 0, "erros": []}
 
     # Passo 1: renomear pastas
     for dp, dn, fn in os.walk(work, topdown=False):
@@ -185,12 +239,12 @@ def main():
             p = os.path.join(dp, f)
             rel_work = os.path.relpath(p, work).replace(os.sep, "/")
             if any(rel_work == d or rel_work.startswith(d + "/") for d in descartados):
-                os.remove(p); continue
+                os.remove(p); stats["descartados"] += 1; continue
 
             text = open(p, encoding="utf-8").read()
             m = FM.match(text)
             if not m: continue
-            try: y = yaml.safe_load(m.group(2)) or {}
+            try: y = yload(m.group(2)) or {}
             except yaml.YAMLError: stats["erros"].append(rel_work + " (YAML)"); continue
 
             body = text[m.end():]
@@ -201,11 +255,9 @@ def main():
             if nn in existing:
                 new_base = base + sufixo; new_nn = norm(new_base)
                 if new_nn in existing: stats["erros"].append(f"colisão dupla: {base}"); continue
-                link_map[nn] = new_base; new_p = os.path.join(dp, new_base + ".md")
+                link_map[lk(base)] = new_base; new_p = os.path.join(dp, new_base + ".md")
                 os.rename(p, new_p); p = new_p; f = new_base + ".md"; titulo = new_base
                 stats["colisoes"] += 1
-            else:
-                link_map[nn] = base
 
             new_y = normalizar_fm(y, mapa, titulo, body)
             # H1
@@ -235,6 +287,7 @@ def main():
     print(f"  Frontmatter normalizado: {stats['fm']} notas")
     print(f"  Tags inline removidas: {stats['tags_inline']} notas")
     print(f"  Colisões tratadas: {stats['colisoes']}")
+    print(f"  Descartados: {stats['descartados']}")
     if stats["erros"]: print(f"  Erros: {stats['erros']}")
 
     if args.aplicar:

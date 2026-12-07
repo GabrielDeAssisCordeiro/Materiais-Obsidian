@@ -18,12 +18,12 @@ import yaml
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 FM = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n", re.S)
-WL = re.compile(r"\[\[([^\]|#]+)(#[^\]|]*)?\]\]")
+WL = re.compile(r"\[\[([^\]|#]+)(#[^\]|]*)?(\|[^\]]*)?\]\]")
 SKIP = {".obsidian", ".trash", ".git", ".github", "scripts", "_meta", "_entrada",
         "Templates", "Anexos"}
 MATERIAIS = ["Assembly-Vault", "Python-Vault", "Rust-Vault", "Cpp-Vault",
              "Docker-Vault", "Obsidian-Vault", "Sandbox-Vault", "OpenClaw-Vault",
-             "SO-Vault", "Jailbreaking-Vault", "Ciberseguranca-Vault"]
+             "SO-Vault", "Jailbreaking-Vault", "Ciberseguranca-Vault", "Git-GitHub-Vault"]
 
 
 def norm(s):
@@ -54,7 +54,8 @@ def main():
     props = ["relacionados", "criado", "tipo", "nivel"]
     cob = collections.defaultdict(lambda: collections.Counter())
     total = collections.Counter()
-    inbound = collections.Counter()
+    saidas = {}      # caminho -> conjunto de alvos (norm) citados pela nota
+    chaves = {}      # caminho -> {norm(nome), norm(aliases...)}
     names = {}   # norm(name) -> [(path, name)]
     grandes = []
 
@@ -68,11 +69,17 @@ def main():
         text = open(p, encoding="utf-8").read()
         if size > args.grande:
             grandes.append((size, p[len(ROOT) + 1:]))
-        # links de saída → contabilizar inbound
+        # links de saída (só o último trecho do caminho, sem .md); resolvidos depois
         clean = re.sub(r"```.*?```|`[^`\n]*`", "", text, flags=re.S)
+        alvos = set()
         for m in WL.finditer(clean):
-            tgt = norm(m.group(1).strip().rstrip("\\"))
-            inbound[tgt] += 1
+            alvo = m.group(1).strip().rstrip("\\").strip().rsplit("/", 1)[-1]
+            if alvo.lower().endswith(".md"):
+                alvo = alvo[:-3]
+            alvos.add(norm(alvo))
+        rel = p[len(ROOT) + 1:]
+        saidas[rel] = alvos
+        chaves[rel] = {nn}
         # frontmatter
         m = FM.match(text)
         if not m:
@@ -81,6 +88,8 @@ def main():
             y = yaml.safe_load(m.group(1)) or {}
         except yaml.YAMLError:
             continue
+        for a in (y.get("aliases") or []):
+            chaves[rel].add(norm(str(a)))
         for k in props:
             v = y.get(k)
             if v not in (None, "", []):
@@ -101,11 +110,15 @@ def main():
 
     # --- Órfãs ---
     print("\n## Notas sem nenhum link de entrada (amostra, máx. 20)\n")
+    # um link conta se vier de OUTRA nota e apontar para o nome ou para um alias da nota
+    citadas = collections.defaultdict(set)   # chave -> notas que a citam
+    for rel, alvos in saidas.items():
+        for a in alvos:
+            citadas[a].add(rel)
     orfas = []
-    for p in iter_notes(args.material):
-        base = os.path.basename(p)[:-3]
-        if inbound[norm(base)] == 0:
-            orfas.append(p[len(ROOT) + 1:])
+    for rel, ks in chaves.items():
+        if not any(citadas[k] - {rel} for k in ks if k):
+            orfas.append(rel)
     print(f"Total: {len(orfas)}")
     for o in orfas[:20]:
         print(f"  {o}")

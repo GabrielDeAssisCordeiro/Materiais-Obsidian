@@ -79,6 +79,13 @@ Mapa de conteúdo dos **templates** de todos os vaults. Os arquivos ficam na pas
 - [[Template - Revisão]] — revisão espaçada
 - [[Template - Incidente de Segurança]] — registro de incidente
 
+## Git e GitHub
+
+- [[Template - Nota de conceito]] — nota de conceito
+- [[Template - Nota de comando - Git e GitHub]] — comando do Git
+- [[Template - Exercício]] — lista de exercícios com gabarito recolhível
+- [[Template - Projeto]] — projeto prático com objetivo, passo a passo e desafio extra
+
 ## Veja também
 
 - [[MOC - Referência - Sandbox]]

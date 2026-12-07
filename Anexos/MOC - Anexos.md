@@ -53,6 +53,11 @@ Mapa de conteúdo dos **anexos** de todos os vaults (canvases e bases). Os arqui
 - [[Trilha de estudos do OpenClaw.canvas]] — dez etapas de leitura, de visão geral a projetos
 - [[Mapa de defesa em camadas.canvas]] — ameaças, controles e resposta
 
+## Git e GitHub
+
+- [[Mapa geral de Git.canvas]] — todas as pastas do vault em uma única visão, na ordem de estudo
+- [[Fluxo de colaboração no GitHub.canvas]] — da issue à release, com os ciclos de revisão e CI
+
 ## Veja também
 
 - [[MOC - Boas Práticas]]

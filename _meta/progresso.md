@@ -55,7 +55,7 @@ Histórico completo: `_meta/RELATORIO-MUDANCAS.md`. Este arquivo só guarda o es
 
 | Material   | Pasta            | Fase atual                                         | Pendências | Data |
 | ---------- | ---------------- | -------------------------------------------------- | ---------- | ---- |
-| Git-GitHub | Git-GitHub-Vault	| Fase 5 em andamento (4 de 20 pastas: 00, 01, 02 e 19)| Pastas 03–18; ajuste do Glossário no Índice na Fase 6; bugs do incorporar_vault.py | 2026-12-04 |
+| Git-GitHub | Git-GitHub-Vault | Concluída (fases 1–7, 200 notas) | Nenhuma | 2026-12-06 |
 | Arquitetura-de-Computadores | Arquitetura-de-Computadores-Vault | Fase 3 | A iniciar | 2026-12-05 |
 
 ## Registro
@@ -83,4 +83,6 @@ Histórico completo: `_meta/RELATORIO-MUDANCAS.md`. Este arquivo só guarda o es
 | 2026-12-04	Git-GitHub, Fase 5, lotes 11 - Issues e Projects e 12 - GitHub Actions: revisados; "Veja também" reposicionado e relacionados completado em O que é GitHub Actions	20 revisadas, 1 alterada |
 | 2026-12-04 | Git-GitHub, Fase 5, lotes 13 - Segurança e 14 - Git Avançado: revisados; "Veja também" reposicionado e relacionados completado em 3 notas | 22 revisadas, 3 alteradas |
 | 2026-12-04 | Git-GitHub, Fase 5, lotes 15 - Boas Práticas e 16 - Solução de Problemas: revisados, sem alterações | 21 revisadas, 0 alteradas |
-| 
+| 2026-12-04 | Git-GitHub, Fase 5, lotes 17 - Projetos Práticos e 18 - Exercícios: revisados; MOC 18 aponta para o MOC 19 e MOC 19 com "Anterior" | 18 revisadas, 2 alteradas; Fase 5 concluída (20 pastas) |
+| 2026-12-05 | Git-GitHub, Fase 6: seção do Glossário (60 termos) e script de inserção, README, grafo, MOC - Templates, MOC - Anexos, gerar_indice.py e Índice ajustados | 1 nota do vault; 8 arquivos de integração |
+| 2026-12-06 | Incorporação do Git-GitHub concluída: 203 notas de origem, 4 descartadas, 4 templates movidos, MOC 19 - Referências criado, Glossário com 60 termos, validador sem erros | 200 incorporadas |
