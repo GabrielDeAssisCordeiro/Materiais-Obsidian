@@ -41,7 +41,7 @@
 | Obsidian-Vault/03 - Links e Organização/Propriedades padrão.md | Propriedades padrão | referencia | iniciante | 1157 |
 | Obsidian-Vault/03 - Links e Organização/Sintaxe YAML do frontmatter.md | Sintaxe YAML do frontmatter | referencia | intermediario | 1080 |
 | Obsidian-Vault/03 - Links e Organização/Tags aninhadas.md | Tags aninhadas | conceito | intermediario | 981 |
-| Obsidian-Vault/03 - Links e Organização/Tags.md | Tags | conceito | iniciante | 1091 |
+| Obsidian-Vault/03 - Links e Organização/Tags.md | Tags | conceito | iniciante | 1105 |
 | Obsidian-Vault/03 - Links e Organização/Tipos de properties.md | Tipos de properties | referencia | intermediario | 1361 |
 | Obsidian-Vault/03 - Links e Organização/Wikilinks e links Markdown.md | Wikilinks e links Markdown | conceito | iniciante | 1672 |
 | Obsidian-Vault/03 - Links e Organização/Zettelkasten.md | Zettelkasten | metodo | intermediario | 1186 |
@@ -116,7 +116,7 @@
 | Obsidian-Vault/07 - Plugins da Comunidade/Linter.md | Linter | plugin | intermediario | 1064 |
 | Obsidian-Vault/07 - Plugins da Comunidade/Longform.md | Longform | plugin | intermediario | 1091 |
 | Obsidian-Vault/07 - Plugins da Comunidade/MOC - Plugins da Comunidade.md | MOC - Plugins da Comunidade | moc | intermediario | 1140 |
-| Obsidian-Vault/07 - Plugins da Comunidade/Obsidian Git.md | Obsidian Git | plugin | avancado | 1204 |
+| Obsidian-Vault/07 - Plugins da Comunidade/Obsidian Git.md | Obsidian Git | plugin | avancado | 1219 |
 | Obsidian-Vault/07 - Plugins da Comunidade/Omnisearch.md | Omnisearch | plugin | intermediario | 1109 |
 | Obsidian-Vault/07 - Plugins da Comunidade/Outros plugins úteis.md | Outros plugins úteis | plugin | intermediario | 1410 |
 | Obsidian-Vault/07 - Plugins da Comunidade/Periodic Notes.md | Periodic Notes | plugin | intermediario | 1178 |
@@ -135,7 +135,7 @@
 | Obsidian-Vault/09 - Sync e Publish/MOC - Sync e Publish.md | MOC - Sync e Publish | moc | intermediario | 832 |
 | Obsidian-Vault/09 - Sync e Publish/Obsidian Publish.md | Obsidian Publish | guia | intermediario | 1267 |
 | Obsidian-Vault/09 - Sync e Publish/Obsidian Sync.md | Obsidian Sync | guia | intermediario | 1404 |
-| Obsidian-Vault/09 - Sync e Publish/Sincronizar com Git.md | Sincronizar com Git | guia | avancado | 1043 |
+| Obsidian-Vault/09 - Sync e Publish/Sincronizar com Git.md | Sincronizar com Git | guia | avancado | 1058 |
 | Obsidian-Vault/09 - Sync e Publish/Sincronizar com Syncthing.md | Sincronizar com Syncthing | guia | avancado | 1199 |
 | Obsidian-Vault/09 - Sync e Publish/Sincronizar com iCloud.md | Sincronizar com iCloud | guia | iniciante | 1202 |
 | Obsidian-Vault/10 - Mobile/Barra de ações no mobile.md | Barra de ações no mobile | guia | iniciante | 1244 |
@@ -167,7 +167,7 @@
 | Obsidian-Vault/13 - Referência/Atalhos de teclado.md | Atalhos de teclado | referencia | iniciante | 1510 |
 | Obsidian-Vault/13 - Referência/Cheat Sheet - Busca.md | Cheat Sheet - Busca | cheatsheet | intermediario | 1003 |
 | Obsidian-Vault/13 - Referência/Cheat Sheet - Dataview.md | Cheat Sheet - Dataview | cheatsheet | intermediario | 1164 |
-| Obsidian-Vault/13 - Referência/Cheat Sheet - Markdown.md | Cheat Sheet - Markdown | cheatsheet | iniciante | 1200 |
+| Obsidian-Vault/13 - Referência/Cheat Sheet - Markdown.md | Cheat Sheet - Markdown | cheatsheet | iniciante | 1249 |
 | Obsidian-Vault/13 - Referência/Erros comuns.md | Erros comuns | referencia | iniciante | 1290 |
 | Obsidian-Vault/13 - Referência/FAQ - Obsidian.md | FAQ - Obsidian | faq | iniciante | 1557 |
 | Obsidian-Vault/13 - Referência/Flashcards - Obsidian.md | Flashcards - Obsidian | revisao | iniciante | 1929 |

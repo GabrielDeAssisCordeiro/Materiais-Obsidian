@@ -96,3 +96,4 @@ diff <(cat conf) <(sed 's/a/b/g' conf)
 ## Veja também
 
 [[grep]] · [[awk]] · [[MOC - Ferramentas Nativas do Linux]]
+- [[sed - Linux Shell Bash]]

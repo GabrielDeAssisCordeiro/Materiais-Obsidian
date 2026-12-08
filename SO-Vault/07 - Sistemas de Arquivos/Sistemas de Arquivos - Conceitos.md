@@ -145,3 +145,4 @@ int main(void) {
 
 [[VFS - Virtual File System]] · [[Inodes]] · [[Journaling e Copy-on-Write]] · [[MOC - Sistemas de Arquivos]]
 - [[Organização lógica e sistemas de arquivos]]
+- [[Discos e sistemas de arquivos]]

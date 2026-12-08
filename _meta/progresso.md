@@ -56,8 +56,8 @@ Histórico completo: `_meta/RELATORIO-MUDANCAS.md`. Este arquivo só guarda o es
 | Material   | Pasta            | Fase atual                                         | Pendências | Data |
 | ---------- | ---------------- | -------------------------------------------------- | ---------- | ---- |
 | Git-GitHub | Git-GitHub-Vault | Concluída (fases 1–7, 200 notas) | Nenhuma | 2026-12-06 |
-| Arquitetura-de-Computadores | Arquitetura-de-Computadores-Vault | Fase 5 concluída (20 pastas); aguardando ordem para a Fase 6 | Fase 6: Glossário (seção), README, MOC - Anexos, MOC - Templates, _meta/indice | 2026-12-08 |
-
+| Arquitetura-de-Computadores | Arquitetura-de-Computadores-Vault | Concluída (fases 1–7, 198 notas) | Nenhuma | 2026-12-08 |
+| Linux-Shell-Bash | Linux-Shell-Bash-Vault | Fase 2 concluída | Fase 3 | 2026-12-08 |
 
 ## Registro
 
@@ -101,3 +101,6 @@ Histórico completo: `_meta/RELATORIO-MUDANCAS.md`. Este arquivo só guarda o es
 | 2026-12-08 | Arquitetura-de-Computadores, Fase 5, lotes 15 - Multiprocessadores e Paralelismo e 16 - Arquiteturas Modernas: revisados; MOC 15 e MOC 16 com título e H1 iguais ao nome da nota; "Veja também" reposicionado e relacionados completado em 5 notas | 17 revisadas, 7 alteradas |
 | 2026-12-08 | Arquitetura-de-Computadores, Fase 5, lotes 17 - Projetos Práticos e 18 - Exercícios: revisados; MOC 17 e MOC 18 com título e H1 iguais ao nome da nota; MOC 18 aponta para o MOC 19 | 26 revisadas, 2 alteradas; Fase 5 concluída (20 pastas) |
 | 2026-12-08 | Git-GitHub: 3 templates com `titulo` e H1 corrompidos ("title}}") corrigidos para "{{title}}" (Template - Exercício, Template - Nota de conceito, Template - Projeto) | 3 |
+| 2026-12-08 | Linux-Shell-Bash, Fase 4: pos_incorporacao.py generalizado (templates_pasta, templates_renomear, renomear_forca_titulo, rótulo) e Linux-Shell-Bash.pos.yml; Índice criado; 17 erros do validador corrigidos | 100 notas em Linux-Shell-Bash-Vault, 3 templates |
+| 2026-12-08 | Arquitetura-de-Computadores, Fase 6: seção do Glossário (70 termos em 9 tópicos) e arquivo de inserção, README, grafo (cor 0xEC4899), MOC - Templates, MOC - Anexos, gerar_indice.py e Índice do material ajustados | 1 nota do vault; 9 arquivos de integração |
+| 2026-12-08 | Incorporação de Arquitetura-de-Computadores concluída: 206 notas de origem, 5 descartadas, 4 templates movidos, MOC 19 - Referências - Arquitetura de Computadores criado, Glossário com 70 termos, validador sem erros; cobertura 100% nas 4 propriedades, 0 órfãs, 0 nomes quase-duplicados; relatorio_cobertura.py e gerar_indice.py incluem o material | 198 incorporadas |

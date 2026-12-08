@@ -1,0 +1,134 @@
+# Complemento da Fase 4 para Linux Shell Bash (usado por scripts/pos_incorporacao.py).
+# O incorporar_vault.py não aplica estes itens; ver _meta/incorporacao/Linux-Shell-Bash.yml (observacoes).
+# Roda DEPOIS de incorporar_vault.py --aplicar e DEPOIS de copiar "Índice - Linux Shell Bash.md" para 00 - Início.
+pasta: "Linux-Shell-Bash-Vault"
+rotulo: "Linux Shell Bash"                  # usado na checagem de "00 - Início" (Home, Índice e Trilha)
+embrulho: ""                                  # sem pasta embrulho no vault já aplicado
+descartados_destino: "_entrada/Linux-Shell-Bash_descartados"
+descartar: []                                 # as 3 notas descartadas já ficaram em _entrada pelo incorporar_vault.py
+
+# Os 3 templates ficaram em Linux-Shell-Bash-Vault/99-Templates; vão para Templates/ da raiz com os nomes abaixo.
+templates_pasta: "99-Templates"
+templates_renomear:
+  "Template Exercício - Linux Shell Bash": "Template - Exercício - Linux Shell Bash"
+  "Template Flashcard": "Template - Flashcard - Linux Shell Bash"
+  "Template Nota": "Template - Nota - Linux Shell Bash"
+
+# Nas notas renomeadas, titulo e H1 passam a ser o nome novo (necessário: H1 de origem tinha dois pontos, emoji ou travessão).
+renomear_forca_titulo: true
+
+# nome atual (sem .md) -> nome final. O nome antigo vira alias se não conflitar ("Home" e "Variáveis" conflitam com aliases de Cpp e não viram alias).
+renomear:
+  "MOC Fundamentos Linux": "MOC 01 - Fundamentos de Linux"
+  "MOC Terminal e Shell": "MOC 02 - Terminal e Shell"
+  "MOC Processamento de Texto": "MOC 03 - Processamento de Texto"
+  "MOC Bash Fundamentos": "MOC 04 - Bash Fundamentos"
+  "MOC Bash Avançado": "MOC 05 - Bash Avançado"
+  "MOC Administração": "MOC 06 - Administração"
+  "MOC Exercícios - Linux Shell Bash": "MOC 07 - Exercícios"
+  "MOC Projetos": "MOC 08 - Projetos"
+  "MOC Cheat Sheets - Linux Shell Bash": "MOC 09 - Cheat Sheets"
+  "MOC Flashcards": "MOC 10 - Flashcards"
+  "Home": "Home - Linux Shell Bash"
+  "Roteiro de estudos": "Trilha de aprendizado - Linux Shell Bash"
+  "Variáveis": "Variáveis - Linux Shell Bash"
+  "Exercícios Administração": "Exercícios - Administração - Linux Shell Bash"
+  "Flashcards Administração": "Flashcards - Administração"
+  "Exercícios Bash Avançado": "Exercícios - Bash Avançado - Linux Shell Bash"
+  "Flashcards Bash Avançado": "Flashcards - Bash Avançado"
+  "Exercícios Bash Fundamentos": "Exercícios - Bash Fundamentos - Linux Shell Bash"
+  "Flashcards Bash Fundamentos": "Flashcards - Bash Fundamentos"
+  "Exercícios Fundamentos Linux": "Exercícios - Fundamentos Linux - Linux Shell Bash"
+  "Flashcards Fundamentos Linux": "Flashcards - Fundamentos Linux"
+  "Exercícios Processamento de Texto": "Exercícios - Processamento de Texto - Linux Shell Bash"
+  "Flashcards Processamento de Texto": "Flashcards - Processamento de Texto"
+  "Exercícios Terminal e Shell": "Exercícios - Terminal e Shell - Linux Shell Bash"
+  "Flashcards Terminal e Shell": "Flashcards - Terminal e Shell"
+  "Cheat Sheet Atalhos": "Cheat Sheet - Atalhos"
+  "Cheat Sheet Bash": "Cheat Sheet - Bash"
+  "Cheat Sheet Permissões": "Cheat Sheet - Permissões"
+  "Cheat Sheet grep sed awk": "Cheat Sheet - grep, sed e awk"
+  "Projeto 1 - Script de backup": "Projeto 01 - Script de backup"
+  "Projeto 2 - Monitor de disco": "Projeto 02 - Monitor de disco"
+  "Projeto 3 - Organizador de arquivos": "Projeto 03 - Organizador de arquivos"
+  "Projeto 4 - Analisador de logs": "Projeto 04 - Analisador de logs"
+  "Projeto 5 - Instalador idempotente": "Projeto 05 - Instalador idempotente"
+
+# tipo por nome FINAL (as demais notas ficam "conceito", padrão do incorporar_vault.py).
+# validate_vault.py exige tipo moc/indice/trilha em Home, Índice e Trilha de 00 - Início.
+tipos:
+  "Exercícios - Bash Avançado - Linux Shell Bash": exercicio
+  "MOC 07 - Exercícios": moc
+  "Exercícios - Bash Fundamentos - Linux Shell Bash": exercicio
+  "Exercícios - Terminal e Shell - Linux Shell Bash": exercicio
+  "Exercícios - Processamento de Texto - Linux Shell Bash": exercicio
+  "Exercícios - Fundamentos Linux - Linux Shell Bash": exercicio
+  "Exercícios - Administração - Linux Shell Bash": exercicio
+  "MOC 02 - Terminal e Shell": moc
+  "MOC 06 - Administração": moc
+  "MOC 09 - Cheat Sheets": moc
+  "Cheat Sheet - grep, sed e awk": cheatsheet
+  "Cheat Sheet - Bash": cheatsheet
+  "Cheat Sheet - Permissões": cheatsheet
+  "Cheat Sheet - Atalhos": cheatsheet
+  "MOC 04 - Bash Fundamentos": moc
+  "MOC 01 - Fundamentos de Linux": moc
+  "shellcheck": ferramenta
+  "Guia de estilo": guia
+  "MOC 05 - Bash Avançado": moc
+  "MOC 03 - Processamento de Texto": moc
+  "grep - Linux Shell Bash": ferramenta
+  "Receitas de texto": referencia
+  "find": ferramenta
+  "cat less head e tail": ferramenta
+  "sed - Linux Shell Bash": ferramenta
+  "cut sort e uniq": ferramenta
+  "awk - Linux Shell Bash": ferramenta
+  "tr wc e tee": ferramenta
+  "xargs": ferramenta
+  "Trilha de aprendizado - Linux Shell Bash": trilha
+  "Home - Linux Shell Bash": moc
+  "Flashcards - Administração": revisao
+  "Flashcards - Fundamentos Linux": revisao
+  "Flashcards - Bash Fundamentos": revisao
+  "Flashcards - Processamento de Texto": revisao
+  "Flashcards - Bash Avançado": revisao
+  "MOC 10 - Flashcards": moc
+  "Flashcards - Terminal e Shell": revisao
+  "Projeto 04 - Analisador de logs": projeto
+  "Projeto 05 - Instalador idempotente": projeto
+  "Projeto 01 - Script de backup": projeto
+  "Projeto 03 - Organizador de arquivos": projeto
+  "Projeto 02 - Monitor de disco": projeto
+  "MOC 08 - Projetos": moc
+
+# links para notas que não existem mais no vault: nome -> nome novo; null = remover o link (mantém o texto; em relacionados, apaga o item)
+links:
+  "Como usar este vault": null
+  "Índice de Templates": "MOC - Templates"
+
+tags_remover: []
+
+# "Veja também" nos dois lados (só roda com --ligar). nova = nome final da nota do Linux Shell Bash.
+ligar:
+  - {nova: "Permissões de arquivos - Linux Shell Bash", material: "SO-Vault", existente: "Permissões de Arquivos"}
+  - {nova: "Permissões de arquivos - Linux Shell Bash", material: "SO-Vault", existente: "chmod e chown"}
+  - {nova: "Pipes - Linux Shell Bash", material: "SO-Vault", existente: "Pipes"}
+  - {nova: "grep - Linux Shell Bash", material: "SO-Vault", existente: "grep"}
+  - {nova: "sed - Linux Shell Bash", material: "SO-Vault", existente: "sed"}
+  - {nova: "awk - Linux Shell Bash", material: "SO-Vault", existente: "awk"}
+  - {nova: "Processos e ps", material: "SO-Vault", existente: "Processos"}
+  - {nova: "Processos e ps", material: "SO-Vault", existente: "ps"}
+  - {nova: "Sinais e kill", material: "SO-Vault", existente: "Sinais"}
+  - {nova: "Cron e systemd timers", material: "SO-Vault", existente: "cron"}
+  - {nova: "systemd e journalctl", material: "SO-Vault", existente: "Init e systemd"}
+  - {nova: "systemd e journalctl", material: "SO-Vault", existente: "systemctl"}
+  - {nova: "systemd e journalctl", material: "SO-Vault", existente: "journalctl"}
+  - {nova: "Discos e sistemas de arquivos", material: "SO-Vault", existente: "Sistemas de Arquivos - Conceitos"}
+  - {nova: "Discos e sistemas de arquivos", material: "SO-Vault", existente: "df e du"}
+  - {nova: "Discos e sistemas de arquivos", material: "SO-Vault", existente: "mount"}
+  - {nova: "Logs do sistema", material: "SO-Vault", existente: "journalctl"}
+  - {nova: "Logs do sistema", material: "SO-Vault", existente: "dmesg"}
+  - {nova: "Rede", material: "SO-Vault", existente: "ip"}
+  - {nova: "Rede", material: "SO-Vault", existente: "ss"}
+  - {nova: "Distribuições Linux", material: "SO-Vault", existente: "Linux"}

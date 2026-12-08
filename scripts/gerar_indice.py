@@ -26,6 +26,7 @@ MATERIAIS_ORDER = [
     "Assembly-Vault", "Python-Vault", "Rust-Vault", "Cpp-Vault", "Docker-Vault",
     "Obsidian-Vault", "Sandbox-Vault", "OpenClaw-Vault", "SO-Vault",
     "Jailbreaking-Vault", "Ciberseguranca-Vault", "Git-GitHub-Vault",
+    "Arquitetura-de-Computadores-Vault",
 ]
 
 

@@ -94,3 +94,4 @@ grep -rnw "malloc" --include="*.c" .
 ## Veja também
 
 [[awk]] · [[sed]] · [[MOC - Ferramentas Nativas do Linux]]
+- [[grep - Linux Shell Bash]]

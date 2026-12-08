@@ -28,7 +28,7 @@
 | Rust-Vault/02 - Básico da Linguagem/MOC - Básico da Linguagem.md | MOC - Básico da Linguagem | moc | iniciante | 934 |
 | Rust-Vault/02 - Básico da Linguagem/Macros básicas.md | Macros básicas | conceito | iniciante | 1404 |
 | Rust-Vault/02 - Básico da Linguagem/Operadores.md | Operadores | referencia | iniciante | 1212 |
-| Rust-Vault/02 - Básico da Linguagem/Overflow aritmético.md | Overflow aritmético | conceito | iniciante | 1205 |
+| Rust-Vault/02 - Básico da Linguagem/Overflow aritmético.md | Overflow aritmético | conceito | iniciante | 1240 |
 | Rust-Vault/02 - Básico da Linguagem/Ranges.md | Ranges | conceito | iniciante | 913 |
 | Rust-Vault/02 - Básico da Linguagem/Shadowing.md | Shadowing | conceito | iniciante | 1133 |
 | Rust-Vault/02 - Básico da Linguagem/Slices.md | Slices | conceito | iniciante | 1087 |
@@ -132,7 +132,7 @@
 | Rust-Vault/10 - Concorrência/Concorrência sem medo.md | Concorrência sem medo | conceito | intermediario | 2350 |
 | Rust-Vault/10 - Concorrência/Condvar e Barrier.md | Condvar e Barrier | conceito | avancado | 1785 |
 | Rust-Vault/10 - Concorrência/Crossbeam.md | Crossbeam | ferramenta | avancado | 1966 |
-| Rust-Vault/10 - Concorrência/Data races.md | Data races | conceito | intermediario | 1744 |
+| Rust-Vault/10 - Concorrência/Data races.md | Data races | conceito | intermediario | 1785 |
 | Rust-Vault/10 - Concorrência/MOC - Concorrência.md | MOC - Concorrência | moc | iniciante | 586 |
 | Rust-Vault/10 - Concorrência/Mutex e RwLock.md | Mutex e RwLock | conceito | intermediario | 2355 |
 | Rust-Vault/10 - Concorrência/Rayon.md | Rayon | ferramenta | intermediario | 1602 |
@@ -216,7 +216,7 @@
 | Rust-Vault/17 - Avançado e Performance/PhantomData.md | PhantomData | conceito | avancado | 2415 |
 | Rust-Vault/17 - Avançado e Performance/Release profile LTO e codegen.md | Release profile LTO e codegen | referencia | avancado | 2330 |
 | Rust-Vault/17 - Avançado e Performance/Rust API Guidelines.md | Rust API Guidelines | referencia | intermediario | 2701 |
-| Rust-Vault/17 - Avançado e Performance/SIMD e vetorização.md | SIMD e vetorização | conceito | avancado | 2784 |
+| Rust-Vault/17 - Avançado e Performance/SIMD e vetorização.md | SIMD e vetorização | conceito | avancado | 2820 |
 | Rust-Vault/17 - Avançado e Performance/Traits avançadas.md | Traits avançadas | conceito | avancado | 2600 |
 | Rust-Vault/17 - Avançado e Performance/Typestate.md | Typestate | padrao | avancado | 2335 |
 | Rust-Vault/18 - Projetos/MOC - Projetos - Rust.md | MOC - Projetos - Rust | moc | iniciante | 878 |

@@ -156,3 +156,4 @@ docker run --init meu-imagem
 ## Veja também
 
 [[Processo de Boot]] · [[Bootloader]] · [[MOC - Boot]]
+- [[systemd e journalctl]]

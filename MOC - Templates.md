@@ -86,6 +86,13 @@ Mapa de conteúdo dos **templates** de todos os vaults. Os arquivos ficam na pas
 - [[Template - Exercício]] — lista de exercícios com gabarito recolhível
 - [[Template - Projeto]] — projeto prático com objetivo, passo a passo e desafio extra
 
+## Arquitetura de Computadores
+
+- [[Template - Nota de conceito - Arquitetura de Computadores]] — nota de conceito
+- [[Template - Exercício - Arquitetura de Computadores]] — lista de exercícios com gabarito
+- [[Template - Projeto - Arquitetura de Computadores]] — projeto prático
+- [[Template - Resumo]] — resumo de uma pasta, capítulo ou prova
+
 ## Veja também
 
 - [[MOC - Referência - Sandbox]]

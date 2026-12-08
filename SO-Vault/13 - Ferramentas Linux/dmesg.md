@@ -73,3 +73,4 @@ sudo dmesg -w                                   # veja ao plugar um dispositivo
 ## Veja também
 
 [[journalctl]] · [[Drivers de Dispositivo]] · [[MOC - Ferramentas Nativas do Linux]]
+- [[Logs do sistema]]

@@ -103,3 +103,4 @@ END {
 ## Veja também
 
 [[grep]] · [[sed]] · [[MOC - Ferramentas Nativas do Linux]]
+- [[awk - Linux Shell Bash]]

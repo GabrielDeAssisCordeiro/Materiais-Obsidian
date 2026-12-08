@@ -136,9 +136,9 @@
 | Cpp-Vault/09 - Strings e IO/Formatação std format e std print.md | Formatação: std::format e std::print | conceito | intermediario | 5417 |
 | Cpp-Vault/09 - Strings e IO/Locale.md | Locale | conceito | avancado | 2418 |
 | Cpp-Vault/09 - Strings e IO/MOC - Strings e IO.md | MOC — Strings e IO | moc | iniciante | 1407 |
-| Cpp-Vault/09 - Strings e IO/Serialização.md | Serialização | conceito | intermediario | 3987 |
+| Cpp-Vault/09 - Strings e IO/Serialização.md | Serialização | conceito | intermediario | 3973 |
 | Cpp-Vault/09 - Strings e IO/Streams e iostream.md | Streams e iostream em profundidade | conceito | iniciante | 5183 |
-| Cpp-Vault/09 - Strings e IO/Unicode e Codificações.md | Unicode e codificações | conceito | intermediario | 4166 |
+| Cpp-Vault/09 - Strings e IO/Unicode e Codificações.md | Unicode e codificações | conceito | intermediario | 4188 |
 | Cpp-Vault/09 - Strings e IO/std filesystem.md | std::filesystem | conceito | intermediario | 3722 |
 | Cpp-Vault/09 - Strings e IO/std string em Profundidade.md | std::string em profundidade | conceito | iniciante | 5367 |
 | Cpp-Vault/10 - Concorrência e Corrotinas/Algoritmos Paralelos.md | Algoritmos paralelos | conceito | intermediario | 3318 |
@@ -147,7 +147,7 @@
 | Cpp-Vault/10 - Concorrência e Corrotinas/Data Races e Deadlocks.md | Data races e deadlocks | conceito | intermediario | 3455 |
 | Cpp-Vault/10 - Concorrência e Corrotinas/MOC - Concorrência e Corrotinas.md | MOC — Concorrência e Corrotinas | moc | intermediario | 1771 |
 | Cpp-Vault/10 - Concorrência e Corrotinas/Mutex e Locks.md | Mutex e locks | conceito | intermediario | 4225 |
-| Cpp-Vault/10 - Concorrência e Corrotinas/TBB e OpenMP.md | TBB e OpenMP | conceito | intermediario | 3354 |
+| Cpp-Vault/10 - Concorrência e Corrotinas/TBB e OpenMP.md | TBB e OpenMP | conceito | intermediario | 3403 |
 | Cpp-Vault/10 - Concorrência e Corrotinas/Threads e jthread.md | Threads e jthread | conceito | intermediario | 3605 |
 | Cpp-Vault/10 - Concorrência e Corrotinas/condition_variable.md | std::condition_variable | conceito | intermediario | 2979 |
 | Cpp-Vault/10 - Concorrência e Corrotinas/future promise e async.md | future, promise e async | conceito | intermediario | 3553 |
@@ -166,7 +166,7 @@
 | Cpp-Vault/11 - Módulos e Organização/Módulos Cpp20.md | Módulos (C++20) | conceito | avancado | 3550 |
 | Cpp-Vault/11 - Módulos e Organização/Pré-processador e Macros.md | Pré-processador e macros | conceito | iniciante | 3434 |
 | Cpp-Vault/12 - Build e Ferramentas/CMake Moderno e Presets.md | CMake moderno e presets | ferramenta | intermediario | 4565 |
-| Cpp-Vault/12 - Build e Ferramentas/Compiler Explorer.md | Compiler Explorer (Godbolt) | ferramenta | iniciante | 2459 |
+| Cpp-Vault/12 - Build e Ferramentas/Compiler Explorer.md | Compiler Explorer (Godbolt) | ferramenta | iniciante | 2500 |
 | Cpp-Vault/12 - Build e Ferramentas/Cross-compilation.md | Cross-compilation (compilação cruzada) | ferramenta | avancado | 3117 |
 | Cpp-Vault/12 - Build e Ferramentas/Depuração com GDB, LLDB e Visual Studio.md | Depuração com GDB, LLDB e Visual Studio | ferramenta | iniciante | 3245 |
 | Cpp-Vault/12 - Build e Ferramentas/MOC - Build e Ferramentas.md | MOC — Build e Ferramentas | moc | intermediario | 1450 |
@@ -202,7 +202,7 @@
 | Cpp-Vault/14 - Bibliotecas/nlohmann json e simdjson.md | nlohmann/json e simdjson | biblioteca | iniciante | 3201 |
 | Cpp-Vault/14 - Bibliotecas/range-v3 e Abseil.md | range-v3 e Abseil | biblioteca | intermediario | 3356 |
 | Cpp-Vault/15 - Áreas de Aplicação/Cpp em Finanças e Baixa Latência.md | C++ em finanças e baixa latência | area | avancado | 3991 |
-| Cpp-Vault/15 - Áreas de Aplicação/Cpp em HPC e GPU.md | C++ em HPC e GPU | area | avancado | 3782 |
+| Cpp-Vault/15 - Áreas de Aplicação/Cpp em HPC e GPU.md | C++ em HPC e GPU | area | avancado | 3793 |
 | Cpp-Vault/15 - Áreas de Aplicação/Cpp em Jogos.md | C++ em jogos | area | intermediario | 3358 |
 | Cpp-Vault/15 - Áreas de Aplicação/Cpp em Navegadores e Bancos de Dados.md | C++ em navegadores e bancos de dados | area | avancado | 4171 |
 | Cpp-Vault/15 - Áreas de Aplicação/Cpp em Robótica.md | C++ em robótica | area | intermediario | 3963 |
@@ -213,14 +213,14 @@
 | Cpp-Vault/15 - Áreas de Aplicação/WebAssembly com Cpp.md | WebAssembly com C++ | area | intermediario | 2924 |
 | Cpp-Vault/16 - Avançado e Performance/Alocadores e pmr.md | Alocadores e std::pmr | conceito | avancado | 4547 |
 | Cpp-Vault/16 - Avançado e Performance/CRTP e Mixins.md | CRTP e mixins | padrao | avancado | 4929 |
-| Cpp-Vault/16 - Avançado e Performance/Cache e Localidade de Dados.md | Cache e localidade de dados | conceito | avancado | 4522 |
-| Cpp-Vault/16 - Avançado e Performance/False Sharing.md | False sharing | conceito | avancado | 3138 |
+| Cpp-Vault/16 - Avançado e Performance/Cache e Localidade de Dados.md | Cache e localidade de dados | conceito | avancado | 4554 |
+| Cpp-Vault/16 - Avançado e Performance/False Sharing.md | False sharing | conceito | avancado | 3163 |
 | Cpp-Vault/16 - Avançado e Performance/Idiomas e Padrões de Projeto em Cpp.md | Idiomas e padrões de projeto em C++ | referencia | avancado | 5196 |
 | Cpp-Vault/16 - Avançado e Performance/MOC - Avançado e Performance - Cpp.md | MOC - Avançado e Performance - Cpp | moc | avancado | 1629 |
 | Cpp-Vault/16 - Avançado e Performance/Otimizações do Compilador LTO e PGO.md | Otimizações do compilador: -O, LTO, PGO | conceito | avancado | 4266 |
 | Cpp-Vault/16 - Avançado e Performance/Pimpl.md | Pimpl (*Pointer to Implementation*) | padrao | avancado | 4696 |
 | Cpp-Vault/16 - Avançado e Performance/Profiling e Benchmarking.md | Profiling e benchmarking | ferramenta | intermediario | 4059 |
-| Cpp-Vault/16 - Avançado e Performance/SIMD e Vetorização - Cpp.md | SIMD e Vetorização - Cpp | conceito | avancado | 4522 |
+| Cpp-Vault/16 - Avançado e Performance/SIMD e Vetorização - Cpp.md | SIMD e Vetorização - Cpp | conceito | avancado | 4558 |
 | Cpp-Vault/16 - Avançado e Performance/Safety Profiles e Memória Segura.md | Safety profiles* e memória segura | conceito | avancado | 4226 |
 | Cpp-Vault/16 - Avançado e Performance/Segurança e Hardening.md | Segurança e *hardening* | conceito | avancado | 5076 |
 | Cpp-Vault/16 - Avançado e Performance/Type Erasure.md | Type erasure* (apagamento de tipo) | padrao | avancado | 4324 |

@@ -106,3 +106,4 @@ trap 'echo limpando; rm -f /tmp/x' EXIT INT TERM   # em shell script
 ## Veja também
 
 [[IPC - Comunicação entre Processos]] · [[Pipes]] · [[MOC - Processos e Threads]]
+- [[Sinais e kill]]

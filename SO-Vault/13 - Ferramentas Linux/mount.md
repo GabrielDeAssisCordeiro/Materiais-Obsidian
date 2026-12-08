@@ -103,3 +103,4 @@ Cada [[Namespaces do Linux - SO|namespace]] de montagem tem sua visão: contêin
 ## Veja também
 
 [[df e du]] · [[VFS - Virtual File System]] · [[MOC - Ferramentas Nativas do Linux]]
+- [[Discos e sistemas de arquivos]]

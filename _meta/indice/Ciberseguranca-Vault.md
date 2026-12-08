@@ -236,19 +236,19 @@
 | Ciberseguranca-Vault/02 - Integração de Ferramentas/04 - Desenvolvimento de Ferramentas/Testes - Unitários Integração e Contratos.md | Testes - Unitários Integração e Contratos | conceito | intermediario | 3941 |
 | Ciberseguranca-Vault/02 - Integração de Ferramentas/05 - Integração com Ferramentas de Segurança/Integração com Gestão de Segredos - Vault e gitleaks.md | Integração com Gestão de Segredos - Vault e gitleaks | ferramenta | intermediario | 4031 |
 | Ciberseguranca-Vault/02 - Integração de Ferramentas/05 - Integração com Ferramentas de Segurança/Integração com Mensageria - Slack e Teams.md | Integração com Mensageria - Slack e Teams | ferramenta | iniciante | 4405 |
-| Ciberseguranca-Vault/02 - Integração de Ferramentas/05 - Integração com Ferramentas de Segurança/Integração com SAST e SCA - Semgrep SonarQube Dependabot e Snyk.md | Integração com SAST e SCA - Semgrep SonarQube Dependabot e Snyk | ferramenta | intermediario | 4762 |
+| Ciberseguranca-Vault/02 - Integração de Ferramentas/05 - Integração com Ferramentas de Segurança/Integração com SAST e SCA - Semgrep SonarQube Dependabot e Snyk.md | Integração com SAST e SCA - Semgrep SonarQube Dependabot e Snyk | ferramenta | intermediario | 4802 |
 | Ciberseguranca-Vault/02 - Integração de Ferramentas/05 - Integração com Ferramentas de Segurança/Integração com SIEM - Splunk Elastic e Wazuh.md | Integração com SIEM - Splunk Elastic e Wazuh | ferramenta | intermediario | 4800 |
 | Ciberseguranca-Vault/02 - Integração de Ferramentas/05 - Integração com Ferramentas de Segurança/Integração com Scanners - Nessus OpenVAS Trivy e Nuclei.md | Integração com Scanners - Nessus OpenVAS Trivy e Nuclei | ferramenta | intermediario | 4739 |
 | Ciberseguranca-Vault/02 - Integração de Ferramentas/05 - Integração com Ferramentas de Segurança/Integração com Threat Intelligence - MISP OpenCTI e VirusTotal.md | Integração com Threat Intelligence - MISP OpenCTI e VirusTotal | ferramenta | intermediario | 4801 |
 | Ciberseguranca-Vault/02 - Integração de Ferramentas/05 - Integração com Ferramentas de Segurança/Integração com Ticketing - Jira e GitHub Issues.md | Integração com Ticketing - Jira e GitHub Issues | ferramenta | iniciante | 4975 |
 | Ciberseguranca-Vault/02 - Integração de Ferramentas/05 - Integração com Ferramentas de Segurança/MOC - Integração com Ferramentas de Segurança.md | MOC - Integração com Ferramentas de Segurança | moc | intermediario | 2137 |
 | Ciberseguranca-Vault/02 - Integração de Ferramentas/06 - DevSecOps e CI-CD/Assinatura de Artefatos - Sigstore e cosign.md | Assinatura de Artefatos - Sigstore e cosign | conceito | avancado | 3735 |
-| Ciberseguranca-Vault/02 - Integração de Ferramentas/06 - DevSecOps e CI-CD/GitHub Actions.md | GitHub Actions | conceito | intermediario | 3896 |
+| Ciberseguranca-Vault/02 - Integração de Ferramentas/06 - DevSecOps e CI-CD/GitHub Actions.md | GitHub Actions | conceito | intermediario | 3925 |
 | Ciberseguranca-Vault/02 - Integração de Ferramentas/06 - DevSecOps e CI-CD/GitLab CI e Jenkins.md | GitLab CI e Jenkins | conceito | intermediario | 3900 |
 | Ciberseguranca-Vault/02 - Integração de Ferramentas/06 - DevSecOps e CI-CD/IaC Scanning - Checkov e tfsec.md | IaC Scanning - Checkov e tfsec | conceito | intermediario | 3889 |
 | Ciberseguranca-Vault/02 - Integração de Ferramentas/06 - DevSecOps e CI-CD/MOC - DevSecOps e CI-CD.md | MOC - DevSecOps e CI-CD | moc | intermediario | 1978 |
 | Ciberseguranca-Vault/02 - Integração de Ferramentas/06 - DevSecOps e CI-CD/Políticas como Código - OPA e Rego.md | Políticas como Código - OPA e Rego | conceito | avancado | 3736 |
-| Ciberseguranca-Vault/02 - Integração de Ferramentas/06 - DevSecOps e CI-CD/Pré-commit Hooks.md | Pré-commit Hooks | conceito | iniciante | 3428 |
+| Ciberseguranca-Vault/02 - Integração de Ferramentas/06 - DevSecOps e CI-CD/Pré-commit Hooks.md | Pré-commit Hooks | conceito | iniciante | 3431 |
 | Ciberseguranca-Vault/02 - Integração de Ferramentas/06 - DevSecOps e CI-CD/SBOM - CycloneDX e SPDX.md | SBOM - CycloneDX e SPDX | conceito | intermediario | 3822 |
 | Ciberseguranca-Vault/02 - Integração de Ferramentas/06 - DevSecOps e CI-CD/SLSA.md | SLSA | conceito | avancado | 3914 |
 | Ciberseguranca-Vault/02 - Integração de Ferramentas/07 - Automação e Orquestração/Automação de Resposta a Incidentes.md | Automação de Resposta a Incidentes | conceito | intermediario | 3863 |
@@ -305,7 +305,7 @@
 | Ciberseguranca-Vault/03 - Automação de Segurança/02 - Arquitetura e Ferramentas/CSPM.md | CSPM | conceito | intermediario | 3659 |
 | Ciberseguranca-Vault/03 - Automação de Segurança/02 - Arquitetura e Ferramentas/Comparativo de Ferramentas - Automação.md | Comparativo de Ferramentas - Automação | conceito | intermediario | 3796 |
 | Ciberseguranca-Vault/03 - Automação de Segurança/02 - Arquitetura e Ferramentas/EDR e XDR.md | EDR e XDR | conceito | intermediario | 3463 |
-| Ciberseguranca-Vault/03 - Automação de Segurança/02 - Arquitetura e Ferramentas/Gestão de Segredos.md | Gestão de Segredos | conceito | intermediario | 3734 |
+| Ciberseguranca-Vault/03 - Automação de Segurança/02 - Arquitetura e Ferramentas/Gestão de Segredos.md | Gestão de Segredos | conceito | intermediario | 3793 |
 | Ciberseguranca-Vault/03 - Automação de Segurança/02 - Arquitetura e Ferramentas/Infrastructure as Code.md | Infrastructure as Code | conceito | intermediario | 3589 |
 | Ciberseguranca-Vault/03 - Automação de Segurança/02 - Arquitetura e Ferramentas/MOC - Arquitetura e Ferramentas.md | MOC - Arquitetura e Ferramentas | moc | iniciante | 771 |
 | Ciberseguranca-Vault/03 - Automação de Segurança/02 - Arquitetura e Ferramentas/Orquestração via APIs.md | Orquestração via APIs | conceito | intermediario | 3778 |
@@ -337,7 +337,7 @@
 | Ciberseguranca-Vault/03 - Automação de Segurança/05 - DevSecOps/SBOM.md | SBOM | conceito | intermediario | 3632 |
 | Ciberseguranca-Vault/03 - Automação de Segurança/05 - DevSecOps/SCA.md | SCA | conceito | intermediario | 3465 |
 | Ciberseguranca-Vault/03 - Automação de Segurança/05 - DevSecOps/Scan de Containers.md | Scan de Containers | conceito | intermediario | 3420 |
-| Ciberseguranca-Vault/03 - Automação de Segurança/05 - DevSecOps/Secret Scanning.md | Secret Scanning | conceito | intermediario | 3519 |
+| Ciberseguranca-Vault/03 - Automação de Segurança/05 - DevSecOps/Secret Scanning.md | Secret Scanning | conceito | intermediario | 3578 |
 | Ciberseguranca-Vault/03 - Automação de Segurança/05 - DevSecOps/Segurança em Pipelines CI-CD.md | Segurança em Pipelines CI/CD | conceito | avancado | 3808 |
 | Ciberseguranca-Vault/03 - Automação de Segurança/05 - DevSecOps/Shift Left.md | Shift Left | conceito | iniciante | 7849 |
 | Ciberseguranca-Vault/03 - Automação de Segurança/06 - Threat Intel e Detecção/Detection as Code.md | Detection as Code | conceito | avancado | 3701 |

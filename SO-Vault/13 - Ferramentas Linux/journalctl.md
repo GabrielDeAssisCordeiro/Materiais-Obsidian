@@ -110,3 +110,5 @@ sudo systemctl restart systemd-journald
 ## Veja também
 
 [[systemctl]] · [[dmesg]] · [[MOC - Ferramentas Nativas do Linux]]
+- [[systemd e journalctl]]
+- [[Logs do sistema]]

@@ -104,3 +104,4 @@ netstat -s         →  ss -s  (ou nstat)
 ## Veja também
 
 [[ip]] · [[Sockets]] · [[lsof]] · [[MOC - Ferramentas Nativas do Linux]]
+- [[Rede]]

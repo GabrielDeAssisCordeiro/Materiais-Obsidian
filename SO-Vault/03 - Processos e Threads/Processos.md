@@ -109,3 +109,4 @@ int main(void) {
 ## Veja também
 
 [[Estados de Processo]] · [[Criação e Término de Processos]] · [[MOC - Processos e Threads]]
+- [[Processos e ps]]

@@ -99,3 +99,4 @@ getfacl arquivo                        # ACLs
 ## Veja também
 
 [[Permissões de Arquivos]] · [[Controle de Acesso]] · [[MOC - Ferramentas Nativas do Linux]]
+- [[Permissões de arquivos - Linux Shell Bash]]

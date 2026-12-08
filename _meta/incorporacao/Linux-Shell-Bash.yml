@@ -1,0 +1,483 @@
+# Mapeamento de incorporação: Linux Shell Bash
+# Segue _modelo.yml. Fase 3 (rascunho para aprovação) em 2026-12-08.
+# Origem: zip Linux-Shell-Bash-Vault (105 notas, wrapper "Linux-Shell-Bash-Vault" ignorado) e relatório da Fase 2.
+
+# ── Identificação ─────────────────────────────────────────────────────────────
+nome: "Linux Shell Bash"
+pasta: "Linux-Shell-Bash-Vault"
+rotulo_readme: "Linux Shell Bash"
+rotulo_glossario: "Linux Shell Bash"
+cor_grafo: "0xEC4899"             # rosa (rgb 15477913); nenhuma das 12 cores atuais é rosa (laranja/vermelho/roxo/verde-limão já ocupados)
+
+# ── Estrutura de pastas ────────────────────────────────────────────────────────
+# Todas as pastas de origem não têm prefixo "NN - ". "99-Templates" não vira pasta do material:
+# os 3 templates vão para Templates/ da raiz (Fase 4, passo 5).
+pastas:
+  00-Início: 00 - Início
+  01-Fundamentos-Linux: 01 - Fundamentos de Linux
+  02-Terminal-e-Shell: 02 - Terminal e Shell
+  03-Processamento-de-Texto: 03 - Processamento de Texto
+  04-Bash-Fundamentos: 04 - Bash Fundamentos
+  05-Bash-Avançado: 05 - Bash Avançado
+  06-Administração: 06 - Administração
+  07-Exercícios: 07 - Exercícios
+  08-Projetos: 08 - Projetos
+  09-Cheat-Sheets: 09 - Cheat Sheets
+  10-Flashcards: 10 - Flashcards
+
+# ── Propriedades ──────────────────────────────────────────────────────────────
+sufixo_colisoes: " - Linux Shell Bash"
+
+caixa_titulos: "sentence case"    # os títulos de origem já estão em sentence case (ex.: "Permissões de arquivos")
+
+# As 105 notas de origem NÃO têm "tipo" (e usam "title" e "status" no lugar de "titulo"): o mapa antigo → novo fica vazio.
+# O tipo é definido por pasta e por nota em tipo_por_pasta e tipo_por_nota (abaixo). O incorporar_vault.py só lê o campo "tipo"
+# da nota (padrão "conceito"), então esses dois campos são aplicados por script complementar na Fase 4 (como o pos_incorporacao.py do Git-GitHub).
+tipo: {}
+
+# Campos de origem: "title" → titulo; "status" é descartado (nome antigo, sem equivalente no README).
+nivel:
+  "iniciante": "iniciante"
+  "intermediário": "intermediario"
+  "avançado": "avancado"
+
+# tipo por pasta de ORIGEM (padrão) e por nota (exceção). Valores do vocabulário já em uso no vault principal.
+tipo_por_pasta:
+  01-Fundamentos-Linux: conceito
+  02-Terminal-e-Shell: conceito
+  03-Processamento-de-Texto: conceito
+  04-Bash-Fundamentos: conceito
+  05-Bash-Avançado: conceito
+  06-Administração: conceito
+  07-Exercícios: exercicio        # as 6 notas de exercícios; o MOC é "moc" (ver tipo_por_nota)
+  08-Projetos: projeto
+  09-Cheat-Sheets: cheatsheet
+  10-Flashcards: revisao          # validate_vault.py trata "flashcards" como sinônimo de "revisao"
+tipo_por_nota:
+  Home: moc
+  Roteiro de estudos: trilha
+  grep: ferramenta
+  sed: ferramenta
+  awk: ferramenta
+  find: ferramenta
+  xargs: ferramenta
+  cat less head e tail: ferramenta
+  cut sort e uniq: ferramenta
+  tr wc e tee: ferramenta
+  shellcheck: ferramenta
+  Receitas de texto: referencia
+  Guia de estilo: guia
+  MOC Fundamentos Linux: moc
+  MOC Terminal e Shell: moc
+  MOC Processamento de Texto: moc
+  MOC Bash Fundamentos: moc
+  MOC Bash Avançado: moc
+  MOC Administração: moc
+  MOC Exercícios: moc
+  MOC Projetos: moc
+  MOC Cheat Sheets: moc
+  MOC Flashcards: moc
+
+# Tags: as 186 tags de origem estão listadas (o script mantém as não listadas). null = remover.
+# Tags de uso único dão erro no validador (só "glossario" é permitida), então todas viram um dos 17 temas amplos abaixo.
+# Removidas: linux, shell, bash (estão em todas as 105 notas; o script já acrescenta a tag do material, "linuxshellbash"),
+# e as que repetem tipo ou nível (moc, trilha, guia, indice, glossario, projeto, avancado, templates, tema, conceitos, exercicio).
+# Notas que não terão nenhuma tag temática: Home, Roteiro de estudos (→ Trilha), MOC Projetos; ficam só com "linuxshellbash".
+tags:
+  # → scripting
+  "analise": scripting
+  "argumentos": scripting
+  "aritmetica": scripting
+  "arrays": scripting
+  "aspas": scripting
+  "associativos": scripting
+  "case": scripting
+  "cleanup": scripting
+  "condicionais": scripting
+  "errexit": scripting
+  "escopo": scripting
+  "execucao": scripting
+  "exit": scripting
+  "expansao": scripting
+  "for": scripting
+  "funcoes": scripting
+  "getopts": scripting
+  "heredoc": scripting
+  "herestring": scripting
+  "idempotencia": scripting
+  "if": scripting
+  "instalador": scripting
+  "lacos": scripting
+  "nounset": scripting
+  "opcoes": scripting
+  "organizacao": scripting
+  "parametros": scripting
+  "pipefail": scripting
+  "process-substitution": scripting
+  "quoting": scripting
+  "read": scripting
+  "scripting": scripting
+  "set": scripting
+  "shebang": scripting
+  "shift": scripting
+  "status": scripting
+  "subshell": scripting
+  "test": scripting
+  "trap": scripting
+  "until": scripting
+  "variaveis": scripting
+  "while": scripting
+  # → boas-praticas
+  "boas-praticas": boas-praticas
+  "debug": boas-praticas
+  "depuracao": boas-praticas
+  "estilo": boas-praticas
+  "lint": boas-praticas
+  "padroes": boas-praticas
+  "portabilidade": boas-praticas
+  "posix": boas-praticas
+  "robustez": boas-praticas
+  "seguranca": boas-praticas
+  "shellcheck": boas-praticas
+  "xtrace": boas-praticas
+  # → fundamentos
+  "distros": fundamentos
+  "fundamentos": fundamentos
+  "historia": fundamentos
+  "kernel": fundamentos
+  "unix": fundamentos
+  # → arquivos
+  "arquivos": arquivos
+  "cp": arquivos
+  "diretorios": arquivos
+  "fhs": arquivos
+  "inode": arquivos
+  "ls": arquivos
+  "mv": arquivos
+  "rm": arquivos
+  # → permissoes
+  "chmod": permissoes
+  "chown": permissoes
+  "grupos": permissoes
+  "permissoes": permissoes
+  "root": permissoes
+  "sudo": permissoes
+  "umask": permissoes
+  "usuarios": permissoes
+  # → processos
+  "jobs": processos
+  "kill": processos
+  "processos": processos
+  "ps": processos
+  "sinais": processos
+  "top": processos
+  # → terminal
+  "alias": terminal
+  "ambiente": terminal
+  "atalhos": terminal
+  "bashrc": terminal
+  "curingas": terminal
+  "dash": terminal
+  "edicao": terminal
+  "export": terminal
+  "globbing": terminal
+  "help": terminal
+  "historico": terminal
+  "info": terminal
+  "inicializacao": terminal
+  "man": terminal
+  "path": terminal
+  "profile": terminal
+  "readline": terminal
+  "sh": terminal
+  "terminal": terminal
+  "tmux": terminal
+  "type": terminal
+  "vim": terminal
+  "which": terminal
+  "zsh": terminal
+  # → redirecionamento
+  "pipeline": redirecionamento
+  "pipelines": redirecionamento
+  "pipes": redirecionamento
+  "redirecionamento": redirecionamento
+  "stderr": redirecionamento
+  "stdin": redirecionamento
+  "stdout": redirecionamento
+  # → texto
+  "awk": texto
+  "bre": texto
+  "busca": texto
+  "cat": texto
+  "cut": texto
+  "ere": texto
+  "find": texto
+  "grep": texto
+  "head": texto
+  "less": texto
+  "receitas": texto
+  "regex": texto
+  "sed": texto
+  "sort": texto
+  "tail": texto
+  "tee": texto
+  "texto": texto
+  "tr": texto
+  "uniq": texto
+  "wc": texto
+  "xargs": texto
+  # → administracao
+  "administracao": administracao
+  "agendamento": administracao
+  "apt": administracao
+  "cron": administracao
+  "crontab": administracao
+  "dnf": administracao
+  "pacman": administracao
+  "pacotes": administracao
+  "systemctl": administracao
+  "systemd": administracao
+  "timers": administracao
+  # → logs
+  "journalctl": logs
+  "logrotate": logs
+  "logs": logs
+  "syslog": logs
+  # → rede
+  "chaves": rede
+  "curl": rede
+  "dig": rede
+  "ip": rede
+  "ping": rede
+  "rede": rede
+  "rsync": rede
+  "scp": rede
+  "ss": rede
+  "ssh": rede
+  # → discos
+  "df": discos
+  "disco": discos
+  "discos": discos
+  "du": discos
+  "lsblk": discos
+  "monitoramento": discos
+  "mount": discos
+  # → backup
+  "backup": backup
+  "compressao": backup
+  "gzip": backup
+  "tar": backup
+  # → exercicios
+  "exercicios": exercicios
+  # → flashcards
+  "flashcards": flashcards
+  # → cheat-sheet
+  "cheatsheet": cheat-sheet
+  # → removidas (repetem material, tipo ou nível)
+  "avancado": null
+  "bash": null
+  "conceitos": null
+  "exercicio": null
+  "glossario": null
+  "guia": null
+  "indice": null
+  "linux": null
+  "moc": null
+  "projeto": null
+  "shell": null
+  "tema": null
+  "templates": null
+  "trilha": null
+
+# ── Arquivos descartados (Fase 1) ─────────────────────────────────────────────
+# Ficam em _entrada; nada é apagado.
+descartados:
+  - "00-Início/Como usar este vault.md"        # guia interno do vault de origem (5 notas apontam para ele; ver observacoes, item 4)
+  - "99-Templates/Índice de Templates.md"      # substituído por MOC - Templates (2 notas apontam para ele)
+  # .obsidian/ (app.json, core-plugins.json, templates.json): não é nota; o script ignora.
+
+# ── Glossário ─────────────────────────────────────────────────────────────────
+# 50 verbetes A-Z (22 letras) + 3 armadilhas no fim; serão agrupados em tópicos ### na Fase 6.
+glossario_interno: "00-Início/Glossário.md"
+
+glossario_topicos:
+  - "Linux, Unix e sistema de arquivos"
+  - "Terminal, shell e ambiente"
+  - "Processos, sinais e jobs"
+  - "Expansões, quoting e redirecionamento"
+  - "Bash: scripts e controle de fluxo"
+  - "Administração do sistema"
+
+# ── Duplicados ────────────────────────────────────────────────────────────────
+# Pares vêm de grep no vault principal (não da tabela de similaridade da Fase 2, que traz falsos positivos como
+# "Cheat Sheet Bash" x "Cheat Sheet - STL"). Nomes de "nome_novo" são os FINAIS (depois do sufixo/prefixo).
+# Todos são entre materiais diferentes, então a ação padrão é "ligar" ("Veja também" nas duas notas).
+duplicados:
+  - nome_novo: Permissões de arquivos - Linux Shell Bash
+    nome_existente: Permissões de Arquivos
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/07 - Sistemas de Arquivos. Colisão de nome (aprovada com sufixo).
+  - nome_novo: Permissões de arquivos - Linux Shell Bash
+    nome_existente: chmod e chown
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/13 - Ferramentas Linux.
+  - nome_novo: Pipes - Linux Shell Bash
+    nome_existente: Pipes
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/03 - Processos e Threads. Colisão de nome.
+  - nome_novo: grep - Linux Shell Bash
+    nome_existente: grep
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/13 - Ferramentas Linux. Colisão de nome.
+  - nome_novo: sed - Linux Shell Bash
+    nome_existente: sed
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/13 - Ferramentas Linux. Colisão de nome.
+  - nome_novo: awk - Linux Shell Bash
+    nome_existente: awk
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/13 - Ferramentas Linux. Colisão de nome.
+  - nome_novo: Processos e ps
+    nome_existente: Processos
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/03 - Processos e Threads (80% na Fase 2).
+  - nome_novo: Processos e ps
+    nome_existente: ps
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/13 - Ferramentas Linux.
+  - nome_novo: Sinais e kill
+    nome_existente: Sinais
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/03 - Processos e Threads. Não apareceu na Fase 2 (nomes diferentes).
+  - nome_novo: Cron e systemd timers
+    nome_existente: cron
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/13 - Ferramentas Linux.
+  - nome_novo: systemd e journalctl
+    nome_existente: Init e systemd
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/09 - Boot. Também liga com systemctl e journalctl, em SO-Vault/13 - Ferramentas Linux.
+  - nome_novo: Discos e sistemas de arquivos
+    nome_existente: Sistemas de Arquivos - Conceitos
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/07 - Sistemas de Arquivos. Também liga com df e du e mount, em 13 - Ferramentas Linux.
+  - nome_novo: Logs do sistema
+    nome_existente: journalctl
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/13 - Ferramentas Linux. Também liga com dmesg.
+  - nome_novo: Rede
+    nome_existente: ip
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/13 - Ferramentas Linux. Também liga com ss.
+  - nome_novo: Distribuições Linux
+    nome_existente: Linux
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/12 - Sistemas Reais.
+  # Homônimos sem relação de conteúdo: só o sufixo, nenhuma ligação.
+  - nome_novo: Aliases - Linux Shell Bash
+    nome_existente: Aliases
+    material_existente: Obsidian-Vault
+    acao: ignorar
+    nota: Alias de shell (alias ll='ls -l') x aliases de nota do Obsidian. Só o sufixo.
+  - nome_novo: Funções - Linux Shell Bash
+    nome_existente: Funções
+    material_existente: Rust-Vault
+    acao: ignorar
+    nota: Funções do Bash x funções de Rust. Só o sufixo.
+  - nome_novo: Arrays - Linux Shell Bash
+    nome_existente: Arrays
+    material_existente: Rust-Vault
+    acao: ignorar
+    nota: Arrays do Bash x arrays de Rust. Só o sufixo.
+  - nome_novo: Variáveis - Linux Shell Bash
+    nome_existente: Variáveis e Inicialização
+    material_existente: Cpp-Vault
+    acao: ignorar
+    nota: Conflito só com o ALIAS "Variáveis" da nota de Cpp (Cpp-Vault/02 - Básico da Linguagem). Ver observacoes, item 5.
+  - nome_novo: Variáveis de ambiente
+    nome_existente: Variáveis de ambiente em containers
+    material_existente: Docker-Vault
+    acao: ignorar
+    nota: 80% na Fase 2 só pelo texto do nome. Assunto próximo, mas Docker trata env em containers; sem ligação (ver extras no item 6).
+
+# ── Observações ───────────────────────────────────────────────────────────────
+observacoes: |
+  Decisões deste vault (Fase 3, rascunho de 2026-12-08). O que o _modelo.yml não cobre fica aqui e é aplicado
+  por script complementar na Fase 4 (renomeações, tipos, aliases, links, Veja também), como foi feito no Git-GitHub.
+
+  1. Números: 105 notas de origem. Descartadas: 2 (Como usar este vault, Índice de Templates) + Glossário interno
+     (mesclado na Fase 6). Templates: 3 vão para Templates/. Ficam em Linux-Shell-Bash-Vault: 99 notas
+     (Home e Roteiro de estudos reaproveitados + 97 de conteúdo) + 1 Índice novo = 100 notas.
+     Análise da Fase 2: 0 tags inline fora de #flashcards (só as 7 notas Flashcards usam #flashcards, permitido),
+     0 aliases nas notas de origem (nenhum conflito de alias novo), 12 colisões (lista completa no item 3).
+
+  2. Frontmatter: "title" → titulo (igual ao H1 sem emoji); "status" removido; "tipo" criado (ver tipo_por_pasta e
+     tipo_por_nota); "criado" NÃO é criado (nenhuma nota de origem tem data; nunca inventar). "nivel": intermediário →
+     intermediario, avançado → avancado. "relacionados" mantido (os wikilinks são reescritos).
+     H1 com dois pontos ("# Exercícios: Administração", "# Flashcards: Administração") vira o título final com " - ".
+
+  3. Colisões com o vault principal (12) e tratamento:
+     - Sufixo " - Linux Shell Bash": Permissões de arquivos (SO), Pipes (SO), grep, sed, awk (SO), Aliases (Obsidian),
+       Funções (Rust), Arrays (Rust). O nome antigo vira alias SÓ se não conflitar com o nome existente (hoje conflitaria:
+       "Pipes", "grep" etc. são nomes de outras notas), então estas 8 NÃO recebem alias com o nome antigo.
+     - Variáveis: conflito com o ALIAS "Variáveis" de Cpp-Vault (o incorporar_vault.py só compara nomes, não aliases; o
+       validador pegaria). Ver item 5.
+     - Glossário (descartado, vai para a Fase 6), Home (vira "Home - Linux Shell Bash"; "Home" é alias de "Home - Cpp"),
+       Template Exercício (vira "Template - Exercício - Linux Shell Bash"; "Template Exercício" é alias de "Template - exercício - Rust").
+
+  4. 00 - Início (como no Git-GitHub): aproveitar o corpo para não perder texto.
+     - "Home.md" → "Home - Linux Shell Bash" (tipo moc).
+     - "Roteiro de estudos.md" → "Trilha de aprendizado - Linux Shell Bash" (tipo trilha; "Roteiro de estudos" vira alias).
+     - "Índice - Linux Shell Bash" (tipo indice) é criado por scripts/novo_material.py; não há MOC 00 na origem.
+     - Links para notas descartadas: [[Como usar este vault]] (5 notas) → remover o link e manter o texto;
+       [[Glossário]] (4 notas) → Glossário da raiz; [[Índice de Templates]] (2 notas) → [[MOC - Templates]].
+
+  5. Renomeações (links, titulo e H1 reescritos; o nome antigo vira alias, exceto onde o item 3 diz o contrário):
+     - Prefixos por tipo do README:
+         Cheat Sheet Atalhos → Cheat Sheet - Atalhos; Cheat Sheet Bash → Cheat Sheet - Bash;
+         Cheat Sheet Permissões → Cheat Sheet - Permissões; Cheat Sheet grep sed awk → Cheat Sheet - grep, sed e awk.
+         Projeto 1 a 5 → Projeto 01 a 05 (mesmo texto depois de " - ").
+         Flashcards Administração / Bash Avançado / Bash Fundamentos / Fundamentos Linux / Processamento de Texto /
+         Terminal e Shell → "Flashcards - <mesmo tema>".
+         Exercícios <tema> (6 notas) → "Exercícios - <tema> - Linux Shell Bash" (ex.: "Exercícios - Administração - Linux Shell Bash").
+         Decisão D1: o README define "Exercícios - <Nível> - <Material>", mas aqui as 6 notas são por TEMA e três delas são
+         intermediário (Administração, Bash Fundamentos, Processamento de Texto), então "por nível" geraria nome duplicado.
+         Alternativa: mesclar por nível (3 notas), o que mexe em texto e exige aprovação.
+     - MOCs por pasta: "MOC <Pasta>" → "MOC NN - <Pasta>", como no Git-GitHub (é o padrão do material mais recente, com pastas
+         numeradas): MOC 01 - Fundamentos de Linux, MOC 02 - Terminal e Shell, MOC 03 - Processamento de Texto,
+         MOC 04 - Bash Fundamentos, MOC 05 - Bash Avançado, MOC 06 - Administração, MOC 07 - Exercícios, MOC 08 - Projetos,
+         MOC 09 - Cheat Sheets, MOC 10 - Flashcards. Decisão D2: os outros materiais usam "MOC - <Tema>" (ex.: "MOC - Redes");
+         o README não fixa. Alternativa: "MOC - <Tema> - Linux Shell Bash".
+     - Templates: Template Nota → "Template - Nota - Linux Shell Bash"; Template Exercício → "Template - Exercício - Linux Shell Bash";
+         Template Flashcard → "Template - Flashcard - Linux Shell Bash". {{title}} intocado (os templates não usam {{date}}). Sufixo nos 3 porque o
+         conteúdo é específico do material (frontmatter com tags linux/shell/bash e seções Sintaxe / Exemplos comentados).
+     - Variáveis → "Variáveis - Linux Shell Bash". Decisão D3: alternativa é manter o nome "Variáveis" e remover o alias "Variáveis"
+         da nota Cpp "Variáveis e Inicialização" (altera nota existente de outro material); o sufixo é menos invasivo.
+     - Nomes sem — nem (): nenhuma nota de origem tem; "set -euo pipefail" e "Aritmética, substituição de comandos e chaves" ficam como estão.
+
+  6. Ligações extras sugeridas (não incluídas em "duplicados"; valem se você aprovar): sudo e privilégios ↔ Cheat Sheet - Linux Privilege Escalation
+     (Ciberseguranca-Vault); Sinais e kill ↔ Init, PID 1 e sinais (Docker-Vault); SSH scp e rsync ↔ Chaves SSH (Git-GitHub-Vault);
+     Variáveis de ambiente ↔ Variáveis de ambiente em containers (Docker-Vault).
+
+  7. Pastas: 09 - Cheat Sheets e 10 - Flashcards ficam como estão (o Git-GitHub também manteve a estrutura de origem).
+     Os outros materiais colocam esse conteúdo em "Referência" ou "Material de Apoio"; não renumerar agora.
+     A numeração de origem é 00 a 10 contínua, então basta o formato "NN - Nome".
+
+  8. Glossário (Fase 6): o glossário interno tem 50 verbetes + 3 armadilhas ("Confundir terminal com shell", "Achar que sh é sempre Bash",
+     "Misturar globbing com regex"). Proposta: não importar os 4 verbetes que descrevem o vault de origem (Frontmatter, MOC, Wikilink, Home)
+     nem as 3 armadilhas (não são termos); sobram 46 verbetes. Confirmar.

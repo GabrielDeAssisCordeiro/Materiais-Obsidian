@@ -107,3 +107,4 @@ systemd-analyze blame | head; systemd-analyze critical-chain
 ## Veja também
 
 [[Init e systemd]] · [[journalctl]] · [[MOC - Ferramentas Nativas do Linux]]
+- [[systemd e journalctl]]

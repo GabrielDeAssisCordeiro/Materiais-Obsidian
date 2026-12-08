@@ -5,7 +5,7 @@
 | SO-Vault/00 - Início/Trilha de aprendizado - SO.md | Trilha de aprendizado - SO | trilha | iniciante | 3306 |
 | SO-Vault/00 - Início/Índice - SO.md | Índice - SO | indice | iniciante | 8364 |
 | SO-Vault/01 - Fundamentos/História e Evolução dos Sistemas Operacionais.md | História e Evolução dos Sistemas Operacionais | conceito | iniciante | 3804 |
-| SO-Vault/01 - Fundamentos/Interrupções.md | Interrupções | conceito | intermediario | 4483 |
+| SO-Vault/01 - Fundamentos/Interrupções.md | Interrupções | conceito | intermediario | 4521 |
 | SO-Vault/01 - Fundamentos/Kernel vs User Space.md | Kernel vs User Space | conceito | iniciante | 3359 |
 | SO-Vault/01 - Fundamentos/MOC - Fundamentos - SO.md | MOC - Fundamentos - SO | moc | iniciante | 1197 |
 | SO-Vault/01 - Fundamentos/Modos de Operação da CPU.md | Modos de Operação da CPU | conceito | intermediario | 3351 |
@@ -18,7 +18,7 @@
 | SO-Vault/01 - Fundamentos/SO em Lote (Batch).md | SO em Lote (Batch) | conceito | iniciante | 2357 |
 | SO-Vault/01 - Fundamentos/System Calls.md | System Calls | conceito | intermediario | 4059 |
 | SO-Vault/01 - Fundamentos/Tipos de Sistemas Operacionais.md | Tipos de Sistemas Operacionais | conceito | iniciante | 2822 |
-| SO-Vault/01 - Fundamentos/Traps e Exceções.md | Traps e Exceções | conceito | intermediario | 3471 |
+| SO-Vault/01 - Fundamentos/Traps e Exceções.md | Traps e Exceções | conceito | intermediario | 3516 |
 | SO-Vault/02 - Arquitetura/Arquitetura em Camadas.md | Arquitetura em Camadas | conceito | intermediario | 3097 |
 | SO-Vault/02 - Arquitetura/Comparação de Arquiteturas com Exemplos Reais.md | Comparação de Arquiteturas com Exemplos Reais | conceito | intermediario | 4378 |
 | SO-Vault/02 - Arquitetura/Exokernel.md | Exokernel | conceito | avancado | 3336 |
@@ -51,22 +51,22 @@
 | SO-Vault/05 - Sincronização/Deadlock (Impasse).md | Deadlock (Impasse) | conceito | intermediario | 3584 |
 | SO-Vault/05 - Sincronização/MOC - Sincronização.md | MOC - Sincronização | moc | intermediario | 1265 |
 | SO-Vault/05 - Sincronização/Monitores e Variáveis de Condição.md | Monitores e Variáveis de Condição | conceito | avancado | 4118 |
-| SO-Vault/05 - Sincronização/Mutex.md | Mutex | conceito | intermediario | 4341 |
+| SO-Vault/05 - Sincronização/Mutex.md | Mutex | conceito | intermediario | 4382 |
 | SO-Vault/05 - Sincronização/Operações Atômicas e Spinlocks.md | Operações Atômicas e Spinlocks | conceito | avancado | 4233 |
 | SO-Vault/05 - Sincronização/Problemas Clássicos de Sincronização.md | Problemas Clássicos de Sincronização | conceito | avancado | 4650 |
 | SO-Vault/05 - Sincronização/Semáforos.md | Semáforos | conceito | intermediario | 3688 |
 | SO-Vault/05 - Sincronização/Seção Crítica.md | Seção Crítica | conceito | intermediario | 3419 |
 | SO-Vault/05 - Sincronização/Soluções para Deadlock.md | Soluções para Deadlock | conceito | avancado | 5918 |
-| SO-Vault/06 - Memória/Algoritmos de Substituição de Páginas.md | Algoritmos de Substituição de Páginas | conceito | avancado | 4131 |
+| SO-Vault/06 - Memória/Algoritmos de Substituição de Páginas.md | Algoritmos de Substituição de Páginas | conceito | avancado | 4211 |
 | SO-Vault/06 - Memória/Alocadores de Memória.md | Alocadores de Memória | conceito | avancado | 4348 |
 | SO-Vault/06 - Memória/Gerenciamento de Memória.md | Gerenciamento de Memória | conceito | iniciante | 3159 |
 | SO-Vault/06 - Memória/MOC - Gerenciamento de Memória.md | MOC - Gerenciamento de Memória | moc | intermediario | 1196 |
-| SO-Vault/06 - Memória/Memória Virtual.md | Memória Virtual | conceito | intermediario | 4226 |
-| SO-Vault/06 - Memória/Page Faults.md | Page Faults | conceito | intermediario | 3691 |
-| SO-Vault/06 - Memória/Paginação.md | Paginação | conceito | intermediario | 4027 |
-| SO-Vault/06 - Memória/Segmentação.md | Segmentação | conceito | intermediario | 2463 |
+| SO-Vault/06 - Memória/Memória Virtual.md | Memória Virtual | conceito | intermediario | 4260 |
+| SO-Vault/06 - Memória/Page Faults.md | Page Faults | conceito | intermediario | 3739 |
+| SO-Vault/06 - Memória/Paginação.md | Paginação | conceito | intermediario | 4073 |
+| SO-Vault/06 - Memória/Segmentação.md | Segmentação | conceito | intermediario | 2511 |
 | SO-Vault/06 - Memória/Swap e Thrashing.md | Swap e Thrashing | conceito | intermediario | 4225 |
-| SO-Vault/06 - Memória/TLB - Translation Lookaside Buffer.md | TLB - Translation Lookaside Buffer | conceito | avancado | 3892 |
+| SO-Vault/06 - Memória/TLB - Translation Lookaside Buffer.md | TLB - Translation Lookaside Buffer | conceito | avancado | 3902 |
 | SO-Vault/07 - Sistemas de Arquivos/APFS.md | APFS | conceito | intermediario | 3809 |
 | SO-Vault/07 - Sistemas de Arquivos/Btrfs.md | Btrfs | conceito | avancado | 4430 |
 | SO-Vault/07 - Sistemas de Arquivos/Inodes.md | Inodes | conceito | intermediario | 4569 |
@@ -74,15 +74,15 @@
 | SO-Vault/07 - Sistemas de Arquivos/MOC - Sistemas de Arquivos.md | MOC - Sistemas de Arquivos | moc | intermediario | 1427 |
 | SO-Vault/07 - Sistemas de Arquivos/NTFS.md | NTFS | conceito | intermediario | 4661 |
 | SO-Vault/07 - Sistemas de Arquivos/Permissões de Arquivos.md | Permissões de Arquivos | conceito | iniciante | 4264 |
-| SO-Vault/07 - Sistemas de Arquivos/Sistemas de Arquivos - Conceitos.md | Sistemas de Arquivos - Conceitos | conceito | iniciante | 5727 |
+| SO-Vault/07 - Sistemas de Arquivos/Sistemas de Arquivos - Conceitos.md | Sistemas de Arquivos - Conceitos | conceito | iniciante | 5775 |
 | SO-Vault/07 - Sistemas de Arquivos/VFS - Virtual File System.md | VFS - Virtual File System | conceito | avancado | 4119 |
 | SO-Vault/07 - Sistemas de Arquivos/ZFS.md | ZFS | conceito | avancado | 5025 |
 | SO-Vault/07 - Sistemas de Arquivos/ext4.md | ext4 | conceito | intermediario | 4135 |
-| SO-Vault/08 - Entrada e Saída/Buffering, Cache e Spooling.md | Buffering, Cache e Spooling | conceito | intermediario | 4820 |
-| SO-Vault/08 - Entrada e Saída/DMA - Acesso Direto à Memória.md | DMA - Acesso Direto à Memória | conceito | avancado | 4451 |
+| SO-Vault/08 - Entrada e Saída/Buffering, Cache e Spooling.md | Buffering, Cache e Spooling | conceito | intermediario | 4853 |
+| SO-Vault/08 - Entrada e Saída/DMA - Acesso Direto à Memória.md | DMA - Acesso Direto à Memória | conceito | avancado | 4461 |
 | SO-Vault/08 - Entrada e Saída/Dispositivos de Bloco e de Caractere.md | Dispositivos de Bloco e de Caractere | conceito | intermediario | 4401 |
-| SO-Vault/08 - Entrada e Saída/Drivers de Dispositivo.md | Drivers de Dispositivo | conceito | intermediario | 4447 |
-| SO-Vault/08 - Entrada e Saída/Entrada e Saída (E-S).md | Entrada e Saída (E-S) | conceito | intermediario | 4313 |
+| SO-Vault/08 - Entrada e Saída/Drivers de Dispositivo.md | Drivers de Dispositivo | conceito | intermediario | 4492 |
+| SO-Vault/08 - Entrada e Saída/Entrada e Saída (E-S).md | Entrada e Saída (E-S) | conceito | intermediario | 4350 |
 | SO-Vault/08 - Entrada e Saída/Escalonadores de Disco.md | Escalonadores de Disco | conceito | avancado | 4386 |
 | SO-Vault/08 - Entrada e Saída/MOC - Entrada e Saída.md | MOC - Entrada e Saída | moc | intermediario | 1031 |
 | SO-Vault/09 - Boot/BIOS e UEFI.md | BIOS e UEFI | conceito | intermediario | 4798 |
@@ -103,7 +103,7 @@
 | SO-Vault/11 - Virtualização e Containers/Hypervisors.md | Hypervisors | conceito | avancado | 5349 |
 | SO-Vault/11 - Virtualização e Containers/MOC - Virtualização e Containers.md | MOC - Virtualização e Containers | moc | intermediario | 1282 |
 | SO-Vault/11 - Virtualização e Containers/Namespaces do Linux - SO.md | Namespaces do Linux - SO | conceito | avancado | 4620 |
-| SO-Vault/11 - Virtualização e Containers/Virtualização.md | Virtualização | conceito | intermediario | 5795 |
+| SO-Vault/11 - Virtualização e Containers/Virtualização.md | Virtualização | conceito | intermediario | 5835 |
 | SO-Vault/12 - Sistemas Reais/Android.md | Android | conceito | intermediario | 4104 |
 | SO-Vault/12 - Sistemas Reais/Comparativo Final de Sistemas Operacionais.md | Comparativo Final de Sistemas Operacionais | conceito | intermediario | 6041 |
 | SO-Vault/12 - Sistemas Reais/FreeBSD.md | FreeBSD | conceito | intermediario | 3711 |

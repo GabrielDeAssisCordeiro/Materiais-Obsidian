@@ -90,6 +90,13 @@
         "a": 1,
         "rgb": 8702998
       }
+    },
+    {
+      "query": "path:\"Arquitetura-de-Computadores-Vault/\"",
+      "color": {
+        "a": 1,
+        "rgb": 15485081
+      }
     }
   ],
   "collapse-display": true,

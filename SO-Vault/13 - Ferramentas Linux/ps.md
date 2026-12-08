@@ -83,3 +83,4 @@ ps -eo pid,comm,wchan:20 | head                       # onde dormem no kernel
 ## Veja também
 
 [[top e htop]] · [[Estados de Processo]] · [[MOC - Ferramentas Nativas do Linux]]
+- [[Processos e ps]]

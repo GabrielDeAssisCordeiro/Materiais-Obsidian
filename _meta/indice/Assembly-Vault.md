@@ -4,15 +4,15 @@
 | Assembly-Vault/00 - Início/Home - Assembly.md | Home - Assembly | moc | iniciante | 1133 |
 | Assembly-Vault/00 - Início/Trilha de aprendizado - Assembly.md | Trilha de aprendizado - Assembly | trilha | iniciante | 1901 |
 | Assembly-Vault/00 - Início/Índice - Assembly.md | Índice - Assembly | indice | iniciante | 24011 |
-| Assembly-Vault/01 - Fundamentos de Arquitetura e Assembly/01 - Fundamentos de Arquitetura e Assembly.md | 01 - Fundamentos de Arquitetura e Assembly | modulo | iniciante | 29471 |
-| Assembly-Vault/02 - Registradores e Memória/02 - Registradores e Memória.md | 02 - Registradores e Memória | modulo | iniciante | 31998 |
+| Assembly-Vault/01 - Fundamentos de Arquitetura e Assembly/01 - Fundamentos de Arquitetura e Assembly.md | 01 - Fundamentos de Arquitetura e Assembly | modulo | iniciante | 29537 |
+| Assembly-Vault/02 - Registradores e Memória/02 - Registradores e Memória.md | 02 - Registradores e Memória | modulo | iniciante | 32058 |
 | Assembly-Vault/03 - Instruções Básicas e Controle de Fluxo/03 - Instruções Básicas e Controle de Fluxo.md | 03 - Instruções Básicas e Controle de Fluxo | modulo | iniciante | 31763 |
-| Assembly-Vault/04 - Procedimentos, Stack e Calling Conventions/04 - Procedimentos, Stack e Calling Conventions.md | 04 - Procedimentos, Stack e Calling Conventions | modulo | intermediario | 35961 |
-| Assembly-Vault/05 - Entrada-Saída e System Calls/05 - Entrada-Saída e System Calls.md | 05 - Entrada/Saída e System Calls | modulo | intermediario | 35087 |
+| Assembly-Vault/04 - Procedimentos, Stack e Calling Conventions/04 - Procedimentos, Stack e Calling Conventions.md | 04 - Procedimentos, Stack e Calling Conventions | modulo | intermediario | 36043 |
+| Assembly-Vault/05 - Entrada-Saída e System Calls/05 - Entrada-Saída e System Calls.md | 05 - Entrada/Saída e System Calls | modulo | intermediario | 35149 |
 | Assembly-Vault/06 - Estruturas de Dados e Arrays/06 - Estruturas de Dados e Arrays.md | 06 - Estruturas de Dados e Arrays | modulo | intermediario | 38721 |
-| Assembly-Vault/07 - Assembly Avançado (x86-x64)/07 - Assembly Avançado (x86-x64).md | 07 - Assembly Avançado (x86/x64) | modulo | avancado | 60271 |
-| Assembly-Vault/08 - ARM e AArch64/08 - ARM e AArch64.md | 08 - ARM e AArch64 | modulo | avancado | 52185 |
-| Assembly-Vault/09 - Otimização, SIMD e Performance/09 - Otimização, SIMD e Performance.md | 09 - Otimização, SIMD e Performance | modulo | avancado | 47140 |
+| Assembly-Vault/07 - Assembly Avançado (x86-x64)/07 - Assembly Avançado (x86-x64).md | 07 - Assembly Avançado (x86/x64) | modulo | avancado | 60310 |
+| Assembly-Vault/08 - ARM e AArch64/08 - ARM e AArch64.md | 08 - ARM e AArch64 | modulo | avancado | 52224 |
+| Assembly-Vault/09 - Otimização, SIMD e Performance/09 - Otimização, SIMD e Performance.md | 09 - Otimização, SIMD e Performance | modulo | avancado | 47193 |
 | Assembly-Vault/10 - Laboratórios e Projetos/10 - Laboratórios e Projetos.md | 10 - Laboratórios e Projetos | modulo | iniciante | 8031 |
 | Assembly-Vault/10 - Laboratórios e Projetos/Laboratório 01 - Hello World e Operações Básicas.md | Laboratório 01 - Hello World e Operações Básicas | laboratorio | iniciante | 7252 |
 | Assembly-Vault/10 - Laboratórios e Projetos/Laboratório 02 - Calculadora em Assembly.md | Laboratório 02 - Calculadora em Assembly | laboratorio | iniciante | 7040 |

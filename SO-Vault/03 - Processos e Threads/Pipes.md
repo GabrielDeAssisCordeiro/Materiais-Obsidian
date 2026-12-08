@@ -112,3 +112,4 @@ Get-Process | Where-Object CPU -gt 10 | Sort-Object CPU -Descending | Select -Fi
 ## Veja também
 
 [[IPC - Comunicação entre Processos]] · [[Sockets]] · [[MOC - Processos e Threads]]
+- [[Pipes - Linux Shell Bash]]

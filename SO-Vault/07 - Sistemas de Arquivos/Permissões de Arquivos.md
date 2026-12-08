@@ -137,3 +137,4 @@ print(oct(os.stat("segredo.txt").st_mode & 0o777))
 ## Veja também
 
 [[chmod e chown]] · [[Controle de Acesso]] · [[MOC - Sistemas de Arquivos]]
+- [[Permissões de arquivos - Linux Shell Bash]]

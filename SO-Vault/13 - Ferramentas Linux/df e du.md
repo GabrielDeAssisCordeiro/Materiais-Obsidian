@@ -95,3 +95,4 @@ find / -xdev -type f -size +1G 2>/dev/null
 ## Veja também
 
 [[mount]] · [[lsof]] · [[Inodes]] · [[MOC - Ferramentas Nativas do Linux]]
+- [[Discos e sistemas de arquivos]]

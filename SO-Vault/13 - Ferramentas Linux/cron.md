@@ -131,3 +131,4 @@ WantedBy=timers.target
 ## Veja também
 
 [[systemctl]] · [[SO em Lote (Batch)]] · [[MOC - Ferramentas Nativas do Linux]]
+- [[Cron e systemd timers]]

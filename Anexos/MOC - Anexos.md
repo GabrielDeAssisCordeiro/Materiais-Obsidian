@@ -58,6 +58,11 @@ Mapa de conteúdo dos **anexos** de todos os vaults (canvases e bases). Os arqui
 - [[Mapa geral de Git.canvas]] — todas as pastas do vault em uma única visão, na ordem de estudo
 - [[Fluxo de colaboração no GitHub.canvas]] — da issue à release, com os ciclos de revisão e CI
 
+## Arquitetura de Computadores
+
+- [[Mapa Geral do Computador.canvas]] — visão geral do computador, do programador ao transistor
+- [[Hierarquia de Memória.canvas]] — hierarquia de memória e cache, da localidade à coerência
+
 ## Veja também
 
 - [[MOC - Boas Práticas]]

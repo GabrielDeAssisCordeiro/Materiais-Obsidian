@@ -160,7 +160,7 @@ class Plano:
 
     # 2
     def mover_templates(self):
-        tdir = os.path.join(self.pasta, "Templates")
+        tdir = os.path.join(self.pasta, self.cfg.get("templates_pasta", "Templates"))
         if not os.path.isdir(tdir):
             self.log("2. Templates: nada a mover")
             return
@@ -171,9 +171,13 @@ class Plano:
         for f in sorted(os.listdir(tdir)):
             if rel(self.pasta, os.path.join(tdir, f)) in descartar:
                 continue
-            dst = os.path.join(destino, f)
+            ren_t = self.cfg.get("templates_renomear") or {}
+            f_novo = ren_t.get(f[:-3], f[:-3]) + f[-3:] if f.endswith(".md") else f
+            if f_novo != f:
+                self.link_map[lk(f[:-3])] = f_novo[:-3]
+            dst = os.path.join(destino, f_novo)
             if os.path.exists(dst):
-                self.erros.append(f"templates: {f} já existe em Templates/")
+                self.erros.append(f"templates: {f_novo} já existe em Templates/")
                 continue
             shutil.move(os.path.join(tdir, f), dst)
             self.templates_movidos.append(dst)
@@ -194,7 +198,7 @@ class Plano:
                 os.remove(dst)
             shutil.move(p, dst)
             n += 1
-        tdir = os.path.join(self.pasta, "Templates")
+        tdir = os.path.join(self.pasta, self.cfg.get("templates_pasta", "Templates"))
         if os.path.isdir(tdir) and not os.listdir(tdir):
             os.rmdir(tdir)
         self.log(f"3. Notas descartadas movidas para {self.cfg.get('descartados_destino')}: {n}")
@@ -240,7 +244,7 @@ class Plano:
             y, corpo = split_fm(t)
             if y is not None:
                 tit_antigo = re.sub(r"^[^\w(\[`\"']+", "", antigo).strip()
-                if str(y.get("titulo", "")).strip() == tit_antigo:
+                if self.cfg.get("renomear_forca_titulo") or str(y.get("titulo", "")).strip() == tit_antigo:
                     y["titulo"] = novo
                     corpo = trocar_h1(corpo, novo)
                 _, ali = self.nomes_e_aliases_do_repo(excluir=novo_p)
@@ -472,7 +476,8 @@ class Plano:
             estrut.append(f"falta {self.cfg['pasta']}/00 - Início")
         else:
             notas = sorted(f for f in os.listdir(ini) if f.endswith(".md"))
-            esperado = {"Home - Git e GitHub.md", "Índice - Git e GitHub.md", "Trilha de aprendizado - Git e GitHub.md"}
+            rot = self.cfg.get("rotulo", "Git e GitHub")
+            esperado = {f"Home - {rot}.md", f"Índice - {rot}.md", f"Trilha de aprendizado - {rot}.md"}
             if set(notas) != esperado:
                 estrut.append(f"00 - Início tem {notas}")
         return quebrados, canv_ruins, dup, estrut

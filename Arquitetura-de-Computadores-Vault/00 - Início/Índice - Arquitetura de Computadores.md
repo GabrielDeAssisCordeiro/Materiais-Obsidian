@@ -26,7 +26,7 @@ relacionados:
 |---|---|
 | [[Home - Arquitetura de Computadores]] | Painel principal e índice de todas as pastas |
 | [[Trilha de aprendizado - Arquitetura de Computadores]] | Roteiros por nível |
-| [[Glossário]] | Termos-chave em ordem alfabética |
+| [[Glossário]] | Glossário do repositório, com os termos de Arquitetura de Computadores na seção [[Glossário#Arquitetura de Computadores]] |
 | [[Mapa Geral do Computador.canvas]] | Canvas com visão geral do computador |
 | [[Hierarquia de Memória.canvas]] | Canvas da hierarquia de memória e da cache |
 

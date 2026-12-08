@@ -104,3 +104,4 @@ Servidores web e bancos de dados, nuvem e contêineres, supercomputadores (100% 
 ## Veja também
 
 [[Kernel Monolítico]] · [[Comparativo Final de Sistemas Operacionais]] · [[MOC - Sistemas Operacionais Reais]]
+- [[Distribuições Linux]]

@@ -142,3 +142,4 @@ sudo nft list ruleset | head                          # firewall
 ## Veja também
 
 [[ss]] · [[Namespaces do Linux - SO]] · [[MOC - Ferramentas Nativas do Linux]]
+- [[Rede]]
