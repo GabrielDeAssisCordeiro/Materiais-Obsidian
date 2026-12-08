@@ -145,3 +145,4 @@ if ($m.WaitOne(1000)) { try { "na seção crítica" } finally { $m.ReleaseMutex(
 ## Veja também
 
 [[Semáforos]] · [[Monitores e Variáveis de Condição]] · [[MOC - Sincronização]]
+- [[Sincronização e operações atômicas]]

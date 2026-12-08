@@ -117,3 +117,5 @@ sudo sysctl vm.swappiness=10            # prefere descartar cache a usar swap
 ## Veja também
 
 [[Page Faults]] · [[Swap e Thrashing]] · [[Memória Virtual]] · [[MOC - Gerenciamento de Memória]]
+- [[Falta de página e substituição de páginas]]
+- [[Políticas de substituição]]

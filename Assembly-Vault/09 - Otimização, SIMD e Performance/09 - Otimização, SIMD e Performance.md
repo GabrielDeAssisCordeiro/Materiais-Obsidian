@@ -812,3 +812,7 @@ Laboratórios relacionados: **análise de performance** dos [[Laboratório 04 - 
 > - **Assembly vale** em instruções sem intrínseco, *kernels* numéricos quentes, código de sistema e tempo constante. **Não vale** sem medição, quando um algoritmo/estrutura melhor resolve ou quando o compilador já faz bem. Mantenha referência em C, testes e *dispatch*.
 
 **Próximo:** [[10 - Laboratórios e Projetos]] · **Ver também:** [[Glossário#Assembly (x86-64 e ARM)]] · [[Cheat Sheet - Instruções]] · [[11 - Referência]] · [[Índice - Assembly]]
+
+## Veja também
+
+- [[SIMD e processamento vetorial]]

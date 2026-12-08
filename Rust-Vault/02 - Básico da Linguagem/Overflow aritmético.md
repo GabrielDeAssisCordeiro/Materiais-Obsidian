@@ -40,3 +40,4 @@ fn main() {
 - [[Tipos escalares]]
 - [[Operadores]]
 - [[Conversão entre tipos]]
+- [[Extensão de sinal e overflow]]

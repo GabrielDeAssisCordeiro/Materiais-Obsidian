@@ -120,3 +120,4 @@ request_irq(irq, meu_isr, IRQF_SHARED, "meu_dispositivo", dev);
 ## Veja também
 
 [[Traps e Exceções]] · [[System Calls]] · [[Drivers de Dispositivo]] · [[DMA - Acesso Direto à Memória]] · [[MOC - Fundamentos - SO]]
+- [[Interrupções de entrada e saída]]

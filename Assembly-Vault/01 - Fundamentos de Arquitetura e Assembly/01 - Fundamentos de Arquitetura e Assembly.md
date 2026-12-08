@@ -634,3 +634,7 @@ Os laboratórios que acompanham este módulo: [[Laboratório 01 - Hello World e 
 > - Em x64, escrever em registrador de **32 bits zera os 32 superiores**, o que permite instruções menores (`mov eax, 1` em vez de `mov rax, 1`).
 
 **Próximo:** [[02 - Registradores e Memória]] · **Ver também:** [[Glossário#Assembly (x86-64 e ARM)]] · [[Cheat Sheet - Instruções]] · [[Índice - Assembly]]
+
+## Veja também
+
+- [[Arquitetura vs Organização de Computadores]]

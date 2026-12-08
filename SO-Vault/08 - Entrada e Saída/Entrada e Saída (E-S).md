@@ -120,3 +120,4 @@ O SO retorna códigos (`errno`: `EIO`, `ENOSPC`, `EINTR`), faz *retries*, marca 
 ## Veja também
 
 [[Drivers de Dispositivo]] · [[DMA - Acesso Direto à Memória]] · [[Interrupções]] · [[MOC - Entrada e Saída]]
+- [[Visão geral de entrada e saída]]

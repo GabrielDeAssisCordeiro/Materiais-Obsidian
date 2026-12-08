@@ -113,3 +113,4 @@ cat /proc/interrupts | grep -i nvme
 ## Veja também
 
 [[Entrada e Saída (E-S)]] · [[Drivers de Dispositivo]] · [[Buffering, Cache e Spooling]] · [[MOC - Entrada e Saída]]
+- [[DMA]]

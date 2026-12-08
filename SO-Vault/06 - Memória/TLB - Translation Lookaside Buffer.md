@@ -111,3 +111,4 @@ int main(void) {
 ## Veja também
 
 [[Paginação]] · [[Memória Virtual]] · [[Context Switch (Troca de Contexto)]] · [[MOC - Gerenciamento de Memória]]
+- [[TLB]]

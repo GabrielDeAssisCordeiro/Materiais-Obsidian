@@ -79,3 +79,4 @@ cat /proc/self/maps | head -8
 ## Veja também
 
 [[Paginação]] · [[Memória Virtual]] · [[MOC - Gerenciamento de Memória]]
+- [[Segmentação - Arquitetura de Computadores]]

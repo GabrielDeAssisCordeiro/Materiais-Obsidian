@@ -117,3 +117,4 @@ int main(void) { int *p = 0; *p = 1; return 0; }   // endereço 0 não mapeado
 ## Veja também
 
 [[Memória Virtual]] · [[Algoritmos de Substituição de Páginas]] · [[Swap e Thrashing]] · [[MOC - Gerenciamento de Memória]]
+- [[Falta de página e substituição de páginas]]

@@ -102,3 +102,4 @@ gdb -batch -ex "break main" -ex run ./programa
 ## Veja também
 
 [[Interrupções]] · [[System Calls]] · [[Modos de Operação da CPU]] · [[MOC - Fundamentos - SO]]
+- [[Exceções e interrupções no processador]]

@@ -1,7 +1,7 @@
 ---
 titulo: "Cache e localidade de dados"
 tags: [cpp, performance, cache]
-aliases: ["Cache da CPU", "Localidade de dados", "Cache miss", "AoS vs SoA", "Prefetch", "Hierarquia de memória"]
+aliases: ["Cache da CPU", "Localidade de dados", "Cache miss", "AoS vs SoA", "Prefetch"]
 tipo: conceito
 nivel: avancado
 padrao: C++17
@@ -111,6 +111,8 @@ int main() {
 - [[Escolhendo um Contêiner]]
 - [[sizeof e alignof]]
 - [[Profiling e Benchmarking]]
+- [[Princípio da localidade]]
+- [[Otimizações de cache]]
 
 ## Exercício
 

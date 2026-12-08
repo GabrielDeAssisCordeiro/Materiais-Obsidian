@@ -84,6 +84,7 @@ int main() {
 - [[Locale]]
 - [[Formatação std format e std print]]
 - [[Expressões Regulares std regex e Alternativas]]
+- [[ASCII e Unicode]]
 
 ## Exercício
 

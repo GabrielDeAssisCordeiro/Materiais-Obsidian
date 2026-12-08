@@ -107,7 +107,8 @@ def h1(body):
 
 
 def clean_title(h):
-    return re.sub(r"^[^\w(\[`\"']+", "", h).strip().replace("`", "").strip()
+    # "{" fica: placeholders de template ("{{title}}") não podem perder o "{{" inicial
+    return re.sub(r"^[^\w(\[`\"'{]+", "", h).strip().replace("`", "").strip()
 
 
 def rewrite_links(text, mapping):
@@ -249,6 +250,8 @@ def main():
 
             body = text[m.end():]
             h = h1(body); titulo = clean_title(h) if h else f[:-3]
+            # template com placeholder no H1 ("# {{title}}"): titulo e H1 ficam como o Obsidian os preenche
+            placeholder = bool(h and "{{" in h)
 
             # colisão
             base = f[:-3]; nn = norm(base)
@@ -256,10 +259,13 @@ def main():
                 new_base = base + sufixo; new_nn = norm(new_base)
                 if new_nn in existing: stats["erros"].append(f"colisão dupla: {base}"); continue
                 link_map[lk(base)] = new_base; new_p = os.path.join(dp, new_base + ".md")
-                os.rename(p, new_p); p = new_p; f = new_base + ".md"; titulo = new_base
+                os.rename(p, new_p); p = new_p; f = new_base + ".md"
+                if not placeholder: titulo = new_base
                 stats["colisoes"] += 1
 
             new_y = normalizar_fm(y, mapa, titulo, body)
+            if placeholder:   # alias "{{title}}" se repetiria em todos os templates
+                new_y["aliases"] = [a for a in new_y["aliases"] if "{{" not in a]
             # H1
             lines = body.split("\n"); fence = None
             for i, line in enumerate(lines):
@@ -267,7 +273,9 @@ def main():
                 if fnc:
                     fence = fnc.group(1)[0]*3 if fence is None else (None if line.strip().startswith(fence) else fence)
                     continue
-                if fence is None and re.match(r"^# ", line): lines[i] = "# " + titulo; break
+                if fence is None and re.match(r"^# ", line):
+                    if not placeholder: lines[i] = "# " + titulo
+                    break
             body = remove_tags_inline("\n".join(lines))
             if body != text[m.end():]: stats["tags_inline"] += 1
             open(p, "w", encoding="utf-8").write(fm_to_str(new_y) + body)

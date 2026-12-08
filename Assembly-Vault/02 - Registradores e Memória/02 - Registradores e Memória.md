@@ -621,3 +621,7 @@ Laboratórios relacionados: [[Laboratório 01 - Hello World e Operações Básic
 > - **Alinhamento natural** melhora o desempenho e é obrigatório em algumas instruções SIMD; structs recebem *padding*.
 
 **Próximo:** [[03 - Instruções Básicas e Controle de Fluxo]] · **Ver também:** [[Glossário#Assembly (x86-64 e ARM)]] · [[Cheat Sheet - Instruções]] · [[Índice - Assembly]]
+
+## Veja também
+
+- [[Registradores RISC-V e convenção ABI]]

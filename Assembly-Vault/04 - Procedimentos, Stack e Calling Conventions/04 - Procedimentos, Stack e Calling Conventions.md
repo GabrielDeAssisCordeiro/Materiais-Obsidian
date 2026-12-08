@@ -870,3 +870,8 @@ Laboratório relacionado: [[Laboratório 04 - Funções da libc]] (todas as fun�
 > - A pilha é alvo de ataques (*buffer overflow*) e por isso tem proteções (canário, NX, ASLR, CET).
 
 **Próximo:** [[05 - Entrada-Saída e System Calls]] · **Ver também:** [[Cheat Sheet - Calling Conventions]] · [[Glossário#Assembly (x86-64 e ARM)]] · [[Índice - Assembly]]
+
+## Veja também
+
+- [[Pilha e quadro de pilha]]
+- [[Chamadas de função em RISC-V]]

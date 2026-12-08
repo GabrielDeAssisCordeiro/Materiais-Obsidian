@@ -1,7 +1,7 @@
 ---
 titulo: "Serialização"
 tags: [cpp, io, serializacao, json, protobuf, binario]
-aliases: ["Serialização", "serialization", "endianness"]
+aliases: ["Serialização", "serialization"]
 tipo: conceito
 nivel: intermediario
 padrao: C++20

@@ -127,3 +127,4 @@ O spooler aceita jobs rapidamente do aplicativo e entrega à impressora no seu r
 ## Veja também
 
 [[Entrada e Saída (E-S)]] · [[Sistemas de Arquivos - Conceitos]] · [[MOC - Entrada e Saída]]
+- [[Conceitos básicos de cache]]

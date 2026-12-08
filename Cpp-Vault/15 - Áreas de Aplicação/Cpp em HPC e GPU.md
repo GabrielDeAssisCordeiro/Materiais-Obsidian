@@ -94,6 +94,7 @@ int main() {
 - [[Eigen e Álgebra Linear]]
 - [[Algoritmos Paralelos]]
 - [[MOC - Áreas de Aplicação - Cpp]]
+- [[GPUs]]
 
 ## Exercício
 

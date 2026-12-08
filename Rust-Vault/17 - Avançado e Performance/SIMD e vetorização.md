@@ -92,3 +92,4 @@ fn main() {
 - [[Iteradores]]
 - [[Unsafe Rust]]
 - [[Release profile LTO e codegen]]
+- [[SIMD e processamento vetorial]]

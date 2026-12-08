@@ -1,0 +1,526 @@
+# Mapeamento de incorporação: Arquitetura de Computadores
+# Segue _modelo.yml. Fase 3 aprovada em 2026-12-07 (decisões A–H); conferido contra a main com o Git-GitHub já incorporado.
+# Base: scripts/analisar_vault_novo.py (206 notas, 1.781 wikilinks, 0 quebrados) + levantamento manual de tags, aliases e duplicados.
+# Conferência de 2026-12-07: 6 colisões de nome e 67 de alias (iguais ao levantamento anterior); as 134 tags de origem estão todas mapeadas;
+# todas as notas "existentes" citadas em duplicados continuam na main; cor 0xEC4899 continua livre no graph.json.
+
+# ── Identificação ─────────────────────────────────────────────────────────────
+nome: "Arquitetura de Computadores"
+pasta: "Arquitetura-de-Computadores-Vault"
+rotulo_readme: "Arquitetura de Computadores"
+rotulo_glossario: "Arquitetura de Computadores"
+cor_grafo: "0xEC4899"             # rosa; livre entre os 12 grupos de .obsidian/graph.json (conferir na Fase 6)
+
+# ── Estrutura de pastas ────────────────────────────────────────────────────────
+# O zip já vem sem pasta-embrulho extra além de "Arquitetura-de-Computadores/" (raiz do zip).
+# "Templates" e canvases são tratados pelo script (Fase 4, passo 5).
+pastas:
+  00 - Início: 00 - Início
+  01 - Introdução e História: 01 - Introdução e História
+  02 - Representação de Dados: 02 - Representação de Dados
+  03 - Lógica Digital: 03 - Lógica Digital
+  04 - Arquitetura do Conjunto de Instruções: 04 - Arquitetura do Conjunto de Instruções
+  05 - Linguagem de Máquina e Assembly: 05 - Linguagem de Máquina e Assembly
+  06 - Processador: 06 - Processador
+  07 - Desempenho: 07 - Desempenho
+  08 - Pipeline: 08 - Pipeline
+  09 - Paralelismo no Nível de Instrução: 09 - Paralelismo no Nível de Instrução
+  10 - Hierarquia de Memória: 10 - Hierarquia de Memória
+  11 - Memória Cache: 11 - Memória Cache
+  12 - Memória Virtual: 12 - Memória Virtual
+  13 - Entrada e Saída: 13 - Entrada e Saída
+  14 - Armazenamento: 14 - Armazenamento
+  15 - Multiprocessadores e Paralelismo: 15 - Multiprocessadores e Paralelismo
+  16 - Arquiteturas Modernas: 16 - Arquiteturas Modernas
+  17 - Projetos Práticos: 17 - Projetos Práticos
+  18 - Exercícios: 18 - Exercícios
+  Anexos: 19 - Referências
+
+# ── Propriedades ──────────────────────────────────────────────────────────────
+sufixo_colisoes: " - Arquitetura de Computadores"
+
+caixa_titulos: "sentence case"     # "Arquitetura de von Neumann", "Hierarquia de memória", "Memória virtual" etc.
+
+# Tipos fora do vocabulário: exemplo (5 notas) e resumo (1, só no Template - Resumo).
+# "Assembly RISC-V x86 e ARM lado a lado" é comparação: ajuste por nota no .pos.yml (ver observacoes, item 6).
+tipo:
+  "exemplo": "conceito"
+  "resumo": "revisao"
+
+nivel:
+  "iniciante": "iniciante"
+  "intermediário": "intermediario"
+  "avançado": "avancado"
+
+# Todas as 134 tags de origem estão listadas; null = remover (ver observacoes, item 7).
+tags:
+  aceleradores: arquiteturas-modernas
+  anexo: referencia
+  anexos: referencia
+  aritmetica: logica-digital
+  arm: arm
+  armazenamento: armazenamento
+  arquitetura: introducao
+  arquiteturas-modernas: arquiteturas-modernas
+  assembly: assembly
+  barramento: entrada-saida
+  benchmark: desempenho
+  bibliografia: referencia
+  cache: cache
+  caminho-de-dados: processador
+  calculo: calculo
+  cheatsheet: cheat-sheet
+  chiplets: arquiteturas-modernas
+  ciclo-de-instrucao: processador
+  codigo: null
+  coerencia: cache
+  combinacional: logica-digital
+  comparacao: comparacao
+  conceito: null
+  confiabilidade: armazenamento
+  consistencia: paralelismo
+  controle: processador
+  conversoes: representacao-de-dados
+  cpu: processador
+  datacenter: arquiteturas-modernas
+  dependencias: ilp
+  desempenho: desempenho
+  desvios: pipeline
+  dma: entrada-saida
+  dram: memoria
+  driver: entrada-saida
+  entrada-saida: entrada-saida
+  escrita: cache
+  especulacao: ilp
+  excecoes: processador
+  exemplo: exemplo
+  exercicio: null
+  exercicios: exercicios
+  faltas: cache
+  ferramentas: null
+  flash: armazenamento
+  flynn: paralelismo
+  funcoes: assembly
+  fundamentos: fundamentos
+  glossario: referencia
+  gpu: paralelismo
+  guia: null
+  hazard: pipeline
+  hdd: armazenamento
+  hierarquia: memoria
+  historia: introducao
+  home: null
+  ia: arquiteturas-modernas
+  ieee754: representacao-de-dados
+  ilp: ilp
+  inicio: null
+  interface: armazenamento
+  interrupcoes: entrada-saida
+  introducao: introducao
+  io: entrada-saida
+  isa: isa
+  latencia: desempenho
+  links: referencia
+  localidade: memoria
+  logica-digital: logica-digital
+  mapeamento: cache
+  memoria: memoria
+  memoria-virtual: memoria-virtual
+  microcodigo: processador
+  moc: null
+  mpi: paralelismo
+  multicore: paralelismo
+  multiprocessadores: paralelismo
+  multithreading: ilp
+  npu: arquiteturas-modernas
+  numa: paralelismo
+  nuvem: arquiteturas-modernas
+  nvme: armazenamento
+  obsidian: null
+  openmp: paralelismo
+  ordens-de-grandeza: desempenho
+  otimizacao: cache
+  out-of-order: ilp
+  page-fault: memoria-virtual
+  paginacao: memoria-virtual
+  paralelismo: paralelismo
+  pcie: entrada-saida
+  pipeline: pipeline
+  polling: entrada-saida
+  potencia: desempenho
+  preditor: pipeline
+  processador: processador
+  projeto: null
+  projetos: projetos
+  python: null
+  quantica: arquiteturas-modernas
+  raid: armazenamento
+  recursao: assembly
+  referencia: referencia
+  renomeacao: ilp
+  representacao-de-dados: representacao-de-dados
+  resumo: null
+  riscv: riscv
+  rom: memoria
+  segmentacao: memoria-virtual
+  seguranca: seguranca
+  sequencial: logica-digital
+  simd: paralelismo
+  sincronizacao: paralelismo
+  sistema-de-arquivos: armazenamento
+  smt: ilp
+  soc: arquiteturas-modernas
+  sram: memoria
+  ssd: armazenamento
+  substituicao: memoria
+  superescalar: ilp
+  tabela: referencia
+  tabela-de-paginas: memoria-virtual
+  tema: null
+  templates: templates
+  temporizacao: logica-digital
+  tendencias: arquiteturas-modernas
+  texto: representacao-de-dados
+  tlb: memoria-virtual
+  tomasulo: ilp
+  tpu: arquiteturas-modernas
+  trilha: null
+  usb: entrada-saida
+  vliw: ilp
+  x86: x86
+
+# ── Arquivos descartados (Fase 1) ─────────────────────────────────────────────
+# Ficam em _entrada; nada é apagado. Home, Trilhas e MOC 00 NÃO são descartados (ver observacoes, item 4).
+descartados:
+  - "00 - Início/Como usar o vault.md"
+  - "Templates/MOC Templates.md"
+  - "Anexos/MOC Anexos.md"
+  # PROPOSTA, depende de aprovação (ver observacoes, item 8):
+  - "Anexos/Guia - Markdown, LaTeX e Mermaid no Obsidian.md"
+
+# ── Glossário ─────────────────────────────────────────────────────────────────
+glossario_interno: "00 - Início/Glossário.md"
+
+# Seção ## "Arquitetura de Computadores"; tópicos ### agrupam os 70 termos do glossário interno (A-Z hoje, cada um com o MOC de origem).
+glossario_topicos:
+  - "Fundamentos, dados e lógica digital"        # von Neumann, Bit, Byte, Complemento de dois, Endianness, IEEE 754, Mantissa, Word, ALU/ULA, Flip-flop
+  - "ISA e assembly"                              # ARM, CISC, ISA, Opcode, RISC, RISC-V, Assembly, Pilha, Registrador
+  - "Processador e microarquitetura"              # Caminho de dados, CPU, Microarquitetura, Microprogramação, PC, Unidade de controle
+  - "Desempenho"                                  # Amdahl, Benchmark, Clock, CPI, FLOPS, IPC, Speedup, TDP, Throughput
+  - "Pipeline e ILP"                              # Forwarding, Hazard, Pipeline, Predição de desvios, ILP, Out-of-order, SMT, Superescalar, VLIW
+  - "Hierarquia de memória e cache"               # DRAM, Largura de banda, Latência, Localidade, SRAM, AMAT, Cache, Hit/Miss, Write-back/Write-through
+  - "Memória virtual"                             # Memória virtual, MMU, Página, Tabela de páginas, TLB
+  - "Entrada, saída e armazenamento"              # Barramento, DMA, Interrupção, PCIe, USB, HDD, RAID, SSD
+  - "Paralelismo e arquiteturas modernas"         # GPU, MIMD/SIMD, Multicore, NPU, SoC
+
+# ── Duplicados ────────────────────────────────────────────────────────────────
+# A tabela da Fase 2 (similaridade por nome) acusou 25 pares; só 3 eram colisões reais de nome.
+# Estes pares vêm de cruzar nomes e aliases das notas novas com o vault principal, mais leitura dos nomes existentes.
+# Todos são entre materiais diferentes: "ligar" (Veja também nos dois lados) ou "ignorar".
+# Nenhum caso de "mesclar": não há duplicado dentro do próprio vault novo.
+duplicados:
+  # SO-Vault ───────────────────────────────
+  - nome_novo: Paginação
+    nome_existente: Paginação
+    material_existente: SO-Vault
+    acao: ligar
+    nota: Colisão de nome. A nota nova fica "Paginação - Arquitetura de Computadores" (sufixo); links internos reescritos. Existente em SO-Vault/06 - Memória.
+  - nome_novo: Segmentação
+    nome_existente: Segmentação
+    material_existente: SO-Vault
+    acao: ligar
+    nota: Colisão de nome. A nota nova fica "Segmentação - Arquitetura de Computadores". Existente em SO-Vault/06 - Memória.
+  - nome_novo: Conceito de memória virtual
+    nome_existente: Memória Virtual
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/06 - Memória. Alias "Memória Virtual" do MOC 12 novo é removido (ver observacoes, item 3).
+  - nome_novo: TLB
+    nome_existente: TLB - Translation Lookaside Buffer
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/06 - Memória.
+  - nome_novo: Falta de página e substituição de páginas
+    nome_existente: Page Faults
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/06 - Memória.
+  - nome_novo: Falta de página e substituição de páginas
+    nome_existente: Algoritmos de Substituição de Páginas
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/06 - Memória.
+  - nome_novo: Políticas de substituição
+    nome_existente: Algoritmos de Substituição de Páginas
+    material_existente: SO-Vault
+    acao: ligar
+    nota: Substituição em cache (nota nova) e em memória principal (existente) usam LRU, FIFO e aleatório; aliases LRU, FIFO e Random da nota nova saem.
+  - nome_novo: DMA
+    nome_existente: DMA - Acesso Direto à Memória
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/08 - Entrada e Saída.
+  - nome_novo: Interrupções de entrada e saída
+    nome_existente: Interrupções
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/01 - Fundamentos. Alias "Interrupções" da nota nova é removido.
+  - nome_novo: Visão geral de entrada e saída
+    nome_existente: Entrada e Saída (E-S)
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/08 - Entrada e Saída.
+  - nome_novo: Controladores de dispositivo e drivers
+    nome_existente: Drivers de Dispositivo
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/08 - Entrada e Saída.
+  - nome_novo: Exceções e interrupções no processador
+    nome_existente: Traps e Exceções
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/01 - Fundamentos.
+  - nome_novo: Conceitos básicos de cache
+    nome_existente: Buffering, Cache e Spooling
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/08 - Entrada e Saída. Cache de hardware x cache de software de E/S.
+  - nome_novo: Organização lógica e sistemas de arquivos
+    nome_existente: Sistemas de Arquivos - Conceitos
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/07 - Sistemas de Arquivos.
+  - nome_novo: Computação em nuvem e datacenters
+    nome_existente: Virtualização
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/11 - Virtualização e Containers. Alias "Virtualização" da nota nova é removido.
+  - nome_novo: Sincronização e operações atômicas
+    nome_existente: Mutex
+    material_existente: SO-Vault
+    acao: ligar
+    nota: SO-Vault/05 - Sincronização. Alias "Mutex" da nota nova é removido.
+  # Assembly-Vault ─────────────────────────
+  - nome_novo: Arquitetura ARM
+    nome_existente: 08 - ARM e AArch64
+    material_existente: Assembly-Vault
+    acao: ligar
+    nota: Aliases "ARM" e "AArch64" da nota nova são removidos.
+  - nome_novo: Arquitetura x86
+    nome_existente: 07 - Assembly Avançado (x86-x64)
+    material_existente: Assembly-Vault
+    acao: ligar
+    nota: Existente em Assembly-Vault/07 - Assembly Avançado (x86-x64). O parêntese do nome existente não é alterado nesta incorporação.
+  - nome_novo: Pilha e quadro de pilha
+    nome_existente: 04 - Procedimentos, Stack e Calling Conventions
+    material_existente: Assembly-Vault
+    acao: ligar
+    nota: Assembly-Vault/04 - Procedimentos, Stack e Calling Conventions.
+  - nome_novo: Chamadas de função em RISC-V
+    nome_existente: 04 - Procedimentos, Stack e Calling Conventions
+    material_existente: Assembly-Vault
+    acao: ligar
+    nota: Mesma nota existente da linha anterior.
+  - nome_novo: Registradores RISC-V e convenção ABI
+    nome_existente: 02 - Registradores e Memória
+    material_existente: Assembly-Vault
+    acao: ligar
+    nota: Assembly-Vault/02 - Registradores e Memória.
+  - nome_novo: Pseudoinstruções e chamadas de sistema
+    nome_existente: 05 - Entrada-Saída e System Calls
+    material_existente: Assembly-Vault
+    acao: ligar
+    nota: Assembly-Vault/05 - Entrada-Saída e System Calls.
+  - nome_novo: Arquitetura vs Organização de Computadores
+    nome_existente: 01 - Fundamentos de Arquitetura e Assembly
+    material_existente: Assembly-Vault
+    acao: ligar
+    nota: Assembly-Vault/01 - Fundamentos de Arquitetura e Assembly.
+  - nome_novo: SIMD e processamento vetorial
+    nome_existente: 09 - Otimização, SIMD e Performance
+    material_existente: Assembly-Vault
+    acao: ligar
+    nota: Assembly-Vault/09 - Otimização, SIMD e Performance.
+  # Cpp-Vault ──────────────────────────────
+  - nome_novo: SIMD e processamento vetorial
+    nome_existente: SIMD e Vetorização - Cpp
+    material_existente: Cpp-Vault
+    acao: ligar
+    nota: Cpp-Vault/16 - Avançado e Performance. Aliases SSE, NEON e Vetorização da nota nova saem.
+  - nome_novo: ASCII e Unicode
+    nome_existente: Unicode e Codificações
+    material_existente: Cpp-Vault
+    acao: ligar
+    nota: Cpp-Vault/09 - Strings e IO. Aliases Unicode, UTF-8 e Codificação de caracteres da nota nova saem.
+  - nome_novo: Coerência de cache
+    nome_existente: False Sharing
+    material_existente: Cpp-Vault
+    acao: ligar
+    nota: Cpp-Vault/16 - Avançado e Performance. Alias "False sharing" da nota nova sai.
+  - nome_novo: Princípio da localidade
+    nome_existente: Cache e Localidade de Dados
+    material_existente: Cpp-Vault
+    acao: ligar
+    nota: Cpp-Vault/16 - Avançado e Performance.
+  - nome_novo: Otimizações de cache
+    nome_existente: Cache e Localidade de Dados
+    material_existente: Cpp-Vault
+    acao: ligar
+    nota: Mesma nota existente da linha anterior. Alias "Prefetch" da nota nova sai.
+  - nome_novo: Memória compartilhada e troca de mensagens
+    nome_existente: TBB e OpenMP
+    material_existente: Cpp-Vault
+    acao: ligar
+    nota: Cpp-Vault/10 - Concorrência e Corrotinas. Aliases MPI e OpenMP da nota nova saem.
+  - nome_novo: GPUs
+    nome_existente: Cpp em HPC e GPU
+    material_existente: Cpp-Vault
+    acao: ligar
+    nota: Cpp-Vault/15 - Áreas de Aplicação. Aliases GPU e CUDA da nota nova saem.
+  - nome_novo: Ferramentas para praticar assembly
+    nome_existente: Compiler Explorer
+    material_existente: Cpp-Vault
+    acao: ligar
+    nota: Cpp-Vault/12 - Build e Ferramentas. Alias "Compiler Explorer" da nota nova sai.
+  # Rust-Vault ─────────────────────────────
+  - nome_novo: SIMD e processamento vetorial
+    nome_existente: SIMD e vetorização
+    material_existente: Rust-Vault
+    acao: ligar
+    nota: Rust-Vault/17 - Avançado e Performance.
+  - nome_novo: Extensão de sinal e overflow
+    nome_existente: Overflow aritmético
+    material_existente: Rust-Vault
+    acao: ligar
+    nota: Rust-Vault/02 - Básico da Linguagem. Alias "Overflow" da nota nova sai.
+  - nome_novo: Sincronização e operações atômicas
+    nome_existente: Data races
+    material_existente: Rust-Vault
+    acao: ligar
+    nota: Rust-Vault/10 - Concorrência. Aliases Lock e Condição de corrida da nota nova saem.
+  # Só alias em comum, sem tema em comum ───
+  - nome_novo: Entrada e saída programada e polling
+    nome_existente: Webhooks e Polling
+    material_existente: Ciberseguranca-Vault
+    acao: ignorar
+    nota: Homônimo só no alias "Polling" (polling de dispositivo x polling de API). Remover o alias.
+  - nome_novo: Visão geral de entrada e saída
+    nome_existente: 05 - Entrada e Saída
+    material_existente: Python-Vault
+    acao: ignorar
+    nota: Maior similaridade da Fase 2 (93%), mas é E/S de programa em Python (arquivos, input). Sem ligação.
+  - nome_novo: Proteção e compartilhamento de memória
+    nome_existente: Segurança e Hardening
+    material_existente: Cpp-Vault
+    acao: ignorar
+    nota: Só os aliases ASLR e COW coincidem. Remover os aliases.
+  - nome_novo: Máquinas de estados finitos
+    nome_existente: Future e Poll
+    material_existente: Rust-Vault
+    acao: ignorar
+    nota: Só o alias "Máquina de estados" coincide. Remover o alias.
+  - nome_novo: Benchmarks
+    nome_existente: Benchmarks com criterion
+    material_existente: Rust-Vault
+    acao: ignorar
+    nota: Conceito geral x biblioteca de benchmark em Rust.
+  - nome_novo: Ferramentas para praticar assembly
+    nome_existente: Criar Sandbox com VMs
+    material_existente: Sandbox-Vault
+    acao: ignorar
+    nota: Só o alias "QEMU" coincide. Remover o alias.
+  - nome_novo: von Neumann vs Harvard
+    nome_existente: Arquitetura Harvard
+    material_existente: Arquitetura-de-Computadores-Vault
+    acao: ignorar
+    nota: Par interno ao vault novo. "von Neumann vs Harvard" é comparação (2,3 KB) que liga as duas notas de arquitetura; não é duplicado, nada a mesclar.
+
+# ── Observações ───────────────────────────────────────────────────────────────
+observacoes: |
+  Decisões deste vault (Fase 3, rascunho 2026-12-05; formato conforme _modelo.yml).
+
+  1. Como no Git-GitHub, o _modelo.yml não tem campos para os itens 2 a 8. Eles ficam aqui e devem ser
+     conferidos no dry-run da Fase 4; o que o script não aplicar sozinho vai para
+     _meta/incorporacao/Arquitetura-de-Computadores.pos.yml (Fase 4, como foi feito com Git-GitHub).
+
+  2. Renomeações (links, titulo e H1 reescritos; nome antigo vira alias quando não conflitar):
+     - Parênteses proibidos em nomes: "Sistemas em um chip (SoC)" -> "Sistemas em um chip - SoC";
+       "Unidade Lógica e Aritmética (ULA)" -> "Unidade Lógica e Aritmética - ULA".
+     - 3 notas "Cheatsheet - X" -> "Cheat Sheet - X" (Representação de dados e lógica; Desempenho, memória e armazenamento;
+       Pipeline, ILP e paralelismo), com tipo "cheatsheet" (hoje "referencia").
+     - Colisões de nome (sufixo " - Arquitetura de Computadores"): "Paginação", "Segmentação" (SO-Vault) e os templates
+       "Template - Exercício", "Template - Nota de conceito" e "Template - Projeto". "Template - Resumo" não colide.
+     - 00 - Início: "🏠 Home" -> "Home - Arquitetura de Computadores"; "Trilhas de estudo" -> "Trilha de aprendizado - Arquitetura de Computadores";
+       "00 - MOC Início" -> "Índice - Arquitetura de Computadores".
+     - MOCs de pasta ("NN - MOC <Tema>") e notas "Exercícios <Nível> N - <Tema>" mantêm o nome de origem (únicos, sem colisão).
+       O Git-GitHub usa "MOC NN - <Tema>"; o README não define a forma. Ver decisão A no relatório.
+
+  3. Aliases (Fase 2: 67 conflitos com nomes ou aliases do vault principal e 17 repetidos dentro do próprio vault novo):
+     - Regra: o alias é removido da nota NOVA; as notas existentes não são tocadas.
+     - Repetidos internos, quem fica com o alias: "memory wall" em Hierarquia de memória; "xor" em Portas lógicas;
+       "caminho crítico" em Caminho de dados monociclo; "e/s" em Visão geral de entrada e saída; "nvme" em Interfaces de armazenamento SATA SAS e NVMe;
+       "if id ex mem wb" em Pipeline de 5 estágios RISC-V; "lru" e "fifo" em Políticas de substituição; "cpu" em Visão geral da CPU;
+       "bloco" em Conceitos básicos de cache; "nuvem" em Computação em nuvem e datacenters; "ucie" em Chiplets e empacotamento avançado;
+       "simd" em SIMD e processamento vetorial; "isa" em O que é uma ISA; "setor" em HDD.
+       O alias "Hierarquia de Memória" do MOC 10 é removido (repete o nome da nota "Hierarquia de memória").
+     - 11 projetos: aliases "Projeto N" / "Projeto NN" saem (colidem com Cpp, Git-GitHub).
+     - 00 - Início: aliases Home, Início, Página inicial, Roteiros de estudo, Trilhas, MOC 00 e Vocabulário saem; a Fase 5 refaz os aliases das 3 notas.
+     - A lista nota a nota vai para o .pos.yml (aliases_remover), gerada com o validador na Fase 4.
+
+  4. 00 - Início: reaproveitar o corpo para não perder texto (padrão do Git-GitHub).
+     Links para notas descartadas: "Como usar o vault" -> remover o link e manter o texto; "[[Glossário]]" -> Glossário da raiz;
+     "[[MOC Templates]]" -> "[[MOC - Templates]]"; "[[MOC Anexos]]" -> "[[MOC - Anexos]]".
+     "Mapa Geral do Computador.canvas" sai de 00 - Início e vai para Anexos/ da raiz (6 nós de arquivo a reescrever).
+
+  5. Pasta "Anexos" de origem: as 10 notas de referência (3 cheat sheets, 2 referências, 2 tabelas, Bibliografia, Links e ferramentas, e o Guia se aprovado)
+     vão para "19 - Referências" dentro do vault, NÃO para Anexos/ da raiz. Conferir no dry-run, porque o script pode tratar
+     uma pasta chamada Anexos como pasta de anexos. Só os 2 canvases vão para Anexos/ da raiz:
+     Mapa Geral do Computador.canvas (6 nós de arquivo) e Hierarquia de Memória.canvas (9 nós de arquivo).
+     O MOC Anexos original é descartado e vira "MOC 19 - Referências" na Fase 5 (como no Git-GitHub).
+
+  6. Tipos por nota que o mapa global não cobre (vão para o .pos.yml, campo tipos):
+     - "Assembly RISC-V x86 e ARM lado a lado": exemplo -> comparacao.
+     - 3 Cheat Sheets: referencia -> cheatsheet.
+     - Trilha: "trilha"; Índice: "indice" (exigência do validador em 00 - Início); Home continua "moc".
+     "Ferramentas para praticar assembly" mantém "guia" (valor válido).
+
+  7. Tags: TODAS as 134 tags de origem estão listadas; null = remover. Removidas: conceito, exercicio, projeto, guia, moc, resumo, trilha, home, inicio
+     (repetem tipo ou posição), tema, python (só marca a linguagem dos projetos), obsidian, codigo e ferramentas (sem tema próprio).
+     As demais viram 29 temas amplos: 18 de conteúdo (representacao-de-dados, logica-digital, isa, assembly, riscv, x86, arm, processador, desempenho,
+     pipeline, ilp, memoria, cache, memoria-virtual, entrada-saida, armazenamento, paralelismo, arquiteturas-modernas), mais introducao, fundamentos,
+     calculo, comparacao, exemplo, seguranca, cheat-sheet, referencia, projetos, exercicios e templates.
+     O script acrescenta sozinho a tag do vault ("arquiteturadecomputadores", derivada da pasta); no Git-GitHub o equivalente é "gitgithub".
+     Conferir no dry-run se o script aceita null como remoção. Notas que ficam só com a tag do vault: MOCs, Home, Trilha, Índice.
+
+  8. Guia - Markdown, LaTeX e Mermaid no Obsidian (PROPOSTA, depende de aprovação): é um guia de como editar este vault
+     ("Para editar e ampliar o vault"), com exemplo de frontmatter que contradiz o README (tipo e nivel com acento e valores antigos),
+     e o assunto já está coberto por Obsidian-Vault/02 - Markdown e pelos Cheat Sheets de Markdown. Proposta: não importar (fica em _entrada, texto preservado).
+     Se preferir manter, trocar por "Cheat Sheet - Markdown, LaTeX e Mermaid" com tipo cheatsheet, acrescentar o par "ligar" com
+     "Cheat Sheet - Markdown" (Obsidian-Vault) e corrigir o exemplo de frontmatter na Fase 5.
+
+  9. Templates (4 + MOC Templates descartado): vão para Templates/ da raiz, com {{title}} e {{date}} intocados.
+     ATENÇÃO: os templates já incorporados do Git-GitHub (Template - Exercício, Template - Nota de conceito, Template - Projeto) estão no vault
+     principal com titulo: "title}}" (o script comeu o "{{"). Os 5 templates daqui têm o mesmo risco (aliases: ["{{title}}"], criado: "{{date:YYYY-MM-DD}}").
+     Verificar no dry-run da Fase 4; corrigir o script antes de aplicar. Os 3 já quebrados entram como pendência separada.
+
+  10. Glossário: 70 termos em tabela única A-Z, cada um com o MOC de origem. Os 9 tópicos acima agrupam pelos MOCs. Seção ## "Arquitetura de Computadores",
+      inserida na Fase 6 com --glossario, sem ler o arquivo inteiro.
+
+  11. Análise (Fase 2): 206 notas, 1.781 wikilinks, 0 quebrados; 0 tags inline no corpo (as 2 ocorrências que o regex acha são
+      "#imm/#off" em bloco de assembly e as tags de exemplo de "Como usar o vault", descartado). Propriedade "titulo" ausente nas 206:
+      o script a cria a partir do H1 sem emoji. H1 com dois-pontos ("Interfaces de armazenamento: SATA, SAS e NVMe") e "(extra)" ("Projeto 11 (extra) - ...")
+      ficam no titulo; os nomes de arquivo já estão sem esses caracteres.
+
+  12. Aprovação (2026-12-07): decisões A–H aprovadas. A: os MOCs de pasta seguem o Git-GitHub ("NN - MOC <Tema>" -> "MOC NN - <Tema>");
+      o script não renomeia MOCs, então isso vai para o .pos.yml na Fase 4 (links, titulo, H1 e aliases reescritos).
+      B: "Guia - Markdown, LaTeX e Mermaid no Obsidian" não é importado (já está em descartados).
+      Correção do scripts/incorporar_vault.py (templates com "{{title}}" no H1): o titulo e o H1 mantêm o placeholder, também em
+      colisão de nome, e o alias "{{title}}" é descartado. O item 9 acima fica resolvido para os templates novos.
+
+  13. Fase 4 (2026-12-07): o incorporar_vault.py --aplicar deu 122 erros no validador; o .pos.yml (Arquitetura-de-Computadores.pos.yml) os zera.
+      Achados: (a) "MOC 17 - Projetos Práticos" e "MOC 18 - Exercícios" já existem no Git-GitHub; os MOCs daqui levam o sufixo
+      " - Arquitetura de Computadores"; (b) 75 aliases saem das notas novas (regra do item 3); (c) 2 aliases saem de notas EXISTENTES do
+      Cpp-Vault porque coincidem com o nome de uma nota nova: "endianness" (Serialização) e "Hierarquia de memória" (Cache e Localidade de Dados);
+      (d) --ligar acrescenta "Veja também" em 33 notas existentes (SO, Assembly, Cpp e Rust); (e) os 5 descartados já saem da cópia no
+      incorporar_vault.py, então "descartar" fica vazio no .pos.yml.
+

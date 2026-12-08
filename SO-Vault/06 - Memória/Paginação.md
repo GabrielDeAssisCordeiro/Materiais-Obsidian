@@ -117,3 +117,4 @@ EOF
 ## Veja também
 
 [[Memória Virtual]] · [[TLB - Translation Lookaside Buffer]] · [[Page Faults]] · [[MOC - Gerenciamento de Memória]]
+- [[Paginação - Arquitetura de Computadores]]

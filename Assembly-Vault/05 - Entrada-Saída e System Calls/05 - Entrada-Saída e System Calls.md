@@ -956,3 +956,7 @@ Laboratórios relacionados: [[Laboratório 03 - Manipulação de Strings e Array
 > - Use `strace` para enxergar as syscalls reais do programa.
 
 **Próximo:** [[06 - Estruturas de Dados e Arrays]] · **Ver também:** [[Glossário#Assembly (x86-64 e ARM)]] · [[Cheat Sheet - Instruções]] · [[Índice - Assembly]]
+
+## Veja também
+
+- [[Pseudoinstruções e chamadas de sistema]]

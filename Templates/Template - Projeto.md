@@ -1,5 +1,5 @@
 ---
-titulo: "title}}"
+titulo: "{{title}}"
 aliases: []
 tags:
   - "gitgithub"
@@ -9,7 +9,7 @@ tipo: "projeto"
 nivel: "intermediario"
 criado: "{{date:YYYY-MM-DD}}"
 ---
-# title}}
+# {{title}}
 
 > [!abstract] Resumo
 > **Nível:** · **Tempo:** · **Você vai praticar:** 

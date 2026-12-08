@@ -58,6 +58,7 @@ int main() {
 - [[Compiladores GCC Clang e MSVC]]
 - [[Profiling e Benchmarking]]
 - [[Flags Essenciais do Compilador]]
+- [[Ferramentas para praticar assembly]]
 
 ## Exercício
 

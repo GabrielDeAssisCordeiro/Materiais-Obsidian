@@ -1,0 +1,179 @@
+{
+  "nodes": [
+    {
+      "id": "t0",
+      "type": "text",
+      "x": -300,
+      "y": -420,
+      "width": 600,
+      "height": 80,
+      "text": "# Mapa Geral do Computador\nDo programador ao transistor"
+    },
+    {
+      "id": "cpu",
+      "type": "text",
+      "x": -120,
+      "y": -250,
+      "width": 240,
+      "height": 120,
+      "text": "## CPU\nUC + ULA + Registradores"
+    },
+    {
+      "id": "mem",
+      "type": "text",
+      "x": -500,
+      "y": -250,
+      "width": 240,
+      "height": 120,
+      "text": "## Memória\nCache → RAM → Armazenamento"
+    },
+    {
+      "id": "io",
+      "type": "text",
+      "x": 260,
+      "y": -250,
+      "width": 240,
+      "height": 120,
+      "text": "## Entrada e Saída\nBarramentos, DMA, PCIe, USB"
+    },
+    {
+      "id": "isa",
+      "type": "text",
+      "x": -120,
+      "y": -60,
+      "width": 240,
+      "height": 120,
+      "text": "## ISA\nInterface hardware/software"
+    },
+    {
+      "id": "fv",
+      "type": "file",
+      "file": "Arquitetura-de-Computadores-Vault/01 - Introdução e História/Componentes básicos de um computador.md",
+      "x": -120,
+      "y": 120,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "fvn",
+      "type": "file",
+      "file": "Arquitetura-de-Computadores-Vault/01 - Introdução e História/Arquitetura de von Neumann.md",
+      "x": -500,
+      "y": 120,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "fh",
+      "type": "file",
+      "file": "Arquitetura-de-Computadores-Vault/01 - Introdução e História/Arquitetura Harvard.md",
+      "x": -500,
+      "y": 300,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "fn",
+      "type": "file",
+      "file": "Arquitetura-de-Computadores-Vault/01 - Introdução e História/Níveis de abstração.md",
+      "x": -120,
+      "y": 300,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "fg",
+      "type": "file",
+      "file": "Arquitetura-de-Computadores-Vault/01 - Introdução e História/Gargalo de von Neumann.md",
+      "x": 260,
+      "y": 120,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "fm",
+      "type": "file",
+      "file": "Arquitetura-de-Computadores-Vault/01 - Introdução e História/Lei de Moore.md",
+      "x": 260,
+      "y": 300,
+      "width": 320,
+      "height": 120
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "cpu",
+      "fromSide": "left",
+      "toNode": "mem",
+      "toSide": "right",
+      "label": "endereços/dados"
+    },
+    {
+      "id": "e2",
+      "fromNode": "cpu",
+      "fromSide": "right",
+      "toNode": "io",
+      "toSide": "left",
+      "label": "controle/interrupções"
+    },
+    {
+      "id": "e3",
+      "fromNode": "isa",
+      "fromSide": "top",
+      "toNode": "cpu",
+      "toSide": "bottom",
+      "label": "implementada por"
+    },
+    {
+      "id": "e4",
+      "fromNode": "isa",
+      "fromSide": "bottom",
+      "toNode": "fv",
+      "toSide": "top"
+    },
+    {
+      "id": "e5",
+      "fromNode": "fv",
+      "fromSide": "left",
+      "toNode": "fvn",
+      "toSide": "right"
+    },
+    {
+      "id": "e6",
+      "fromNode": "fvn",
+      "fromSide": "bottom",
+      "toNode": "fh",
+      "toSide": "top",
+      "label": "versus"
+    },
+    {
+      "id": "e7",
+      "fromNode": "fv",
+      "fromSide": "bottom",
+      "toNode": "fn",
+      "toSide": "top"
+    },
+    {
+      "id": "e8",
+      "fromNode": "fv",
+      "fromSide": "right",
+      "toNode": "fg",
+      "toSide": "left"
+    },
+    {
+      "id": "e9",
+      "fromNode": "fg",
+      "fromSide": "bottom",
+      "toNode": "fm",
+      "toSide": "top"
+    },
+    {
+      "id": "e10",
+      "fromNode": "t0",
+      "fromSide": "bottom",
+      "toNode": "cpu",
+      "toSide": "top"
+    }
+  ]
+}

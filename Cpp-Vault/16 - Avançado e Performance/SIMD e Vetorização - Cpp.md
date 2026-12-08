@@ -116,6 +116,7 @@ int main() {
 - [[Eigen e Álgebra Linear]]
 - [[Cpp em HPC e GPU]]
 - [[Compiler Explorer]]
+- [[SIMD e processamento vetorial]]
 
 ## Exercício
 

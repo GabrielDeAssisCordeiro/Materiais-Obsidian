@@ -1,5 +1,5 @@
 ---
-titulo: "title}}"
+titulo: "{{title}}"
 aliases:
   - "nome alternativo"
 tags:
@@ -9,7 +9,7 @@ tipo: "conceito"
 nivel: "iniciante"
 criado: "{{date:YYYY-MM-DD}}"
 ---
-# title}}
+# {{title}}
 
 > [!info] Definição
 > Explique o conceito em **uma ou duas frases**, em linguagem simples.

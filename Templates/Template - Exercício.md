@@ -1,5 +1,5 @@
 ---
-titulo: "title}}"
+titulo: "{{title}}"
 aliases: []
 tags:
   - "gitgithub"
@@ -9,7 +9,7 @@ tipo: "exercicio"
 nivel: "iniciante"
 criado: "{{date:YYYY-MM-DD}}"
 ---
-# title}}
+# {{title}}
 
 > [!abstract] Como usar
 > Resolva em um repositório de laboratório **antes** de abrir o gabarito.

@@ -67,3 +67,4 @@ graph LR
 - [[Concorrência sem medo]]
 - [[Regras do borrow checker]]
 - [[Mutex e RwLock]]
+- [[Sincronização e operações atômicas]]

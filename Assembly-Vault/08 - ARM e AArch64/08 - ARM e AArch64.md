@@ -1110,3 +1110,7 @@ Laboratório relacionado: reescreva as funções do [[Laboratório 04 - Funçõe
 > - **NEON:** `v0`–`v31` de 128 bits (`.4s`, `.16b`...), `ld1`/`st1`/`fadd`/`fmla`/`faddp`; SVE/SVE2 estendem a ideia a vetores de largura escalável.
 
 **Próximo:** [[09 - Otimização, SIMD e Performance]] · **Ver também:** [[Glossário#Assembly (x86-64 e ARM)]] · [[Cheat Sheet - Instruções]] · [[Cheat Sheet - Calling Conventions]] · [[Índice - Assembly]]
+
+## Veja também
+
+- [[Arquitetura ARM]]

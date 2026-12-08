@@ -129,3 +129,4 @@ pnputil /enum-drivers
 ## Veja também
 
 [[DMA - Acesso Direto à Memória]] · [[Dispositivos de Bloco e de Caractere]] · [[MOC - Entrada e Saída]]
+- [[Controladores de dispositivo e drivers]]

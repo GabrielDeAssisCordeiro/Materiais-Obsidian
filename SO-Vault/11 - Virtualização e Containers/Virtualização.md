@@ -137,3 +137,4 @@ Consolidação de servidores, nuvem pública (EC2, GCE, Azure), ambientes de tes
 ## Veja também
 
 [[Hypervisors]] · [[Containers]] · [[MOC - Virtualização e Containers]]
+- [[Computação em nuvem e datacenters]]

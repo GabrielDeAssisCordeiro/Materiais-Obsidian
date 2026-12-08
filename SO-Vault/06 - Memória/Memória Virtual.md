@@ -114,3 +114,4 @@ Em x86-64 os endereços virtuais têm 48 bits "canônicos" (ou 57 com 5 níveis)
 ## Veja também
 
 [[Paginação]] · [[TLB - Translation Lookaside Buffer]] · [[Page Faults]] · [[Swap e Thrashing]] · [[MOC - Gerenciamento de Memória]]
+- [[Conceito de memória virtual]]

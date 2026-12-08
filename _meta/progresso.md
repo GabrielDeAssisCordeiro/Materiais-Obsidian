@@ -56,7 +56,8 @@ Histórico completo: `_meta/RELATORIO-MUDANCAS.md`. Este arquivo só guarda o es
 | Material   | Pasta            | Fase atual                                         | Pendências | Data |
 | ---------- | ---------------- | -------------------------------------------------- | ---------- | ---- |
 | Git-GitHub | Git-GitHub-Vault | Concluída (fases 1–7, 200 notas) | Nenhuma | 2026-12-06 |
-| Arquitetura-de-Computadores | Arquitetura-de-Computadores-Vault | Fase 3 | A iniciar | 2026-12-05 |
+| Arquitetura-de-Computadores | Arquitetura-de-Computadores-Vault | Fase 5 concluída (20 pastas); aguardando ordem para a Fase 6 | Fase 6: Glossário (seção), README, MOC - Anexos, MOC - Templates, _meta/indice | 2026-12-08 |
+
 
 ## Registro
 
@@ -86,3 +87,17 @@ Histórico completo: `_meta/RELATORIO-MUDANCAS.md`. Este arquivo só guarda o es
 | 2026-12-04 | Git-GitHub, Fase 5, lotes 17 - Projetos Práticos e 18 - Exercícios: revisados; MOC 18 aponta para o MOC 19 e MOC 19 com "Anterior" | 18 revisadas, 2 alteradas; Fase 5 concluída (20 pastas) |
 | 2026-12-05 | Git-GitHub, Fase 6: seção do Glossário (60 termos) e script de inserção, README, grafo, MOC - Templates, MOC - Anexos, gerar_indice.py e Índice ajustados | 1 nota do vault; 8 arquivos de integração |
 | 2026-12-06 | Incorporação do Git-GitHub concluída: 203 notas de origem, 4 descartadas, 4 templates movidos, MOC 19 - Referências criado, Glossário com 60 termos, validador sem erros | 200 incorporadas |
+| 2026-12-07 | Arquitetura-de-Computadores, Fase 3: Arquitetura-de-Computadores.yml rascunhado (42 duplicados: 35 ligar, 7 ignorar; 134 tags mapeadas) | Nenhuma nota alterada |
+| 2026-12-07 | Arquitetura-de-Computadores, Fase 3 aprovada (decisões A–H); incorporar_vault.py corrigido: titulo e H1 de templates preservam "{{title}}" | Nenhuma nota alterada |
+| 2026-12-07 | Arquitetura-de-Computadores, Fase 4: incorporar_vault.py aplicado (122 erros no validador); diagnóstico e Arquitetura-de-Computadores.pos.yml entregues (testado em cópia: 0 erros) | Nenhuma nota alterada no repositório |
+| 2026-12-08 | Arquitetura-de-Computadores, Fase 4 concluída (0 erros). Fase 5, lotes 00 - Início e 19 - Referências: Home, Índice e Trilha revisados; MOC 19 - Referências - Arquitetura de Computadores criado a partir do MOC Anexos original (sufixo, pois MOC 19 - Referências já existe no Git-GitHub); rodapés dos anexos ajustados | 13 (1 nova) |
+| 2026-12-08 | Arquitetura-de-Computadores, Fase 5, lotes 01 - Introdução e História e 02 - Representação de Dados: revisados; MOC 01 e MOC 02 com título e H1 iguais ao nome da nota; "Veja também" reposicionado antes do rodapé e relacionados completado em 3 notas | 25 revisadas, 5 alteradas |
+| 2026-12-08 | Arquitetura-de-Computadores, Fase 5, lotes 03 - Lógica Digital e 04 - Arquitetura do Conjunto de Instruções: revisados; MOC 03 e MOC 04 com título e H1 iguais ao nome da nota; "Veja também" reposicionado e relacionados completado em Arquitetura ARM e Arquitetura x86 | 23 revisadas, 4 alteradas |
+| 2026-12-08 | Arquitetura-de-Computadores, Fase 5, lotes 05 - Linguagem de Máquina e Assembly e 06 - Processador: revisados; MOC 05 e MOC 06 com título e H1 iguais ao nome da nota; "Veja também" reposicionado e relacionados completado em 6 notas | 21 revisadas, 8 alteradas |
+| 2026-12-08 | Arquitetura-de-Computadores, Fase 5, lotes 07 - Desempenho e 08 - Pipeline: revisados; MOC 07 e MOC 08 com título e H1 iguais ao nome da nota | 18 revisadas, 2 alteradas |
+| 2026-12-08 | Arquitetura-de-Computadores, Fase 5, lotes 09 - Paralelismo no Nível de Instrução e 10 - Hierarquia de Memória: revisados; MOC 09 e MOC 10 com título e H1 iguais ao nome da nota; MOC 10 com o canvas em relacionados; "Veja também" reposicionado e relacionados completado em Princípio da localidade | 16 revisadas, 3 alteradas |
+| 2026-12-08 | Arquitetura-de-Computadores, Fase 5, lotes 11 - Memória Cache e 12 - Memória Virtual: revisados; MOC 11 e MOC 12 com título e H1 iguais ao nome da nota; "Veja também" reposicionado e relacionados completado em 9 notas | 21 revisadas, 11 alteradas |
+| 2026-12-08 | Arquitetura-de-Computadores, Fase 5, lotes 13 - Entrada e Saída e 14 - Armazenamento: revisados; MOC 13 e MOC 14 com título e H1 iguais ao nome da nota; "Veja também" reposicionado e relacionados completado em 5 notas | 18 revisadas, 7 alteradas |
+| 2026-12-08 | Arquitetura-de-Computadores, Fase 5, lotes 15 - Multiprocessadores e Paralelismo e 16 - Arquiteturas Modernas: revisados; MOC 15 e MOC 16 com título e H1 iguais ao nome da nota; "Veja também" reposicionado e relacionados completado em 5 notas | 17 revisadas, 7 alteradas |
+| 2026-12-08 | Arquitetura-de-Computadores, Fase 5, lotes 17 - Projetos Práticos e 18 - Exercícios: revisados; MOC 17 e MOC 18 com título e H1 iguais ao nome da nota; MOC 18 aponta para o MOC 19 | 26 revisadas, 2 alteradas; Fase 5 concluída (20 pastas) |
+| 2026-12-08 | Git-GitHub: 3 templates com `titulo` e H1 corrompidos ("title}}") corrigidos para "{{title}}" (Template - Exercício, Template - Nota de conceito, Template - Projeto) | 3 |

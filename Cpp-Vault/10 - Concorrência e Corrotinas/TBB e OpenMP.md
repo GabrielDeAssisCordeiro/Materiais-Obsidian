@@ -89,6 +89,7 @@ target_link_libraries(app PRIVATE TBB::tbb)
 - [[Threads e jthread]]
 - [[Data Races e Deadlocks]]
 - [[std execution Senders e Receivers]]
+- [[Memória compartilhada e troca de mensagens]]
 
 ## Exercício
 

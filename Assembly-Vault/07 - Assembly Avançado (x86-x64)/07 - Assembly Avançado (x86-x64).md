@@ -1332,3 +1332,7 @@ Laboratório relacionado: [[Laboratório 07 - Floating Point e SIMD]]. Retomamos
 > - **Exceções:** `#DE`→`SIGFPE`, `#PF`/`#GP`→`SIGSEGV`; um tratador que só retorna **repete** a instrução; Windows x64 usa **tabelas** (`.pdata`/`.xdata`, `PROC FRAME`); Linux/C++ usam **`.eh_frame`** (`.cfi_*` no GAS).
 
 **Próximo:** [[08 - ARM e AArch64]] · **Ver também:** [[Glossário#Assembly (x86-64 e ARM)]] · [[Cheat Sheet - Instruções]] · [[Índice - Assembly]]
+
+## Veja também
+
+- [[Arquitetura x86]]

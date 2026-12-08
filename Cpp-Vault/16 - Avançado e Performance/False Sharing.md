@@ -81,6 +81,7 @@ int main() {
 - [[Atomics e Modelo de Memória]]
 - [[sizeof e alignof]]
 - [[Cpp em Finanças e Baixa Latência]]
+- [[Coerência de cache]]
 
 ## Exercício
 

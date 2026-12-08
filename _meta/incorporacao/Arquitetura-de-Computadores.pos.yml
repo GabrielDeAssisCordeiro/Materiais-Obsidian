@@ -1,0 +1,182 @@
+# Complemento da Fase 4 para Arquitetura de Computadores (usado por scripts/pos_incorporacao.py).
+# O incorporar_vault.py não aplica estes itens; ver _meta/incorporacao/Arquitetura-de-Computadores.yml (observacoes, itens 2 a 12).
+pasta: "Arquitetura-de-Computadores-Vault"
+embrulho: ""                       # o zip não traz pasta extra dentro do vault; nada a achatar
+descartados_destino: "_entrada/Arquitetura-de-Computadores_descartados"
+
+# Os 5 descartados (Como usar o vault, Glossário interno, MOC Templates, MOC Anexos e o Guia de Markdown) já são removidos da cópia pelo
+# incorporar_vault.py e continuam intactos em _entrada/. Nada a descartar aqui.
+descartar: []
+
+# nome atual (sem .md) -> nome final. O nome antigo vira alias se não conflitar.
+# Decisão A: MOCs de pasta como no Git-GitHub (MOC NN - Tema). 'MOC 17' e 'MOC 18' já existem no Git-GitHub: levam o sufixo de colisão.
+renomear:
+  "🏠 Home": "Home - Arquitetura de Computadores"
+  "Trilhas de estudo": "Trilha de aprendizado - Arquitetura de Computadores"
+  "00 - MOC Início": "Índice - Arquitetura de Computadores"
+  "01 - MOC Introdução e História": "MOC 01 - Introdução e História"
+  "02 - MOC Representação de Dados": "MOC 02 - Representação de Dados"
+  "03 - MOC Lógica Digital": "MOC 03 - Lógica Digital"
+  "04 - MOC Arquitetura do Conjunto de Instruções": "MOC 04 - Arquitetura do Conjunto de Instruções"
+  "05 - MOC Linguagem de Máquina e Assembly": "MOC 05 - Linguagem de Máquina e Assembly"
+  "06 - MOC Processador": "MOC 06 - Processador"
+  "07 - MOC Desempenho": "MOC 07 - Desempenho"
+  "08 - MOC Pipeline": "MOC 08 - Pipeline"
+  "09 - MOC Paralelismo no Nível de Instrução": "MOC 09 - Paralelismo no Nível de Instrução"
+  "10 - MOC Hierarquia de Memória": "MOC 10 - Hierarquia de Memória"
+  "11 - MOC Memória Cache": "MOC 11 - Memória Cache"
+  "12 - MOC Memória Virtual": "MOC 12 - Memória Virtual"
+  "13 - MOC Entrada e Saída": "MOC 13 - Entrada e Saída"
+  "14 - MOC Armazenamento": "MOC 14 - Armazenamento"
+  "15 - MOC Multiprocessadores e Paralelismo": "MOC 15 - Multiprocessadores e Paralelismo"
+  "16 - MOC Arquiteturas Modernas": "MOC 16 - Arquiteturas Modernas"
+  "17 - MOC Projetos Práticos": "MOC 17 - Projetos Práticos - Arquitetura de Computadores"
+  "18 - MOC Exercícios": "MOC 18 - Exercícios - Arquitetura de Computadores"
+  "Sistemas em um chip (SoC)": "Sistemas em um chip - SoC"
+  "Unidade Lógica e Aritmética (ULA)": "Unidade Lógica e Aritmética - ULA"
+  "Cheatsheet - Representação de dados e lógica": "Cheat Sheet - Representação de dados e lógica"
+  "Cheatsheet - Desempenho, memória e armazenamento": "Cheat Sheet - Desempenho, memória e armazenamento"
+  "Cheatsheet - Pipeline, ILP e paralelismo": "Cheat Sheet - Pipeline, ILP e paralelismo"
+
+# validate_vault.py exige tipo 'trilha' e 'indice' em 00 - Início; os demais vêm da observação 6 do .yml
+tipos:
+  "Trilha de aprendizado - Arquitetura de Computadores": "trilha"
+  "Índice - Arquitetura de Computadores": "indice"
+  "Cheat Sheet - Representação de dados e lógica": "cheatsheet"
+  "Cheat Sheet - Desempenho, memória e armazenamento": "cheatsheet"
+  "Cheat Sheet - Pipeline, ILP e paralelismo": "cheatsheet"
+  "Assembly RISC-V x86 e ARM lado a lado": "comparacao"
+
+# links para notas que não existem mais no vault: nome -> nome novo; null = remover o link (mantém o texto; em relacionados, apaga o item)
+links:
+  "MOC Anexos": "MOC - Anexos"
+  "MOC Templates": "MOC - Templates"
+  "Como usar o vault": null
+  "Guia - Markdown, LaTeX e Mermaid no Obsidian": null   # decisão B: guia não importado
+
+# aliases a remover das notas novas (valem pelo nome atual ou final da nota)
+aliases_remover:
+  - {nota: "ASCII e Unicode", alias: "codificação de caracteres"}
+  - {nota: "ASCII e Unicode", alias: "unicode"}
+  - {nota: "ASCII e Unicode", alias: "utf-8"}
+  - {nota: "Arquitetura ARM", alias: "aarch64"}
+  - {nota: "Arquitetura ARM", alias: "arm"}
+  - {nota: "Ciclo busca-decodificação-execução", alias: "if id ex mem wb"}
+  - {nota: "Coerência de cache", alias: "false sharing"}
+  - {nota: "Computação em nuvem e datacenters", alias: "hypervisor"}
+  - {nota: "Computação em nuvem e datacenters", alias: "virtualização"}
+  - {nota: "Conceito de memória virtual", alias: "espaço de endereçamento"}
+  - {nota: "Conceitos básicos de cache", alias: "cache"}
+  - {nota: "Desvios e laços em RISC-V", alias: "for"}
+  - {nota: "Desvios e laços em RISC-V", alias: "while"}
+  - {nota: "Entrada e saída programada e polling", alias: "polling"}
+  - {nota: "Extensão de sinal e overflow", alias: "overflow"}
+  - {nota: "Falta de página e substituição de páginas", alias: "fifo"}
+  - {nota: "Falta de página e substituição de páginas", alias: "lru"}
+  - {nota: "Ferramentas para praticar assembly", alias: "compiler explorer"}
+  - {nota: "Ferramentas para praticar assembly", alias: "qemu"}
+  - {nota: "GPUs", alias: "cuda"}
+  - {nota: "GPUs", alias: "gpu"}
+  - {nota: "Gargalo de von Neumann", alias: "memory wall"}
+  - {nota: "HDD", alias: "trilha"}
+  - {nota: "Home - Arquitetura de Computadores", alias: "home"}
+  - {nota: "Home - Arquitetura de Computadores", alias: "início"}
+  - {nota: "Home - Arquitetura de Computadores", alias: "página inicial"}
+  - {nota: "ILP e dependências", alias: "caminho crítico"}
+  - {nota: "Instruções aritméticas e lógicas em RISC-V", alias: "add"}
+  - {nota: "Instruções aritméticas e lógicas em RISC-V", alias: "mul"}
+  - {nota: "Instruções aritméticas e lógicas em RISC-V", alias: "xor"}
+  - {nota: "Interrupções de entrada e saída", alias: "interrupções"}
+  - {nota: "MOC 04 - Arquitetura do Conjunto de Instruções", alias: "isa"}
+  - {nota: "MOC 06 - Processador", alias: "cpu"}
+  - {nota: "MOC 07 - Desempenho", alias: "desempenho"}
+  - {nota: "MOC 10 - Hierarquia de Memória", alias: "hierarquia de memória"}
+  - {nota: "MOC 12 - Memória Virtual", alias: "memória virtual"}
+  - {nota: "MOC 13 - Entrada e Saída", alias: "e/s"}
+  - {nota: "MOC 13 - Entrada e Saída", alias: "entrada e saída"}
+  - {nota: "MOC 18 - Exercícios - Arquitetura de Computadores", alias: "exercícios"}
+  - {nota: "Memória compartilhada e troca de mensagens", alias: "mpi"}
+  - {nota: "Memória compartilhada e troca de mensagens", alias: "openmp"}
+  - {nota: "Máquinas de estados finitos", alias: "máquina de estados"}
+  - {nota: "Organização lógica e sistemas de arquivos", alias: "bloco"}
+  - {nota: "Organização lógica e sistemas de arquivos", alias: "journaling"}
+  - {nota: "Organização lógica e sistemas de arquivos", alias: "setor"}
+  - {nota: "Otimizações de cache", alias: "prefetch"}
+  - {nota: "PCIe", alias: "nvme"}
+  - {nota: "Políticas de substituição", alias: "lru"}
+  - {nota: "Políticas de substituição", alias: "random"}
+  - {nota: "Projeto 01 - Conversões e aritmética binária em Python", alias: "projeto 1"}
+  - {nota: "Projeto 02 - Somador completo em portas lógicas", alias: "projeto 2"}
+  - {nota: "Projeto 03 - ULA de 4 bits", alias: "projeto 3"}
+  - {nota: "Projeto 04 - Programas em assembly RISC-V", alias: "projeto 4"}
+  - {nota: "Projeto 05 - Calculadora de desempenho e lei de Amdahl", alias: "projeto 5"}
+  - {nota: "Projeto 06 - Simulador de cache", alias: "projeto 6"}
+  - {nota: "Projeto 07 - Simulador de memória virtual com TLB", alias: "projeto 7"}
+  - {nota: "Projeto 08 - Simulador de pipeline e hazards", alias: "projeto 8"}
+  - {nota: "Projeto 09 - Mini emulador de CPU RISC-V em Python", alias: "projeto 9"}
+  - {nota: "Projeto 10 - Análise de benchmarks e comparação de processadores", alias: "projeto 10"}
+  - {nota: "Projeto 11 - Simulador de preditores de desvios", alias: "projeto 11"}
+  - {nota: "Proteção e compartilhamento de memória", alias: "aslr"}
+  - {nota: "Proteção e compartilhamento de memória", alias: "cow"}
+  - {nota: "SIMD e processamento vetorial", alias: "neon"}
+  - {nota: "SIMD e processamento vetorial", alias: "sse"}
+  - {nota: "SIMD e processamento vetorial", alias: "vetorização"}
+  - {nota: "Sincronização e operações atômicas", alias: "condição de corrida"}
+  - {nota: "Sincronização e operações atômicas", alias: "lock"}
+  - {nota: "Sincronização e operações atômicas", alias: "mutex"}
+  - {nota: "Taxonomia de Flynn", alias: "simd"}
+  - {nota: "Tendências e futuro da arquitetura de computadores", alias: "ucie"}
+  - {nota: "Trilha de aprendizado - Arquitetura de Computadores", alias: "roteiros de estudo"}
+  - {nota: "Trilha de aprendizado - Arquitetura de Computadores", alias: "trilhas"}
+  - {nota: "Visão geral da CPU", alias: "ir"}
+  - {nota: "Visão geral de armazenamento", alias: "nuvem"}
+  - {nota: "Índice - Arquitetura de Computadores", alias: "início"}
+
+# alias a remover de nota EXISTENTE: a nota nova passa a ser dona do nome (mesmo critério da decisão 3a do Git-GitHub)
+aliases_remover_existentes:
+  - {material: "Cpp-Vault", nota: "Cache e Localidade de Dados", alias: "hierarquia de memória"}
+  - {material: "Cpp-Vault", nota: "Serialização", alias: "endianness"}
+
+tags_remover: []
+
+# canvases: movidos para Anexos/ da raiz; caminhos de arquivo reescritos como Arquitetura-de-Computadores-Vault/<pasta>/<nota>.md
+canvas_destino: "Anexos"
+canvas_alvos_especiais: {}
+
+# "Veja também" nos dois lados (só roda com --ligar). nova = nome final da nota de Arquitetura de Computadores.
+ligar:
+  - {nova: "Paginação - Arquitetura de Computadores", material: "SO-Vault", existente: "Paginação"}
+  - {nova: "Segmentação - Arquitetura de Computadores", material: "SO-Vault", existente: "Segmentação"}
+  - {nova: "Conceito de memória virtual", material: "SO-Vault", existente: "Memória Virtual"}
+  - {nova: "TLB", material: "SO-Vault", existente: "TLB - Translation Lookaside Buffer"}
+  - {nova: "Falta de página e substituição de páginas", material: "SO-Vault", existente: "Page Faults"}
+  - {nova: "Falta de página e substituição de páginas", material: "SO-Vault", existente: "Algoritmos de Substituição de Páginas"}
+  - {nova: "Políticas de substituição", material: "SO-Vault", existente: "Algoritmos de Substituição de Páginas"}
+  - {nova: "DMA", material: "SO-Vault", existente: "DMA - Acesso Direto à Memória"}
+  - {nova: "Interrupções de entrada e saída", material: "SO-Vault", existente: "Interrupções"}
+  - {nova: "Visão geral de entrada e saída", material: "SO-Vault", existente: "Entrada e Saída (E-S)"}
+  - {nova: "Controladores de dispositivo e drivers", material: "SO-Vault", existente: "Drivers de Dispositivo"}
+  - {nova: "Exceções e interrupções no processador", material: "SO-Vault", existente: "Traps e Exceções"}
+  - {nova: "Conceitos básicos de cache", material: "SO-Vault", existente: "Buffering, Cache e Spooling"}
+  - {nova: "Organização lógica e sistemas de arquivos", material: "SO-Vault", existente: "Sistemas de Arquivos - Conceitos"}
+  - {nova: "Computação em nuvem e datacenters", material: "SO-Vault", existente: "Virtualização"}
+  - {nova: "Sincronização e operações atômicas", material: "SO-Vault", existente: "Mutex"}
+  - {nova: "Arquitetura ARM", material: "Assembly-Vault", existente: "08 - ARM e AArch64"}
+  - {nova: "Arquitetura x86", material: "Assembly-Vault", existente: "07 - Assembly Avançado (x86-x64)"}
+  - {nova: "Pilha e quadro de pilha", material: "Assembly-Vault", existente: "04 - Procedimentos, Stack e Calling Conventions"}
+  - {nova: "Chamadas de função em RISC-V", material: "Assembly-Vault", existente: "04 - Procedimentos, Stack e Calling Conventions"}
+  - {nova: "Registradores RISC-V e convenção ABI", material: "Assembly-Vault", existente: "02 - Registradores e Memória"}
+  - {nova: "Pseudoinstruções e chamadas de sistema", material: "Assembly-Vault", existente: "05 - Entrada-Saída e System Calls"}
+  - {nova: "Arquitetura vs Organização de Computadores", material: "Assembly-Vault", existente: "01 - Fundamentos de Arquitetura e Assembly"}
+  - {nova: "SIMD e processamento vetorial", material: "Assembly-Vault", existente: "09 - Otimização, SIMD e Performance"}
+  - {nova: "SIMD e processamento vetorial", material: "Cpp-Vault", existente: "SIMD e Vetorização - Cpp"}
+  - {nova: "ASCII e Unicode", material: "Cpp-Vault", existente: "Unicode e Codificações"}
+  - {nova: "Coerência de cache", material: "Cpp-Vault", existente: "False Sharing"}
+  - {nova: "Princípio da localidade", material: "Cpp-Vault", existente: "Cache e Localidade de Dados"}
+  - {nova: "Otimizações de cache", material: "Cpp-Vault", existente: "Cache e Localidade de Dados"}
+  - {nova: "Memória compartilhada e troca de mensagens", material: "Cpp-Vault", existente: "TBB e OpenMP"}
+  - {nova: "GPUs", material: "Cpp-Vault", existente: "Cpp em HPC e GPU"}
+  - {nova: "Ferramentas para praticar assembly", material: "Cpp-Vault", existente: "Compiler Explorer"}
+  - {nova: "SIMD e processamento vetorial", material: "Rust-Vault", existente: "SIMD e vetorização"}
+  - {nova: "Extensão de sinal e overflow", material: "Rust-Vault", existente: "Overflow aritmético"}
+  - {nova: "Sincronização e operações atômicas", material: "Rust-Vault", existente: "Data races"}
