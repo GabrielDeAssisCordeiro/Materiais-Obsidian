@@ -1,0 +1,588 @@
+# Mapeamento de incorporação: Redes de Computadores
+# Segue _modelo.yml. Fase 3 aprovada em 2026-12-09 (decisões A–L, todas como propostas); detalhes nas observacoes.
+# Base: relatório da Fase 2 (161 notas, 1.953 wikilinks) + levantamento manual de nomes, tags, aliases e duplicados contra a main
+# (13 materiais, incluindo Arquitetura-de-Computadores e Linux-Shell-Bash). 161 tags de origem, todas mapeadas abaixo.
+# Conferido: as 3 colisões de nome (2 templates + "MOC 01 - Fundamentos" após a renomeação), os 74 conflitos de alias
+# (63 com a main, 10 repetidos dentro do vault, 1 alias igual a outra nota nova) e todas as notas "existentes" citadas em duplicados existem na main.
+
+# ── Identificação ─────────────────────────────────────────────────────────────
+nome: "Redes de Computadores"
+pasta: "Redes-de-Computadores-Vault"
+rotulo_readme: "Redes de Computadores"
+rotulo_glossario: "Redes de Computadores"
+cor_grafo: "0x64748B"             # cinza-ardósia; livre em .obsidian/graph.json (ver decisão J: 0xEC4899 do Linux já é de Arquitetura)
+
+# ── Estrutura de pastas ────────────────────────────────────────────────────────
+# O zip traz a pasta-embrulho "Redes-de-Computadores-Vault/" (o script desce sozinho). Os nomes de origem não têm acento; o destino tem.
+# "Flashcards" e "Questoes" são subpastas de 13 - Revisao (o mapa vale em qualquer profundidade). "Templates" e "Anexos" (vazia) são tratadas pelo script.
+# "14 - Glossario" fica sem notas depois dos descartes (decisão F); o mapa dela é só por segurança.
+pastas:
+  "00 - Inicio": "00 - Início"
+  "01 - Fundamentos": "01 - Fundamentos"
+  "02 - Modelos de Referencia": "02 - Modelos de Referência"
+  "03 - Camada Fisica e Enlace": "03 - Camada Física e Enlace"
+  "04 - Camada de Rede e Enderecamento": "04 - Camada de Rede e Endereçamento"
+  "05 - Roteamento e Comutacao": "05 - Roteamento e Comutação"
+  "06 - Camada de Transporte": "06 - Camada de Transporte"
+  "07 - Camada de Aplicacao e Servicos": "07 - Camada de Aplicação e Serviços"
+  "08 - Redes Sem Fio e Moveis": "08 - Redes Sem Fio e Móveis"
+  "09 - Seguranca de Redes": "09 - Segurança de Redes"
+  "10 - Gerenciamento e Troubleshooting": "10 - Gerenciamento e Troubleshooting"
+  "11 - Redes Modernas": "11 - Redes Modernas"
+  "12 - Laboratorios Praticos": "12 - Laboratórios Práticos"
+  "13 - Revisao": "13 - Revisão"
+  "14 - Glossario": "14 - Glossário"
+  "Questoes": "Questões"
+
+# ── Propriedades ──────────────────────────────────────────────────────────────
+sufixo_colisoes: " - Redes de Computadores"
+
+caixa_titulos: "sentence case"     # "Comutação de circuitos e de pacotes", "Modelo OSI" etc. (os 161 títulos de origem já estão assim)
+
+# tipo: "protocolo" (57 notas) NÃO está no vocabulário comum do README; proposta: manter como valor próprio do material (decisão C).
+tipo:
+  "conceito": "conceito"
+  "protocolo": "protocolo"
+  "revisao": "revisao"
+  "moc": "moc"
+  "laboratorio": "laboratorio"
+
+nivel:
+  "iniciante": "iniciante"
+  "intermediario": "intermediario"
+  "avancado": "avancado"
+
+# As 161 tags de origem estão listadas; null = remover. Todas viram 1 de 26 temas amplos (mais "glossario", que fica sem uso depois dos descartes) (ver decisão H).
+tags:
+  "flashcards": "flashcards"
+  "glossario": "glossario"
+  "questoes": "questoes"
+  "redes/aplicacao": "aplicacao"
+  "redes/aplicacao/arquiteturas": "aplicacao"
+  "redes/aplicacao/cdn": "aplicacao"
+  "redes/aplicacao/dhcp-app": "aplicacao"
+  "redes/aplicacao/dns": "dns"
+  "redes/aplicacao/dns-resolucao": "dns"
+  "redes/aplicacao/email": "aplicacao"
+  "redes/aplicacao/ftp": "aplicacao"
+  "redes/aplicacao/http": "aplicacao"
+  "redes/aplicacao/https": "aplicacao"
+  "redes/aplicacao/ntp": "aplicacao"
+  "redes/aplicacao/proxy-lb": "aplicacao"
+  "redes/aplicacao/smb": "aplicacao"
+  "redes/aplicacao/snmp": "gerenciamento"
+  "redes/aplicacao/ssh": "aplicacao"
+  "redes/diario": "templates"
+  "redes/enlace": "enlace"
+  "redes/enlace/arp": "enlace"
+  "redes/enlace/csma-cd": "enlace"
+  "redes/enlace/erros": "enlace"
+  "redes/enlace/ethernet": "enlace"
+  "redes/enlace/lacp": "switching"
+  "redes/enlace/mac": "enlace"
+  "redes/enlace/quadro-ethernet": "enlace"
+  "redes/enlace/stp": "switching"
+  "redes/enlace/switch": "switching"
+  "redes/enlace/trunk": "switching"
+  "redes/enlace/vlan": "switching"
+  "redes/fisica/cabeamento": "camada-fisica"
+  "redes/fisica/sinais": "camada-fisica"
+  "redes/fundamentos": "fundamentos"
+  "redes/fundamentos/comutacao": "fundamentos"
+  "redes/fundamentos/desempenho": "fundamentos"
+  "redes/fundamentos/encapsulamento": "modelos-de-referencia"
+  "redes/fundamentos/historia": "fundamentos"
+  "redes/fundamentos/meios": "camada-fisica"
+  "redes/fundamentos/padronizacao": "fundamentos"
+  "redes/fundamentos/rede": "fundamentos"
+  "redes/fundamentos/tipos": "fundamentos"
+  "redes/fundamentos/topologia": "fundamentos"
+  "redes/gerenciamento": "gerenciamento"
+  "redes/gerenciamento/documentacao": "gerenciamento"
+  "redes/gerenciamento/fcaps": "gerenciamento"
+  "redes/gerenciamento/monitoramento": "gerenciamento"
+  "redes/gerenciamento/mudancas": "gerenciamento"
+  "redes/glossario": "glossario"
+  "redes/guia": null
+  "redes/inicio": null
+  "redes/laboratorio": "laboratorios"
+  "redes/laboratorio/acl-firewall": "laboratorios"
+  "redes/laboratorio/dhcp-nat": "laboratorios"
+  "redes/laboratorio/dns": "laboratorios"
+  "redes/laboratorio/roteamento": "laboratorios"
+  "redes/laboratorio/subnetting": "laboratorios"
+  "redes/laboratorio/vlan": "laboratorios"
+  "redes/laboratorio/vpn-wireguard": "laboratorios"
+  "redes/laboratorio/wireshark-tcp": "laboratorios"
+  "redes/moc": null
+  "redes/modelos": "modelos-de-referencia"
+  "redes/modelos/comparacao": "modelos-de-referencia"
+  "redes/modelos/encapsulamento": "modelos-de-referencia"
+  "redes/modelos/exemplo-web": "modelos-de-referencia"
+  "redes/modelos/osi": "modelos-de-referencia"
+  "redes/modelos/pdu": "modelos-de-referencia"
+  "redes/modelos/tcpip": "modelos-de-referencia"
+  "redes/modernas": "redes-modernas"
+  "redes/modernas/automacao": "automacao"
+  "redes/modernas/containers": "virtualizacao"
+  "redes/modernas/edge": "nuvem"
+  "redes/modernas/ipv6-producao": "ipv6"
+  "redes/modernas/netconf-yang-iac": "automacao"
+  "redes/modernas/nfv": "virtualizacao"
+  "redes/modernas/nuvem": "nuvem"
+  "redes/modernas/sdn": "redes-modernas"
+  "redes/modernas/sdwan": "redes-modernas"
+  "redes/modernas/spine-leaf-vxlan": "redes-modernas"
+  "redes/modernas/virtualizacao": "virtualizacao"
+  "redes/protocolo/nome": "templates"
+  "redes/rede": "ip"
+  "redes/rede/cidr": "ip"
+  "redes/rede/dhcp": "ip"
+  "redes/rede/dhcpv6": "ipv6"
+  "redes/rede/exercicios-subnetting": "subnetting"
+  "redes/rede/icmp": "ip"
+  "redes/rede/ipv4": "ip"
+  "redes/rede/ipv6": "ipv6"
+  "redes/rede/mtu": "ip"
+  "redes/rede/nat": "ip"
+  "redes/rede/slaac": "ipv6"
+  "redes/rede/subnetting": "subnetting"
+  "redes/revisao": "revisao"
+  "redes/revisao/enlace": "revisao"
+  "redes/revisao/fundamentos": "revisao"
+  "redes/revisao/gerenciamento-modernas": "revisao"
+  "redes/revisao/questoes-aplicacao-wireless": "revisao"
+  "redes/revisao/questoes-enlace": "revisao"
+  "redes/revisao/questoes-fundamentos": "revisao"
+  "redes/revisao/questoes-modernas": "revisao"
+  "redes/revisao/questoes-roteamento-transporte": "revisao"
+  "redes/revisao/questoes-seguranca-gerenciamento": "revisao"
+  "redes/revisao/questoes-subnetting": "revisao"
+  "redes/revisao/rede": "revisao"
+  "redes/revisao/roteamento": "revisao"
+  "redes/revisao/transporte-aplicacao": "revisao"
+  "redes/revisao/wireless-seguranca": "revisao"
+  "redes/roteamento": "roteamento"
+  "redes/roteamento/ad-metricas": "roteamento"
+  "redes/roteamento/bgp": "roteamento"
+  "redes/roteamento/dinamico": "roteamento"
+  "redes/roteamento/eigrp": "roteamento"
+  "redes/roteamento/estatico": "roteamento"
+  "redes/roteamento/fhrp": "roteamento"
+  "redes/roteamento/inter-vlan": "roteamento"
+  "redes/roteamento/ospf": "roteamento"
+  "redes/roteamento/qos": "roteamento"
+  "redes/roteamento/redistribuicao": "roteamento"
+  "redes/roteamento/rip": "roteamento"
+  "redes/roteamento/tabela": "roteamento"
+  "redes/roteiro": null
+  "redes/seguranca": "seguranca"
+  "redes/seguranca/acl": "seguranca"
+  "redes/seguranca/camada2": "seguranca"
+  "redes/seguranca/dmz": "seguranca"
+  "redes/seguranca/dot1x-radius": "seguranca"
+  "redes/seguranca/firewall": "seguranca"
+  "redes/seguranca/hardening": "seguranca"
+  "redes/seguranca/ids-ips": "seguranca"
+  "redes/seguranca/principios": "seguranca"
+  "redes/seguranca/tls-pki": "seguranca"
+  "redes/seguranca/vpn": "seguranca"
+  "redes/seguranca/zero-trust": "seguranca"
+  "redes/tema/subtema": "templates"
+  "redes/transporte": "transporte"
+  "redes/transporte/comparacao": "transporte"
+  "redes/transporte/portas": "transporte"
+  "redes/transporte/quic": "transporte"
+  "redes/transporte/tcp": "tcp"
+  "redes/transporte/tcp-congestionamento": "tcp"
+  "redes/transporte/tcp-handshake": "tcp"
+  "redes/transporte/tcp-janela": "tcp"
+  "redes/transporte/udp": "transporte"
+  "redes/troubleshooting/captura": "troubleshooting"
+  "redes/troubleshooting/comandos": "troubleshooting"
+  "redes/troubleshooting/metodologia": "troubleshooting"
+  "redes/troubleshooting/netflow": "gerenciamento"
+  "redes/troubleshooting/nmap": "troubleshooting"
+  "redes/troubleshooting/ping-traceroute": "troubleshooting"
+  "redes/troubleshooting/syslog": "gerenciamento"
+  "redes/wireless": "wireless"
+  "redes/wireless/802-11": "wireless"
+  "redes/wireless/bluetooth": "wireless"
+  "redes/wireless/bss-ess": "wireless"
+  "redes/wireless/canais": "wireless"
+  "redes/wireless/celular": "wireless"
+  "redes/wireless/csma-ca": "wireless"
+  "redes/wireless/iot": "wireless"
+  "redes/wireless/roaming-planejamento": "wireless"
+  "redes/wireless/seguranca": "wireless"
+
+# ── Arquivos descartados (Fase 1) ─────────────────────────────────────────────
+# Ficam em _entrada; nada é apagado. Home e Roteiro de estudos NÃO são descartados (viram Home e Trilha; decisão G).
+descartados:
+  - "00 - Inicio/Como usar este vault.md"
+  - "14 - Glossario/_MOC - Glossario.md"
+  - "14 - Glossario/Glossario - E a M.md"
+  - "14 - Glossario/Glossario - N a Z.md"
+
+# ── Glossário ─────────────────────────────────────────────────────────────────
+# 194 termos em 3 notas alfabéticas (46 + 57 + 91, cada termo um ### com "Ver: [[nota]]"). O script descarta o arquivo abaixo;
+# os outros dois e o MOC estão em "descartados". Todos são mesclados na Fase 6, não importados.
+glossario_interno: "14 - Glossario/Glossario - 0-9 a D.md"
+
+# Seção ## "Redes de Computadores"; 10 tópicos ### agrupam os 194 termos (distribuição aproximada, ajustável na Fase 6).
+glossario_topicos:
+  - "Fundamentos, modelos e padronização"      # OSI, PDU, Encapsulamento, IEEE, IETF, RFC, LAN/MAN/WAN, Topologia, Largura de banda, Latência, Jitter, Throughput, Goodput
+  - "Camada física e enlace"                    # UTP, PoE, CRC, FCS, MAC, OUI, EtherType, CSMA-CD, Backoff, Bridge ID, Switch, SPAN
+  - "Switching, VLANs e STP"                    # 802.1Q, VLAN, Trunk, LACP, STP, RSTP, BPDU, BPDU Guard, SVI, Router-on-a-stick, Port security, DAI, DHCP snooping
+  - "Endereçamento IP"                          # IPv4, IPv6, CIDR, VLSM, Subnetting, Prefixo, NAT, PAT, CGNAT, APIPA, EUI-64, SLAAC, NDP, Anycast, Multicast, Broadcast, DHCP, DORA, Lease, MTU, MSS, PMTUD, ICMP, TTL
+  - "Roteamento"                                # RIP, OSPF, EIGRP, BGP, AS, LSA, DR e BDR, Dijkstra, AD, ECMP, VRF, HSRP, VRRP, FHRP, QoS, DiffServ, RPKI, Convergência
+  - "Transporte"                                # TCP, UDP, QUIC, Porta, Socket, Handshake, cwnd, Slow start, RTT, RTO, BDP, TIME_WAIT, Multiplexação
+  - "Aplicação e serviços"                      # DNS, DNSSEC, HTTP, HTTPS, HSTS, SMTP, IMAP, FTP, TFTP, SMB, SSH, NTP, Stratum, Proxy, Load balancer, CDN, Cliente-servidor, P2P, SPF (e-mail), Zona DNS
+  - "Redes sem fio e móveis"                    # Wi-Fi 802.11, SSID, BSS, BSSID, AP, RSSI, Roaming, MIMO, OFDM/OFDMA, QAM, CAPWAP, WPA3, OWE, LoRaWAN, MQTT
+  - "Segurança de redes"                        # Firewall, NGFW, ACL, DMZ, IDS, IPS, IPsec, IKE, ESP, VPN, WireGuard, TLS, PKI, CA, AAA, RADIUS, EAP, 802.1X, WAF, Zero Trust, Hardening, AES, CIA
+  - "Gerenciamento, troubleshooting e redes modernas"  # SNMP, MIB, Syslog, NetFlow, FCAPS, Zabbix, Wireshark, IPAM, SDN, NFV, VNF, SD-WAN, VXLAN, VTEP, EVPN, NETCONF, YANG, gNMI, IaC, ZTP, CNI, VPC, Edge computing
+
+# ── Duplicados ────────────────────────────────────────────────────────────────
+# A tabela da Fase 2 (similaridade por nome) acusou 21 pares; a maioria é falso positivo. Estes vêm de cruzar nomes e aliases das notas novas
+# com a main e de ler os nomes existentes. Todos são entre materiais diferentes: "ligar" (Veja também nos dois lados) ou "ignorar".
+# Nenhum "mesclar": os pares dentro do próprio vault (DHCP x DHCP como serviço de aplicação; Encapsulamento visão geral x passo a passo;
+# DNS hierarquia x resolução; ICMP x ping e traceroute) são complementares e já se linkam; ver decisão I.
+duplicados:
+  - nome_novo: "Modelo OSI"
+    nome_existente: "Modelo OSI-TCP-IP"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ligar
+    nota: "Mesmo assunto em visão de ferramentas; a nova explica as 7 camadas."
+  - nome_novo: "Modelo TCP-IP"
+    nome_existente: "Modelo OSI-TCP-IP"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ligar
+  - nome_novo: "Comparacao OSI vs TCP-IP"
+    nome_existente: "Modelo OSI-TCP-IP"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ligar
+  - nome_novo: "Portas e sockets"
+    nome_existente: "Sockets"
+    material_existente: "SO-Vault"
+    acao: ligar
+    nota: "Colisão só de alias; o alias \"Sockets\" da nota nova sai."
+  - nome_novo: "Segmentacao e Zero Trust"
+    nome_existente: "Segmentação"
+    material_existente: "SO-Vault"
+    acao: ignorar
+    nota: "Homônimo: a do SO é segmentação de memória. O alias \"Segmentação\" da nota nova sai."
+  - nome_novo: "Virtualizacao de redes"
+    nome_existente: "Virtualização"
+    material_existente: "SO-Vault"
+    acao: ligar
+    nota: "Virtualização de rede (Open vSwitch, VRF, overlays) x virtualização de SO."
+  - nome_novo: "Containers e redes"
+    nome_existente: "Containers"
+    material_existente: "SO-Vault"
+    acao: ligar
+  - nome_novo: "Containers e redes"
+    nome_existente: "Visão geral das redes Docker"
+    material_existente: "Docker-Vault"
+    acao: ligar
+  - nome_novo: "IPv6 em producao"
+    nome_existente: "IPv6 no Docker"
+    material_existente: "Docker-Vault"
+    acao: ligar
+  - nome_novo: "DNS resolucao e cache"
+    nome_existente: "DNS interno e descoberta de serviços"
+    material_existente: "Docker-Vault"
+    acao: ligar
+  - nome_novo: "Proxies e load balancers"
+    nome_existente: "Proxy reverso com Nginx"
+    material_existente: "Docker-Vault"
+    acao: ligar
+  - nome_novo: "Proxies e load balancers"
+    nome_existente: "Proxy reverso com Traefik"
+    material_existente: "Docker-Vault"
+    acao: ligar
+  - nome_novo: "Desempenho de redes"
+    nome_existente: "Métricas de desempenho"
+    material_existente: "Arquitetura-de-Computadores-Vault"
+    acao: ligar
+    nota: "Throughput e latência nos dois lados; os aliases \"Throughput\" e \"Latência\" da nota nova saem."
+  - nome_novo: "Desempenho de redes"
+    nome_existente: "Desempenho"
+    material_existente: "Obsidian-Vault"
+    acao: ignorar
+    nota: "Homônimo: desempenho do Obsidian."
+  - nome_novo: "Datacenter spine-leaf e VXLAN"
+    nome_existente: "Computação em nuvem e datacenters"
+    material_existente: "Arquitetura-de-Computadores-Vault"
+    acao: ligar
+  - nome_novo: "Wireshark e tcpdump"
+    nome_existente: "Wireshark"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ligar
+    nota: "A nota nova cobre uso em troubleshooting; a existente é ferramenta de DFIR. Os aliases \"Wireshark\" e \"tcpdump\" saem."
+  - nome_novo: "Wireshark e tcpdump"
+    nome_existente: "tcpdump"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ligar
+  - nome_novo: "nmap em uso defensivo"
+    nome_existente: "Nmap"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ligar
+    nota: "O alias \"nmap\" da nota nova sai."
+  - nome_novo: "IDS e IPS"
+    nome_existente: "Snort"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ligar
+    nota: "Os aliases \"IDS\", \"IPS\", \"Snort\" e \"Suricata\" da nota nova saem."
+  - nome_novo: "IDS e IPS"
+    nome_existente: "Suricata"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ligar
+  - nome_novo: "Firewalls"
+    nome_existente: "iptables e firewall com Docker"
+    material_existente: "Docker-Vault"
+    acao: ligar
+  - nome_novo: "Principios de seguranca CIA e ameacas"
+    nome_existente: "Modelo CIA e Princípios de Segurança"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ligar
+    nota: "Aliases \"CIA\" e \"Tríade CIA\" saem da nota nova."
+  - nome_novo: "Principios de seguranca CIA e ameacas"
+    nome_existente: "Defesa em Profundidade"
+    material_existente: "Sandbox-Vault"
+    acao: ligar
+    nota: "O alias \"Defesa em profundidade\" da nota nova sai."
+  - nome_novo: "TLS certificados e PKI"
+    nome_existente: "mTLS"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ligar
+    nota: "O alias \"mTLS\" da nota nova sai."
+  - nome_novo: "TLS certificados e PKI"
+    nome_existente: "OpenSSL"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ligar
+  - nome_novo: "Syslog"
+    nome_existente: "SIEM"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ligar
+    nota: "O alias \"SIEM\" da nota nova sai."
+  - nome_novo: "Syslog"
+    nome_existente: "Logs do sistema"
+    material_existente: "Linux-Shell-Bash-Vault"
+    acao: ligar
+  - nome_novo: "Comandos de interface e resolucao"
+    nome_existente: "ip"
+    material_existente: "SO-Vault"
+    acao: ligar
+    nota: "Os aliases \"ss\" e \"netstat\" da nota nova saem."
+  - nome_novo: "Comandos de interface e resolucao"
+    nome_existente: "ss"
+    material_existente: "SO-Vault"
+    acao: ligar
+  - nome_novo: "Comandos de interface e resolucao"
+    nome_existente: "netstat"
+    material_existente: "SO-Vault"
+    acao: ligar
+  - nome_novo: "Comandos de interface e resolucao"
+    nome_existente: "Rede"
+    material_existente: "Linux-Shell-Bash-Vault"
+    acao: ligar
+  - nome_novo: "SSH e Telnet"
+    nome_existente: "SSH scp e rsync"
+    material_existente: "Linux-Shell-Bash-Vault"
+    acao: ligar
+    nota: "Os aliases \"SSH\" e \"Acesso remoto\" da nota nova saem."
+  - nome_novo: "SSH e Telnet"
+    nome_existente: "Chaves SSH"
+    material_existente: "Git-GitHub-Vault"
+    acao: ligar
+  - nome_novo: "Automacao de redes"
+    nome_existente: "Ansible"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ligar
+    nota: "O alias \"Ansible\" da nota nova sai."
+  - nome_novo: "NETCONF YANG e Infrastructure as Code"
+    nome_existente: "Infrastructure as Code"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ligar
+    nota: "Aliases \"IaC\" e \"Terraform\" saem da nota nova."
+  - nome_novo: "NETCONF YANG e Infrastructure as Code"
+    nome_existente: "Infraestrutura como Código"
+    material_existente: "Sandbox-Vault"
+    acao: ligar
+  - nome_novo: "Monitoramento com Zabbix Nagios e Grafana"
+    nome_existente: "Métricas e Tracing - Prometheus e OpenTelemetry"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ligar
+    nota: "O alias \"Prometheus\" da nota nova sai."
+  - nome_novo: "Monitoramento com Zabbix Nagios e Grafana"
+    nome_existente: "Métricas com cAdvisor, Prometheus e Grafana"
+    material_existente: "Docker-Vault"
+    acao: ligar
+  - nome_novo: "Documentacao de rede"
+    nome_existente: "Runbooks"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ignorar
+    nota: "Só o alias \"Runbook\" coincide."
+  - nome_novo: "Metodologias de troubleshooting"
+    nome_existente: "Solução de problemas"
+    material_existente: "Obsidian-Vault"
+    acao: ignorar
+    nota: "Obsidian, assunto diferente; alias \"Troubleshooting\" sai."
+  - nome_novo: "FCAPS e gerenciamento de redes"
+    nome_existente: "Confiabilidade e disponibilidade"
+    material_existente: "Arquitetura-de-Computadores-Vault"
+    acao: ignorar
+    nota: "Só aliases (Disponibilidade, MTBF, MTTR)."
+  - nome_novo: "Deteccao e correcao de erros"
+    nome_existente: "RAID"
+    material_existente: "Arquitetura-de-Computadores-Vault"
+    acao: ignorar
+    nota: "Só o alias \"Paridade\"; \"Hamming\" também sai."
+  - nome_novo: "Switches e tabela MAC"
+    nome_existente: "Redes bridge"
+    material_existente: "Docker-Vault"
+    acao: ignorar
+    nota: "Só o alias \"Bridge\"."
+  - nome_novo: "Enderecamento MAC"
+    nome_existente: "Ferramenta - AppArmor e SELinux"
+    material_existente: "Sandbox-Vault"
+    acao: ignorar
+    nota: "MAC de controle de acesso x MAC de endereço; aliases \"MAC\" e \"Endereço físico\" saem."
+  - nome_novo: "Encapsulamento - visao geral"
+    nome_existente: "Encapsulamento e friend"
+    material_existente: "Cpp-Vault"
+    acao: ignorar
+    nota: "Homônimo (POO)."
+  - nome_novo: "Topologias de rede"
+    nome_existente: "Barramentos"
+    material_existente: "Arquitetura-de-Computadores-Vault"
+    acao: ignorar
+    nota: "Só o alias \"Barramento\"."
+  - nome_novo: "Hardening de dispositivos de rede"
+    nome_existente: "Segurança e Hardening"
+    material_existente: "Cpp-Vault"
+    acao: ignorar
+    nota: "Homônimo (C++)."
+  - nome_novo: "RIP"
+    nome_existente: "ip"
+    material_existente: "SO-Vault"
+    acao: ignorar
+    nota: "Falso positivo da tabela da Fase 2 (80%)."
+  - nome_novo: "Home"
+    nome_existente: "Home - SO"
+    material_existente: "SO-Vault"
+    acao: ignorar
+    nota: "A Home nova vira \"Home - Redes de Computadores\"."
+  - nome_novo: "FCAPS e gerenciamento de redes"
+    nome_existente: "Gerenciamento de segredos"
+    material_existente: "Docker-Vault"
+    acao: ignorar
+    nota: "Falso positivo da Fase 2 (78%)."
+  - nome_novo: "_MOC - Modelos de Referencia"
+    nome_existente: "Ciclos de Referência"
+    material_existente: "Cpp-Vault"
+    acao: ignorar
+    nota: "Falso positivo (80%); o MOC vira \"MOC 02 - Modelos de Referência\"."
+  - nome_novo: "Gestao de mudancas"
+    nome_existente: "Gestão de Casos"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ignorar
+    nota: "Falso positivo (76%): gestão de mudanças de rede x casos de SOC."
+  - nome_novo: "_MOC - Seguranca de Redes"
+    nome_existente: "Segurança de Agentes"
+    material_existente: "Jailbreaking-Vault"
+    acao: ignorar
+    nota: "Falso positivo (76%)."
+  - nome_novo: "Historia e evolucao da Internet"
+    nome_existente: "História e Evolução das Sandboxes"
+    material_existente: "Sandbox-Vault"
+    acao: ignorar
+    nota: "Falso positivo (75%)."
+  - nome_novo: "SNMP"
+    nome_existente: "Nmap"
+    material_existente: "Ciberseguranca-Vault"
+    acao: ignorar
+    nota: "Falso positivo (75%); o alias \"MIB\" e \"Trap\" da nota nova saem (conflitam com Arquitetura)."
+  - nome_novo: "Desempenho de redes"
+    nome_existente: "Desempenho de entrada e saída"
+    material_existente: "Arquitetura-de-Computadores-Vault"
+    acao: ignorar
+    nota: "Falso positivo (76%)."
+
+# ── Observações ───────────────────────────────────────────────────────────────
+observacoes: |
+  Decisões deste vault (Fase 3, rascunho de 2026-12-09). Como no Git-GitHub e na Arquitetura, o _modelo.yml não tem campos para
+  renomeações por nota, tipos por nota e aliases; esses itens vão para _meta/incorporacao/Redes-de-Computadores.pos.yml na Fase 4.
+  A proposta completa de renomeação acompanha este arquivo em Redes-de-Computadores.renomear-proposta.yml.
+
+  A. Acentos nos nomes (DECISÃO PRINCIPAL). Os 161 nomes de arquivo e as pastas do vault de origem vieram sem acento
+     ("Enderecamento MAC", "03 - Camada Fisica e Enlace"), mas o título (title e H1, sempre iguais entre si) já traz a grafia com acento. O README pede nomes em UTF-8
+     com acento. Proposta: restaurar o acento nos nomes, usando o título de cada nota como fonte (sem mudar palavra nenhuma); as pastas
+     já estão com acento no mapa "pastas". São 74 renomeações no total (lista na proposta): 41 só de acento, 13 MOCs, 8 laboratórios, 10 flashcards/questões, Home e Trilha.
+     O nome antigo (sem acento) vira alias quando não conflitar. Títulos e H1 NÃO são alterados (os dois-pontos e as vírgulas dos títulos ficam).
+     Alternativa: manter os nomes sem acento (menos trabalho, mas inconsistente com os outros 13 materiais).
+
+  B. MOCs de pasta: "_MOC - X" -> "MOC NN - X", com NN igual ao número da pasta (01 a 13), seguindo Git-GitHub e Linux (e a decisão A da Arquitetura).
+     Colisão real: "MOC 01 - Fundamentos" já existe no Git-GitHub; o de Redes fica "MOC 01 - Fundamentos - Redes de Computadores" (sufixo).
+     O script não renomeia MOCs: vai no .pos.yml (links, titulo, H1 e aliases reescritos; titulo e H1 passam a ser o nome novo, como no Linux).
+     "_MOC - Glossario" é descartado (decisão F), então não existe "MOC 14".
+
+  C. tipo "protocolo" (57 notas): não está na lista de "valores comuns" do README, que admite valores próprios por material.
+     Proposta: manter (distingue os 57 protocolos dos 60 conceitos e é o tipo do "Template - Protocolo") e acrescentar "protocolo" à lista do
+     README na Fase 6. O validador não restringe o vocabulário. Alternativa: mapear tudo para "conceito" (perde a distinção).
+
+  D. Tipos por nota (vão para o .pos.yml, campo tipos; nomes finais):
+     - ferramenta (hoje protocolo/conceito): Comandos de interface e resolução, Wireshark e tcpdump, nmap em uso defensivo, ping e traceroute,
+       Monitoramento com Zabbix Nagios e Grafana.
+     - exercicio (hoje revisao/conceito): as 7 notas "Questões - X" (têm gabarito comentado) e "Exercícios resolvidos de subnetting".
+       Flashcards continuam "revisao". Alternativa: deixar as 7 Questões como "revisao".
+     - comparacao: Comparação OSI vs TCP-IP, TCP vs UDP.
+     - trilha: Trilha de aprendizado - Redes de Computadores (hoje moc). Home continua moc; "Índice" é criado pelo script com tipo indice.
+     - Os 9 laboratórios mantêm laboratorio; o script os renomeia "Lab NN - X" -> "Laboratório NN - X" (prefixo padrão do README); o acento do resto do nome entra na proposta.
+
+  E. Tags inline: o script remove as linhas de tags no fim das notas (157), exceto as que contêm #flashcards. Nos 7 baralhos a linha é
+     "#flashcards #redes/revisao/<tema>": proposta de .pos.yml: reduzir a "#flashcards" (padrão dos outros baralhos do repositório) e manter o texto
+     "Tag do baralho: #flashcards" da nota. As linhas "#questoes #redes/revisao/..." saem inteiras.
+
+  F. Glossário interno: 194 termos em 3 notas (46 + 57 + 91) + "_MOC - Glossario". Nada disso é importado: o script descarta "Glossario - 0-9 a D"
+     (glossario_interno) e os outros três ficam em "descartados"; todos permanecem em _entrada com o texto preservado. A Fase 6 insere a seção
+     "Redes de Computadores" no Glossário da raiz com --glossario (10 tópicos acima). A pasta "14 - Glossário" não existe no vault final.
+     Links no vault para as notas descartadas (em todo o vault, incluindo as notas descartadas: 9 para "_MOC - Glossario" e 3 para cada nota alfabética, 1 delas com âncora "#TCP"):
+     .pos.yml, campo links: as 4 notas -> "Glossário" (Glossário da raiz; âncoras mantidas, e a Fase 6 cria os termos).
+
+  G. 00 - Início: "Como usar este vault" é descartado (explica plugins e convenções do vault de origem; as tags e o frontmatter que ele descreve
+     contradizem o README). Home -> "Home - Redes de Computadores"; "Roteiro de estudos" -> "Trilha de aprendizado - Redes de Computadores";
+     o Índice é gerado pelo novo_material.py. Links para a nota descartada: remover o link e manter o texto (links: null). Nenhum canvas nem anexo
+     no vault (a pasta Anexos de origem está vazia).
+
+  H. Tags: as 161 tags de origem (hierárquicas, "redes/tema/subtema", quase todas de uso único) viram 26 temas planos, todos usados em 2 ou mais notas que entram no vault:
+     fundamentos, modelos-de-referencia, camada-fisica, enlace, switching, ip, subnetting, ipv6, roteamento, transporte, tcp, aplicacao, dns, seguranca,
+     wireless, gerenciamento, troubleshooting, redes-modernas, automacao, virtualizacao, nuvem, laboratorios, revisao, flashcards, questoes, templates.
+     Removidas (repetem tipo ou posição): redes/moc, redes/inicio, redes/guia, redes/roteiro. O script acrescenta a tag do vault
+     ("redesdecomputadores", derivada da pasta). Notas que ficam só com ela: Home e Trilha.
+     O campo aceita só um valor por tag: "redes/wireless/seguranca" (Segurança Wi-Fi) fica em "wireless" e "redes/aplicacao/snmp", "netflow" e "syslog" ficam em "gerenciamento".
+     O "Template - Laboratório" tem a mesma tag do MOC de laboratórios ("laboratorios"); se preferir "templates" nele, ajustar no .pos.yml.
+
+  I. Duplicados dentro do vault (todos "ignorar", sem mescla): DHCP (rede, endereçamento) x DHCP como serviço de aplicação (relay, DDNS, PXE) — um já aponta
+     para o outro; Encapsulamento visão geral x Encapsulamento e desencapsulamento passo a passo; DNS hierarquia x DNS resolução; ICMP x ping e traceroute.
+     Os 10 aliases repetidos entre elas ficam só em uma nota: fcs (Quadro Ethernet), fibra óptica (Meios de transmissão), open vswitch (SDN e OpenFlow),
+     dual stack e nat64 (IPv6 em produção), desencapsulamento (Encapsulamento e desencapsulamento passo a passo), pdu (PDUs por camada),
+     http/3 (HTTP 1.1 HTTP 2 e HTTP 3), ping e traceroute (ping e traceroute). O alias "arp" de "Comandos de interface e resolução" sai (é o nome da nota ARP).
+
+  J. Aliases e cor. Aliases (74 conflitos): regra do Git-GitHub e da Arquitetura — o alias sai da nota NOVA, as existentes não são tocadas.
+     63 com a main (15 coincidem com o NOME de uma nota existente, como "Segmentação", "Sockets", "Wireshark", "tcpdump", "nmap", "ss", "netstat", "Snort",
+     "Suricata", "mTLS", "SIEM", "Ansible", "Defesa em profundidade", "Controle de fluxo", "Glossário"), mais 11 internos (decisão I). Os 8 labs perdem "Lab NN"
+     (colide com Assembly); Home perde "Página inicial". A lista nota a nota vai para o .pos.yml (aliases_remover), gerada com o validador na Fase 4.
+     Cor do grafo: 0x64748B. Atenção fora do escopo desta fase: o rascunho do Linux usa 0xEC4899, que já é do grupo Arquitetura em graph.json;
+     o Linux precisa de outra cor antes da Fase 6.
+
+  K. Templates (4): vão para Templates/ da raiz, com {{title}} e {{date}} intocados. Nomes finais: "Template - Conceito - Redes de Computadores" e
+     "Template - Laboratório - Redes de Computadores" (colidem com os existentes), "Template - Protocolo", "Template - Nota diária de estudo".
+
+  L. Análise (Fase 2): 161 notas, 1.953 wikilinks; propriedade "titulo" ausente nas 161 (o script a cria a partir do H1);
+     "title" e "status" são removidos; "criado" (2026-11-19 nas 157 notas que não são templates) é mantido, sem inventar datas.
+     H1 com dois-pontos ou vírgulas (ex.: "Questões: Subnetting, IPv4, IPv6 e Serviços de Rede") ficam no titulo; os nomes de arquivo não têm esses caracteres.
+     Só o "Template - Nota diária de estudo" tem placeholder no título ("Estudo {{date:YYYY-MM-DD}}"); os 4 templates ficam com {{title}}/{{date}} intactos.
+
+  M. Aprovação (2026-12-09): decisões A–L aprovadas como propostas. Próximo passo: Fase 4 (incorporar_vault.py em dry-run), com o
+     Redes-de-Computadores.pos.yml montado a partir de Redes-de-Computadores.renomear-proposta.yml.

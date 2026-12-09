@@ -10,6 +10,7 @@ relacionados:
   - "[[Variáveis de ambiente]]"
   - "[[Aliases - Linux Shell Bash]]"
   - "[[MOC 02 - Terminal e Shell]]"
+  - "[[Tipos de shell]]"
 ---
 
 # Arquivos de inicialização

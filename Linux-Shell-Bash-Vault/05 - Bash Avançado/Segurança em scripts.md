@@ -11,6 +11,9 @@ relacionados:
   - "[[Aspas e quoting]]"
   - "[[shellcheck]]"
   - "[[MOC 05 - Bash Avançado]]"
+  - "[[trap e limpeza]]"
+  - "[[sudo e privilégios]]"
+  - "[[Permissões de arquivos - Linux Shell Bash]]"
 ---
 
 # Segurança em scripts

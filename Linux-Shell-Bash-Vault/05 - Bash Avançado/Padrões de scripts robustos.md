@@ -12,6 +12,9 @@ relacionados:
   - "[[trap e limpeza]]"
   - "[[getopts]]"
   - "[[MOC 05 - Bash Avançado]]"
+  - "[[Guia de estilo]]"
+  - "[[Segurança em scripts]]"
+  - "[[MOC 08 - Projetos]]"
 ---
 
 # Padrões de scripts robustos

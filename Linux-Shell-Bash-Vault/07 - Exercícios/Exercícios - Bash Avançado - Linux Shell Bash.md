@@ -12,6 +12,9 @@ relacionados:
   - "[[MOC 05 - Bash Avançado]]"
   - "[[MOC 07 - Exercícios]]"
   - "[[Exercícios - Administração - Linux Shell Bash]]"
+  - "[[Padrões de scripts robustos]]"
+  - "[[Exercícios - Bash Fundamentos - Linux Shell Bash]]"
+  - "[[Flashcards - Bash Avançado]]"
 ---
 
 # Exercícios - Bash Avançado - Linux Shell Bash

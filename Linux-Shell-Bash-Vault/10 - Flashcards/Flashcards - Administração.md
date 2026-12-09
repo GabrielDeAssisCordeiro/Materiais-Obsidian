@@ -12,6 +12,7 @@ relacionados:
   - "[[MOC 06 - Administração]]"
   - "[[MOC 10 - Flashcards]]"
   - "[[Exercícios - Administração - Linux Shell Bash]]"
+  - "[[Projeto 01 - Script de backup]]"
 ---
 
 # Flashcards - Administração

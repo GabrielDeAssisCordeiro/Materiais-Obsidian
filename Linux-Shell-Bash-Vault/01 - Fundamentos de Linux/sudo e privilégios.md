@@ -11,6 +11,7 @@ relacionados:
   - "[[Usuários e grupos]]"
   - "[[Permissões de arquivos - Linux Shell Bash]]"
   - "[[MOC 01 - Fundamentos de Linux]]"
+  - "[[Processos e ps]]"
 ---
 
 # sudo e privilégios

@@ -11,6 +11,11 @@ relacionados:
   - "[[Hierarquia de diretórios FHS]]"
   - "[[Tudo é arquivo]]"
   - "[[MOC 06 - Administração]]"
+  - "[[Permissões de arquivos - Linux Shell Bash]]"
+  - "[[Compressão e backup]]"
+  - "[[Sistemas de Arquivos - Conceitos]]"
+  - "[[df e du]]"
+  - "[[mount]]"
 ---
 
 # Discos e sistemas de arquivos

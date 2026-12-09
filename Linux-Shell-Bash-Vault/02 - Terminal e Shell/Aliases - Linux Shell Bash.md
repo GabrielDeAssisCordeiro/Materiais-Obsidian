@@ -11,6 +11,9 @@ relacionados:
   - "[[Arquivos de inicialização]]"
   - "[[Obtendo ajuda man help info type e which]]"
   - "[[MOC 02 - Terminal e Shell]]"
+  - "[[PATH e execução de comandos]]"
+  - "[[Histórico e atalhos]]"
+  - "[[MOC 04 - Bash Fundamentos]]"
 ---
 
 # Aliases - Linux Shell Bash

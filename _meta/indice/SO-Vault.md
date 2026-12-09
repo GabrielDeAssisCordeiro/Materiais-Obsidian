@@ -33,9 +33,9 @@
 | SO-Vault/03 - Processos e Threads/IPC - Comunicação entre Processos.md | IPC - Comunicação entre Processos | conceito | intermediario | 3857 |
 | SO-Vault/03 - Processos e Threads/MOC - Processos e Threads.md | MOC - Processos e Threads | moc | intermediario | 1176 |
 | SO-Vault/03 - Processos e Threads/PCB - Process Control Block.md | PCB - Process Control Block | conceito | intermediario | 3317 |
-| SO-Vault/03 - Processos e Threads/Pipes.md | Pipes | conceito | intermediario | 3430 |
-| SO-Vault/03 - Processos e Threads/Processos.md | Processos | conceito | iniciante | 3286 |
-| SO-Vault/03 - Processos e Threads/Sinais.md | Sinais | conceito | intermediario | 3462 |
+| SO-Vault/03 - Processos e Threads/Pipes.md | Pipes | conceito | intermediario | 3461 |
+| SO-Vault/03 - Processos e Threads/Processos.md | Processos | conceito | iniciante | 3307 |
+| SO-Vault/03 - Processos e Threads/Sinais.md | Sinais | conceito | intermediario | 3482 |
 | SO-Vault/03 - Processos e Threads/Sockets.md | Sockets | conceito | intermediario | 3566 |
 | SO-Vault/03 - Processos e Threads/Threads - SO.md | Threads - SO | conceito | intermediario | 3973 |
 | SO-Vault/04 - Escalonamento/CFS - Completely Fair Scheduler.md | CFS - Completely Fair Scheduler | conceito | avancado | 4465 |
@@ -73,8 +73,8 @@
 | SO-Vault/07 - Sistemas de Arquivos/Journaling e Copy-on-Write.md | Journaling e Copy-on-Write | conceito | avancado | 4928 |
 | SO-Vault/07 - Sistemas de Arquivos/MOC - Sistemas de Arquivos.md | MOC - Sistemas de Arquivos | moc | intermediario | 1427 |
 | SO-Vault/07 - Sistemas de Arquivos/NTFS.md | NTFS | conceito | intermediario | 4661 |
-| SO-Vault/07 - Sistemas de Arquivos/Permissões de Arquivos.md | Permissões de Arquivos | conceito | iniciante | 4264 |
-| SO-Vault/07 - Sistemas de Arquivos/Sistemas de Arquivos - Conceitos.md | Sistemas de Arquivos - Conceitos | conceito | iniciante | 5775 |
+| SO-Vault/07 - Sistemas de Arquivos/Permissões de Arquivos.md | Permissões de Arquivos | conceito | iniciante | 4312 |
+| SO-Vault/07 - Sistemas de Arquivos/Sistemas de Arquivos - Conceitos.md | Sistemas de Arquivos - Conceitos | conceito | iniciante | 5811 |
 | SO-Vault/07 - Sistemas de Arquivos/VFS - Virtual File System.md | VFS - Virtual File System | conceito | avancado | 4119 |
 | SO-Vault/07 - Sistemas de Arquivos/ZFS.md | ZFS | conceito | avancado | 5025 |
 | SO-Vault/07 - Sistemas de Arquivos/ext4.md | ext4 | conceito | intermediario | 4135 |
@@ -87,7 +87,7 @@
 | SO-Vault/08 - Entrada e Saída/MOC - Entrada e Saída.md | MOC - Entrada e Saída | moc | intermediario | 1031 |
 | SO-Vault/09 - Boot/BIOS e UEFI.md | BIOS e UEFI | conceito | intermediario | 4798 |
 | SO-Vault/09 - Boot/Bootloader.md | Bootloader | conceito | intermediario | 5348 |
-| SO-Vault/09 - Boot/Init e systemd.md | Init e systemd | conceito | intermediario | 4989 |
+| SO-Vault/09 - Boot/Init e systemd.md | Init e systemd | conceito | intermediario | 5016 |
 | SO-Vault/09 - Boot/MOC - Boot.md | MOC - Boot | moc | intermediario | 756 |
 | SO-Vault/09 - Boot/Processo de Boot.md | Processo de Boot | conceito | intermediario | 4992 |
 | SO-Vault/10 - Segurança/ASLR - Address Space Layout Randomization.md | ASLR - Address Space Layout Randomization | conceito | avancado | 3554 |
@@ -107,7 +107,7 @@
 | SO-Vault/12 - Sistemas Reais/Android.md | Android | conceito | intermediario | 4104 |
 | SO-Vault/12 - Sistemas Reais/Comparativo Final de Sistemas Operacionais.md | Comparativo Final de Sistemas Operacionais | conceito | intermediario | 6041 |
 | SO-Vault/12 - Sistemas Reais/FreeBSD.md | FreeBSD | conceito | intermediario | 3711 |
-| SO-Vault/12 - Sistemas Reais/Linux.md | Linux | conceito | intermediario | 4133 |
+| SO-Vault/12 - Sistemas Reais/Linux.md | Linux | conceito | intermediario | 4159 |
 | SO-Vault/12 - Sistemas Reais/MOC - Sistemas Operacionais Reais.md | MOC - Sistemas Operacionais Reais | moc | intermediario | 1343 |
 | SO-Vault/12 - Sistemas Reais/Minix.md | Minix | conceito | intermediario | 3782 |
 | SO-Vault/12 - Sistemas Reais/QNX.md | QNX | conceito | intermediario | 4347 |
@@ -115,23 +115,23 @@
 | SO-Vault/12 - Sistemas Reais/iOS.md | iOS | conceito | intermediario | 4280 |
 | SO-Vault/12 - Sistemas Reais/macOS e XNU.md | macOS e XNU | conceito | intermediario | 3872 |
 | SO-Vault/13 - Ferramentas Linux/MOC - Ferramentas Nativas do Linux.md | MOC - Ferramentas Nativas do Linux | moc | intermediario | 2137 |
-| SO-Vault/13 - Ferramentas Linux/awk.md | awk | ferramenta | intermediario | 3648 |
-| SO-Vault/13 - Ferramentas Linux/chmod e chown.md | chmod e chown | ferramenta | iniciante | 3755 |
-| SO-Vault/13 - Ferramentas Linux/cron.md | cron | ferramenta | iniciante | 3942 |
-| SO-Vault/13 - Ferramentas Linux/df e du.md | df e du | ferramenta | iniciante | 3278 |
-| SO-Vault/13 - Ferramentas Linux/dmesg.md | dmesg | ferramenta | iniciante | 2875 |
+| SO-Vault/13 - Ferramentas Linux/awk.md | awk | ferramenta | intermediario | 3677 |
+| SO-Vault/13 - Ferramentas Linux/chmod e chown.md | chmod e chown | ferramenta | iniciante | 3803 |
+| SO-Vault/13 - Ferramentas Linux/cron.md | cron | ferramenta | iniciante | 3970 |
+| SO-Vault/13 - Ferramentas Linux/df e du.md | df e du | ferramenta | iniciante | 3314 |
+| SO-Vault/13 - Ferramentas Linux/dmesg.md | dmesg | ferramenta | iniciante | 2897 |
 | SO-Vault/13 - Ferramentas Linux/free.md | free | ferramenta | iniciante | 2483 |
-| SO-Vault/13 - Ferramentas Linux/grep.md | grep | ferramenta | iniciante | 3174 |
+| SO-Vault/13 - Ferramentas Linux/grep.md | grep | ferramenta | iniciante | 3204 |
 | SO-Vault/13 - Ferramentas Linux/iostat.md | iostat | ferramenta | intermediario | 3080 |
-| SO-Vault/13 - Ferramentas Linux/ip.md | ip | ferramenta | intermediario | 4022 |
-| SO-Vault/13 - Ferramentas Linux/journalctl.md | journalctl | ferramenta | intermediario | 3966 |
+| SO-Vault/13 - Ferramentas Linux/ip.md | ip | ferramenta | intermediario | 4033 |
+| SO-Vault/13 - Ferramentas Linux/journalctl.md | journalctl | ferramenta | intermediario | 4015 |
 | SO-Vault/13 - Ferramentas Linux/lsof.md | lsof | ferramenta | intermediario | 2874 |
-| SO-Vault/13 - Ferramentas Linux/mount.md | mount | ferramenta | intermediario | 4070 |
-| SO-Vault/13 - Ferramentas Linux/ps.md | ps | ferramenta | iniciante | 2800 |
-| SO-Vault/13 - Ferramentas Linux/sed.md | sed | ferramenta | intermediario | 3417 |
-| SO-Vault/13 - Ferramentas Linux/ss.md | ss | ferramenta | intermediario | 3408 |
+| SO-Vault/13 - Ferramentas Linux/mount.md | mount | ferramenta | intermediario | 4106 |
+| SO-Vault/13 - Ferramentas Linux/ps.md | ps | ferramenta | iniciante | 2821 |
+| SO-Vault/13 - Ferramentas Linux/sed.md | sed | ferramenta | intermediario | 3446 |
+| SO-Vault/13 - Ferramentas Linux/ss.md | ss | ferramenta | intermediario | 3419 |
 | SO-Vault/13 - Ferramentas Linux/strace.md | strace | ferramenta | intermediario | 3458 |
-| SO-Vault/13 - Ferramentas Linux/systemctl.md | systemctl | ferramenta | intermediario | 3729 |
+| SO-Vault/13 - Ferramentas Linux/systemctl.md | systemctl | ferramenta | intermediario | 3756 |
 | SO-Vault/13 - Ferramentas Linux/top e htop.md | top e htop | ferramenta | iniciante | 3374 |
 | SO-Vault/13 - Ferramentas Linux/vmstat.md | vmstat | ferramenta | intermediario | 2927 |
 | SO-Vault/14 - Ferramentas Windows/Event Viewer (Visualizador de Eventos).md | Event Viewer (Visualizador de Eventos) | ferramenta | intermediario | 4620 |

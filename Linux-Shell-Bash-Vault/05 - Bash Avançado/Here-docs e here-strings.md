@@ -10,6 +10,8 @@ relacionados:
   - "[[Redirecionamento]]"
   - "[[Substituição de processos]]"
   - "[[MOC 05 - Bash Avançado]]"
+  - "[[read e leitura de arquivos]]"
+  - "[[Aspas e quoting]]"
 ---
 
 # Here-docs e here-strings

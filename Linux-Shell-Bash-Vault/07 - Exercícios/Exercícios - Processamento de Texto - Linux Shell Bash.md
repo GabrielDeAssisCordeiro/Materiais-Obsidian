@@ -12,6 +12,9 @@ relacionados:
   - "[[MOC 03 - Processamento de Texto]]"
   - "[[MOC 07 - Exercícios]]"
   - "[[Exercícios - Bash Fundamentos - Linux Shell Bash]]"
+  - "[[Receitas de texto]]"
+  - "[[Exercícios - Terminal e Shell - Linux Shell Bash]]"
+  - "[[Flashcards - Processamento de Texto]]"
 ---
 
 # Exercícios - Processamento de Texto - Linux Shell Bash

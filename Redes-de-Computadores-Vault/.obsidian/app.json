@@ -1,0 +1,9 @@
+{
+  "useMarkdownLinks": false,
+  "newFileLocation": "current",
+  "newLinkFormat": "shortest",
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "Anexos",
+  "showFrontmatter": true,
+  "strictLineBreaks": false
+}

@@ -12,6 +12,7 @@ relacionados:
   - "[[MOC 05 - Bash Avançado]]"
   - "[[MOC 10 - Flashcards]]"
   - "[[Exercícios - Bash Avançado - Linux Shell Bash]]"
+  - "[[Cheat Sheet - Bash]]"
 ---
 
 # Flashcards - Bash Avançado

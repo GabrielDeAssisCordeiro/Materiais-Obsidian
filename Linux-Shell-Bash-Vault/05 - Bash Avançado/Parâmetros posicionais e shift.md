@@ -10,6 +10,8 @@ relacionados:
   - "[[getopts]]"
   - "[[Funções - Linux Shell Bash]]"
   - "[[MOC 05 - Bash Avançado]]"
+  - "[[Aspas e quoting]]"
+  - "[[Variáveis - Linux Shell Bash]]"
 ---
 
 # Parâmetros posicionais e shift

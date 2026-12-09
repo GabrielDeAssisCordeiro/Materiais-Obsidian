@@ -13,6 +13,8 @@ relacionados:
   - "[[awk - Linux Shell Bash]]"
   - "[[Logs do sistema]]"
   - "[[MOC 08 - Projetos]]"
+  - "[[cut sort e uniq]]"
+  - "[[Receitas de texto]]"
 ---
 
 # Projeto 04 - Analisador de logs

@@ -12,6 +12,7 @@ relacionados:
   - "[[MOC 04 - Bash Fundamentos]]"
   - "[[MOC 10 - Flashcards]]"
   - "[[Exercícios - Bash Fundamentos - Linux Shell Bash]]"
+  - "[[Cheat Sheet - Bash]]"
 ---
 
 # Flashcards - Bash Fundamentos

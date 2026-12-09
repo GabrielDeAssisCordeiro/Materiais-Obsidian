@@ -478,6 +478,10 @@ observacoes: |
      Os outros materiais colocam esse conteúdo em "Referência" ou "Material de Apoio"; não renumerar agora.
      A numeração de origem é 00 a 10 contínua, então basta o formato "NN - Nome".
 
-  8. Glossário (Fase 6): o glossário interno tem 50 verbetes + 3 armadilhas ("Confundir terminal com shell", "Achar que sh é sempre Bash",
-     "Misturar globbing com regex"). Proposta: não importar os 4 verbetes que descrevem o vault de origem (Frontmatter, MOC, Wikilink, Home)
-     nem as 3 armadilhas (não são termos); sobram 46 verbetes. Confirmar.
+  8. Glossário (Fase 6, aprovado em 2026-12-08): o glossário interno tem 50 verbetes + 3 armadilhas ("Confundir terminal com shell",
+     "Achar que sh é sempre Bash", "Misturar globbing com regex"). Não importados: 3 verbetes que descrevem o vault de origem
+     (Frontmatter, MOC, Wikilink) e as 3 armadilhas. "Home" FICA, como "Home (diretório pessoal)": o verbete é o diretório pessoal
+     do usuário Linux (`~`), não a nota Home (erro da proposta da Fase 3, que o listava junto com os do vault). Resultado: 47 verbetes em 6 tópicos.
+
+  9. Templates (corrigido na Fase 6): o incorporar_vault.py tirou o "{{" do titulo e do H1 dos templates ("title}}") e deu aos três o titulo
+     do nome do arquivo. Restaurado titulo: "{{title}}" e H1 "# {{title}}", como nos demais templates de Templates/.

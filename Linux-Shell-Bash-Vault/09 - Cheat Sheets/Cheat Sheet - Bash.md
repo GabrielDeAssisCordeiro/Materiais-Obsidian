@@ -12,6 +12,8 @@ relacionados:
   - "[[MOC 04 - Bash Fundamentos]]"
   - "[[MOC 09 - Cheat Sheets]]"
   - "[[Cheat Sheet - Atalhos]]"
+  - "[[MOC 05 - Bash Avançado]]"
+  - "[[Cheat Sheet - grep, sed e awk]]"
 ---
 
 # Cheat Sheet - Bash

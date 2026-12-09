@@ -10,6 +10,8 @@ relacionados:
   - "[[Substituição de processos]]"
   - "[[Funções - Linux Shell Bash]]"
   - "[[MOC 05 - Bash Avançado]]"
+  - "[[Pipes - Linux Shell Bash]]"
+  - "[[Variáveis de ambiente]]"
 ---
 
 # Subshells e escopo

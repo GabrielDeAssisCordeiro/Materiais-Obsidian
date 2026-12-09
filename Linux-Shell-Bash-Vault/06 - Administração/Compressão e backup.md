@@ -11,6 +11,9 @@ relacionados:
   - "[[SSH scp e rsync]]"
   - "[[Cron e systemd timers]]"
   - "[[MOC 06 - Administração]]"
+  - "[[Discos e sistemas de arquivos]]"
+  - "[[Padrões de scripts robustos]]"
+  - "[[MOC 08 - Projetos]]"
 ---
 
 # Compressão e backup

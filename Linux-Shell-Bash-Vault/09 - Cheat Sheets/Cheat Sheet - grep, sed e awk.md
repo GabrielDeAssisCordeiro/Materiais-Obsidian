@@ -13,6 +13,8 @@ relacionados:
   - "[[sed - Linux Shell Bash]]"
   - "[[awk - Linux Shell Bash]]"
   - "[[MOC 09 - Cheat Sheets]]"
+  - "[[Expressões regulares BRE e ERE]]"
+  - "[[Receitas de texto]]"
 ---
 
 # Cheat Sheet - grep, sed e awk

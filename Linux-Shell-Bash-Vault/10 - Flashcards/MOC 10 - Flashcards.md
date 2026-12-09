@@ -12,6 +12,7 @@ relacionados:
   - "[[Trilha de aprendizado - Linux Shell Bash]]"
   - "[[MOC 07 - Exercícios]]"
   - "[[Template - Flashcard - Linux Shell Bash]]"
+  - "[[MOC 09 - Cheat Sheets]]"
 ---
 
 # MOC 10 - Flashcards

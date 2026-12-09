@@ -225,6 +225,20 @@ Tipos: `conceito` 76, `guia` 69, `moc` 20, `referencia` 12, `projeto` 12, `exerc
 - **18 - Exercícios** — 6 notas (exercicio 5 · moc 1)
 - **19 - Referências** — 10 notas (referencia 9 · moc 1)
 
+## Linux Shell Bash (100 notas)
+Tipos: `conceito` 55, `moc` 11, `ferramenta` 9, `exercicio` 6, `revisao` 6, `projeto` 5
+- **00 - Início** — 3 notas (moc 1 · trilha 1 · indice 1)
+- **01 - Fundamentos de Linux** — 12 notas (conceito 11 · moc 1)
+- **02 - Terminal e Shell** — 13 notas (conceito 12 · moc 1)
+- **03 - Processamento de Texto** — 11 notas (ferramenta 8 · conceito 1 · moc 1)
+- **04 - Bash Fundamentos** — 13 notas (conceito 12 · moc 1)
+- **05 - Bash Avançado** — 14 notas (conceito 11 · guia 1 · moc 1)
+- **06 - Administração** — 9 notas (conceito 8 · moc 1)
+- **07 - Exercícios** — 7 notas (exercicio 6 · moc 1)
+- **08 - Projetos** — 6 notas (projeto 5 · moc 1)
+- **09 - Cheat Sheets** — 5 notas (cheatsheet 4 · moc 1)
+- **10 - Flashcards** — 7 notas (revisao 6 · moc 1)
+
 ## Arquitetura de Computadores (198 notas)
 Tipos: `conceito` 141, `moc` 20, `exercicio` 13, `projeto` 11, `referencia` 6, `cheatsheet` 3
 - **00 - Início** — 3 notas (moc 1 · trilha 1 · indice 1)

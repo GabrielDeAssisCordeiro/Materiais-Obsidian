@@ -11,6 +11,8 @@ relacionados:
   - "[[Depuração de scripts]]"
   - "[[Guia de estilo]]"
   - "[[MOC 05 - Bash Avançado]]"
+  - "[[Portabilidade de scripts]]"
+  - "[[Segurança em scripts]]"
 ---
 
 # shellcheck

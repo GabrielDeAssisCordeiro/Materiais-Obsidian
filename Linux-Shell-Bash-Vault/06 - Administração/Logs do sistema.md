@@ -11,6 +11,11 @@ relacionados:
   - "[[systemd e journalctl]]"
   - "[[grep - Linux Shell Bash]]"
   - "[[MOC 06 - Administração]]"
+  - "[[awk - Linux Shell Bash]]"
+  - "[[Cron e systemd timers]]"
+  - "[[Discos e sistemas de arquivos]]"
+  - "[[journalctl]]"
+  - "[[dmesg]]"
 ---
 
 # Logs do sistema

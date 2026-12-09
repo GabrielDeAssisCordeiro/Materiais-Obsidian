@@ -10,6 +10,7 @@ relacionados:
   - "[[PATH e execução de comandos]]"
   - "[[Tipos de shell]]"
   - "[[MOC 02 - Terminal e Shell]]"
+  - "[[Aliases - Linux Shell Bash]]"
 ---
 
 # Obtendo ajuda: man, help, info, type e which

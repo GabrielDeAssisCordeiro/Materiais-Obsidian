@@ -8,6 +8,7 @@ tipo: "trilha"
 nivel: "iniciante"
 relacionados:
   - "[[Home - Linux Shell Bash]]"
+  - "[[Índice - Linux Shell Bash]]"
   - "[[Glossário]]"
 ---
 
@@ -83,5 +84,5 @@ Fundamentos → Terminal/Shell → Texto → Bash básico → Bash avançado →
 
 ## Veja também
 - [[Home - Linux Shell Bash]]
-- Como usar este vault
+- [[Índice - Linux Shell Bash]]
 - [[Glossário]]

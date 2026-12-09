@@ -19,7 +19,7 @@ tags:
 > [!abstract] Glossário unificado
 > Um único glossário para todos os vaults, com os termos agrupados por assunto e, dentro de cada assunto, por tópico e em ordem alfabética. Cada definição aponta para a nota que explica o conceito. Termos que existem em mais de um assunto (por exemplo, *Menor privilégio*, *Mock*, *Syscall*) aparecem em cada um, com a definição do contexto.
 
-**Assuntos:** [[#Assembly (x86-64 e ARM)|Assembly]] · [[#Python|Python]] · [[#Rust|Rust]] · [[#C++|C++]] · [[#Sistemas Operacionais|Sistemas Operacionais]] · [[#Obsidian|Obsidian]] · [[#OpenClaw|OpenClaw]] · [[#Docker|Docker]] · [[#Sandboxes e isolamento|Sandboxes e isolamento]] · [[#Jailbreaking|Jailbreaking]] · [[#Cibersegurança|Cibersegurança]] · [[#Git e GitHub|Git e GitHub]]
+**Assuntos:** [[#Assembly (x86-64 e ARM)|Assembly]] · [[#Python|Python]] · [[#Rust|Rust]] · [[#C++|C++]] · [[#Sistemas Operacionais|Sistemas Operacionais]] · [[#Obsidian|Obsidian]] · [[#OpenClaw|OpenClaw]] · [[#Docker|Docker]] · [[#Sandboxes e isolamento|Sandboxes e isolamento]] · [[#Jailbreaking|Jailbreaking]] · [[#Cibersegurança|Cibersegurança]] · [[#Git e GitHub|Git e GitHub]] · [[#Linux Shell Bash|Linux Shell Bash]] · [[#Arquitetura de Computadores|Arquitetura de Computadores]]
 
 ## Assembly (x86-64 e ARM)
 
@@ -1235,4 +1235,204 @@ Voltar ao índice: [[Índice - Git e GitHub]].
 | **Worktree** | Segundo (ou terceiro) diretório de trabalho ligado ao mesmo repositório (`git worktree`). Veja [[git worktree]] |
 
 **Veja também:** [[Cheat Sheet - Comandos essenciais]] · [[Referência de comandos Git - A-Z]] · [[Guia de diagnóstico]]
+
+## Linux Shell Bash
+
+Voltar ao índice: [[Índice - Linux Shell Bash]].
+
+### Linux, Unix e sistema de arquivos
+
+| Termo | Definição |
+|---|---|
+| **Distribuição (distro)** | Kernel Linux mais um conjunto de software, ferramentas de pacotes e configurações. Veja [[MOC 01 - Fundamentos de Linux]] |
+| **FHS** | *Filesystem Hierarchy Standard*, padrão que define a organização dos diretórios (`/etc`, `/var`, `/usr`…). Veja [[Hierarquia de diretórios FHS]] |
+| **GNU** | Projeto que fornece grande parte das ferramentas de userland usadas em sistemas Linux. |
+| **Home (diretório pessoal)** | Diretório pessoal do usuário (`~`). |
+| **Inode** | Estrutura do sistema de arquivos que guarda metadados de um arquivo (dono, permissões, blocos); o nome fica no diretório. |
+| **Kernel** | Núcleo do sistema operacional: gerencia CPU, memória, dispositivos e processos. Veja [[Kernel vs distribuição]] |
+| **Link simbólico** | Arquivo especial que aponta para outro caminho (`ln -s`). |
+| **Montagem (mount)** | Ato de anexar um sistema de arquivos a um ponto da árvore de diretórios. Veja [[Discos e sistemas de arquivos]] |
+| **POSIX** | Conjunto de padrões que define interfaces e comportamento de sistemas Unix-like, inclusive o shell `sh`. Veja [[Portabilidade de scripts]] |
+| **Root** | Superusuário (UID 0) com privilégios totais. Veja [[Usuários e grupos]] |
+| **sudo** | Executa um comando com privilégios de outro usuário, geralmente root. Veja [[sudo e privilégios]] |
+| **umask** | Máscara que define as permissões padrão removidas de arquivos novos. Veja [[Permissões de arquivos - Linux Shell Bash]] |
+| **Unix-like** | Sistema que segue a filosofia e as interfaces do Unix (Linux, BSD, macOS). Veja [[História e filosofia Unix]] |
+
+### Terminal, shell e ambiente
+
+| Termo | Definição |
+|---|---|
+| **Alias** | Apelido para um comando ou sequência de comandos (`alias ll='ls -l'`). Veja [[MOC 02 - Terminal e Shell]] |
+| **Bash** | *Bourne Again SHell*, o shell do projeto GNU; superconjunto do POSIX `sh` com recursos extras (`[[ ]]`, arrays, etc.). Veja [[Tipos de shell]] |
+| **Comando interno (builtin)** | Comando implementado dentro do próprio shell, como `cd` e `read`. |
+| **Dash** | Shell leve e rápido, compatível com POSIX; costuma ser o `/bin/sh` no Debian e no Ubuntu. Veja [[Tipos de shell]] |
+| **Login shell** | Shell iniciado em um login; lê `/etc/profile` e `~/.profile` (ou equivalentes). Veja [[Arquivos de inicialização]] |
+| **PATH** | Variável com a lista de diretórios onde o shell procura executáveis. Veja [[PATH e execução de comandos]] |
+| **Shell** | Interpretador de comandos que faz a interface entre o usuário e o sistema. Veja [[Terminal vs shell vs console]] |
+| **Terminal** | Emulador ou dispositivo que exibe a interface de texto; não é o mesmo que shell. Veja [[Terminal vs shell vs console]] |
+| **Variável de ambiente** | Variável exportada que é herdada por processos filhos (`export VAR=valor`). Veja [[Variáveis de ambiente]] |
+| **Zsh** | Shell moderno, quase compatível com o Bash, com globbing e *completion* avançados; padrão no macOS. Veja [[Tipos de shell]] |
+
+### Processos, sinais e jobs
+
+| Termo | Definição |
+|---|---|
+| **Código de saída (exit status)** | Número de 0 a 255 retornado por um processo; `0` indica sucesso. Fica em `$?`. Veja [[Códigos de saída]] |
+| **Daemon** | Processo que roda em segundo plano, normalmente como serviço do sistema. |
+| **Job** | Processo ou pipeline controlado pelo shell (`jobs`, `fg`, `bg`). Veja [[Controle de jobs]] |
+| **Processo** | Instância de um programa em execução, identificada por um PID. Veja [[Processos e ps]] |
+| **Sinal (signal)** | Notificação assíncrona enviada a um processo (`SIGTERM`, `SIGKILL`, `SIGINT`). Veja [[MOC 01 - Fundamentos de Linux]] |
+| **Subshell** | Cópia do shell criada para executar `( ... )`, substituições de comando e pipelines. Veja [[Subshells e escopo]] |
+| **Trap** | Mecanismo do Bash para executar um comando ao receber um sinal ou ao sair. Veja [[trap e limpeza]] |
+
+### Expansões, quoting e redirecionamento
+
+| Termo | Definição |
+|---|---|
+| **ANSI-C quoting** | Forma `$'...'` do Bash que interpreta sequências como `\n` e `\t`. |
+| **Brace expansion** | Expansão de chaves, como `{a,b,c}` ou `{1..5}`, feita pelo shell antes de executar o comando. Veja [[Aritmética, substituição de comandos e chaves]] |
+| **BRE / ERE** | *Basic* e *Extended Regular Expressions*, os dois dialetos de regex do POSIX. Veja [[MOC 03 - Processamento de Texto]] |
+| **Descritor de arquivo (file descriptor)** | Número que identifica um fluxo aberto: `0` stdin, `1` stdout, `2` stderr. Veja [[Redirecionamento]] |
+| **Expansão** | Substituição feita pelo shell antes da execução (parâmetros, comandos, aritmética, chaves, til, nomes de arquivo). Veja [[Expansão de parâmetros]] |
+| **Globbing** | Expansão de padrões de nome de arquivo com `*`, `?` e `[...]`. Veja [[Globbing]] |
+| **Here-doc / here-string** | Formas de enviar texto literal à entrada padrão de um comando (`<<EOF` e `<<<`). Veja [[MOC 05 - Bash Avançado]] |
+| **Pipe** | Operador `\|` que liga a saída padrão de um comando à entrada padrão do próximo. Veja [[Pipes - Linux Shell Bash]] |
+| **Redirecionamento** | Desvio de stdin, stdout ou stderr para arquivos ou outros fluxos (`>`, `>>`, `<`, `2>`). Veja [[Redirecionamento]] |
+
+### Bash: scripts e controle de fluxo
+
+| Termo | Definição |
+|---|---|
+| **Argumento** | Valor passado a um comando ou script (`$1`, `$2`, …). Veja [[MOC 04 - Bash Fundamentos]] |
+| **Array** | Variável que guarda vários valores; no Bash pode ser indexado ou associativo. Veja [[Arrays - Linux Shell Bash]] |
+| **Idempotência** | Propriedade de uma operação que produz o mesmo resultado se for executada uma ou várias vezes. Veja [[Projeto 05 - Instalador idempotente]] |
+| **Shebang** | Primeira linha `#!/caminho/do/interpretador` que indica qual programa executa o script. Veja [[Shebang e execução de scripts]] |
+
+### Administração do sistema
+
+| Termo | Definição |
+|---|---|
+| **Cron** | Serviço que executa tarefas agendadas. Veja [[MOC 06 - Administração]] |
+| **journald / journalctl** | Serviço de logs do `systemd` e a ferramenta para consultá-lo. Veja [[systemd e journalctl]] |
+| **Pacote** | Unidade de distribuição de software gerenciada por `apt`, `dnf`, `pacman` etc. Veja [[MOC 06 - Administração]] |
+| **systemd** | Gerenciador de sistema e serviços adotado pela maioria das distribuições. Veja [[systemd e journalctl]] |
+
+## Arquitetura de Computadores
+
+Voltar ao índice: [[Índice - Arquitetura de Computadores]].
+
+### Introdução e representação de dados
+
+| Termo | Definição |
+|---|---|
+| **Bit** | Unidade básica de informação; assume 0 ou 1. Veja [[Unidades de informação]] |
+| **Byte** | Conjunto de 8 bits. Veja [[Unidades de informação]] |
+| **Complemento de dois** | Representação de inteiros com sinal mais usada. Veja [[Complemento de dois]] |
+| **Endianness** | Ordem dos bytes de uma palavra na memória (little ou big endian). Veja [[Endianness]] |
+| **IEEE 754** | Padrão de representação de ponto flutuante. Veja [[Ponto flutuante IEEE 754]] |
+| **Mantissa (significando)** | Parte fracionária de um número em ponto flutuante. Veja [[Ponto flutuante IEEE 754]] |
+| **von Neumann** | Modelo de programa armazenado com memória única. Veja [[Arquitetura de von Neumann]] |
+| **Word (palavra)** | Unidade natural de dados da arquitetura (ex.: 32 ou 64 bits). Veja [[Unidades de informação]] |
+
+### Lógica digital
+
+| Termo | Definição |
+|---|---|
+| **ALU / ULA** | Unidade Lógica e Aritmética: circuito que realiza operações aritméticas e lógicas. Veja [[Unidade Lógica e Aritmética - ULA]] |
+| **Flip-flop** | Elemento de memória de 1 bit controlado por clock. Veja [[Latches e flip-flops]] |
+
+### ISA, linguagem de máquina e assembly
+
+| Termo | Definição |
+|---|---|
+| **ARM** | Família de ISAs RISC licenciada, dominante em dispositivos móveis. Veja [[Arquitetura ARM]] |
+| **Assembly** | Linguagem simbólica que representa instruções de máquina. Veja [[Do assembly ao binário]] |
+| **CISC** | Conjunto de instruções complexo, com instruções de tamanho variável (ex.: x86). Veja [[CISC vs RISC]] |
+| **ISA** | Arquitetura do conjunto de instruções: interface hardware/software. Veja [[O que é uma ISA]] |
+| **Opcode** | Campo da instrução que identifica a operação. Veja [[Formatos de instrução RISC-V]] |
+| **Pilha (stack)** | Região de memória LIFO para chamadas de função e variáveis locais. Veja [[Pilha e quadro de pilha]] |
+| **Registrador** | Memória de poucos bytes dentro da CPU. Veja [[Registradores RISC-V e convenção ABI]] |
+| **RISC** | Conjunto de instruções reduzido, de formato regular. Veja [[CISC vs RISC]] |
+| **RISC-V** | ISA RISC aberta, nascida em Berkeley. Veja [[Arquitetura RISC-V]] |
+
+### Processador e desempenho
+
+| Termo | Definição |
+|---|---|
+| **Amdahl (lei de)** | Limite do speedup ao otimizar só uma fração do programa. Veja [[Lei de Amdahl]] |
+| **Benchmark** | Programa padronizado usado para medir e comparar desempenho. Veja [[Benchmarks]] |
+| **Caminho de dados** | Conjunto de unidades funcionais e conexões por onde fluem os dados na CPU. Veja [[Caminho de dados monociclo]] |
+| **Clock** | Sinal periódico que sincroniza o hardware; sua frequência é medida em Hz. Veja [[Clock, potência e energia]] |
+| **CPI** | Ciclos por instrução (média). Veja [[CPI e IPC]] |
+| **CPU** | Unidade central de processamento. Veja [[Visão geral da CPU]] |
+| **FLOPS** | Operações de ponto flutuante por segundo. Veja [[MIPS e FLOPS]] |
+| **IPC** | Instruções por ciclo ($=1/CPI$). Veja [[CPI e IPC]] |
+| **Microarquitetura** | Implementação interna de uma ISA. Veja [[Arquitetura vs Organização de Computadores]] |
+| **Microprogramação** | Unidade de controle implementada por microinstruções. Veja [[Microprogramação]] |
+| **PC** | Contador de programa: endereço da próxima instrução. Veja [[Ciclo busca-decodificação-execução]] |
+| **Speedup** | Razão entre tempo antes e depois de uma melhoria. Veja [[Lei de Amdahl]] |
+| **TDP** | Potência térmica de projeto. Veja [[Clock, potência e energia]] |
+| **Throughput** | Trabalho concluído por unidade de tempo. Veja [[Métricas de desempenho]] |
+| **Unidade de controle** | Gera os sinais que comandam o caminho de dados. Veja [[Unidade de controle e sinais de controle]] |
+
+### Pipeline e paralelismo no nível de instrução
+
+| Termo | Definição |
+|---|---|
+| **Forwarding** | Encaminhamento de resultados entre estágios para evitar bolhas. Veja [[Forwarding]] |
+| **Hazard** | Situação que impede a próxima instrução de executar no ciclo previsto no pipeline. Veja [[Hazards de dados]], [[Hazards de controle]] e [[Hazards estruturais]] |
+| **ILP** | Paralelismo no nível de instrução. Veja [[ILP e dependências]] |
+| **Out-of-order** | Execução fora de ordem do programa, preservando a semântica. Veja [[Execução fora de ordem]] |
+| **Pipeline** | Execução sobreposta de instruções em estágios. Veja [[Conceito de pipeline]] |
+| **Predição de desvios** | Técnica que adivinha o resultado de um desvio. Veja [[Predição de desvios]] |
+| **SMT** | Multithreading simultâneo: várias threads por núcleo. Veja [[Multithreading e SMT]] |
+| **Superescalar** | Processador que emite várias instruções por ciclo. Veja [[Processadores superescalares]] |
+| **VLIW** | Palavra de instrução muito longa; o compilador agenda o paralelismo. Veja [[VLIW e EPIC]] |
+
+### Hierarquia de memória e cache
+
+| Termo | Definição |
+|---|---|
+| **AMAT** | Tempo médio de acesso à memória: $T_{acerto} + \text{taxa de faltas}\times \text{penalidade}$. Veja [[AMAT e caches multinível]] |
+| **Cache** | Memória pequena e rápida que guarda cópias de dados frequentes. Veja [[Conceitos básicos de cache]] |
+| **DRAM** | Memória dinâmica; usa capacitores e precisa de refresh. Veja [[SRAM e DRAM]] |
+| **Hit / Miss** | Acerto ou falta no acesso a uma cache. Veja [[Conceitos básicos de cache]] |
+| **Largura de banda** | Quantidade de dados transferidos por unidade de tempo. Veja [[Evolução da DRAM e largura de banda]] |
+| **Latência** | Tempo entre a requisição e a resposta. Veja [[Hierarquia de memória]] |
+| **Localidade** | Tendência de acessar o mesmo dado (temporal) ou vizinhos (espacial). Veja [[Princípio da localidade]] |
+| **SRAM** | Memória estática, rápida; usada em caches. Veja [[SRAM e DRAM]] |
+| **Write-back / Write-through** | Políticas de escrita da cache. Veja [[Políticas de escrita]] |
+
+### Memória virtual
+
+| Termo | Definição |
+|---|---|
+| **Memória virtual** | Abstração que dá a cada processo um espaço de endereçamento próprio. Veja [[Conceito de memória virtual]] |
+| **MMU** | Unidade de gerenciamento de memória; traduz endereços virtuais. Veja [[Conceito de memória virtual]] |
+| **Página** | Bloco de tamanho fixo da memória virtual (ex.: 4 KiB). Veja [[Paginação - Arquitetura de Computadores]] |
+| **Tabela de páginas** | Estrutura que mapeia páginas virtuais a quadros físicos. Veja [[Tabelas de páginas]] |
+| **TLB** | Cache de traduções de endereço. Veja [[TLB]] |
+
+### Entrada, saída e armazenamento
+
+| Termo | Definição |
+|---|---|
+| **Barramento** | Conjunto de linhas que interliga componentes (endereços, dados, controle). Veja [[Barramentos]] |
+| **DMA** | Acesso direto à memória: transferência de dados sem passar pela CPU a cada palavra. Veja [[DMA]] |
+| **HDD** | Disco rígido magnético. Veja [[HDD]] |
+| **Interrupção** | Sinal que desvia a CPU para tratar um evento. Veja [[Interrupções de entrada e saída]] |
+| **PCIe** | Barramento serial de alta velocidade ponto a ponto. Veja [[PCIe]] |
+| **RAID** | Conjunto redundante de discos independentes. Veja [[RAID]] |
+| **SSD** | Armazenamento de estado sólido baseado em memória flash. Veja [[SSD]] |
+| **USB** | Barramento serial universal para periféricos. Veja [[USB]] |
+
+### Multiprocessadores e arquiteturas modernas
+
+| Termo | Definição |
+|---|---|
+| **GPU** | Processador massivamente paralelo, originalmente para gráficos. Veja [[GPUs]] |
+| **MIMD / SIMD** | Classes de Flynn: múltiplas instruções/dados e uma instrução/múltiplos dados. Veja [[Taxonomia de Flynn]] |
+| **Multicore** | Vários núcleos de processamento em um chip. Veja [[Multicore, SMP e NUMA]] |
+| **NPU** | Unidade de processamento neural. Veja [[TPU e NPUs]] |
+| **SoC** | Sistema em um chip. Veja [[Sistemas em um chip - SoC]] |
 

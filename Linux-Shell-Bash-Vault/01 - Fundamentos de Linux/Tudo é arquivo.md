@@ -11,6 +11,8 @@ relacionados:
   - "[[Hierarquia de diretórios FHS]]"
   - "[[Permissões de arquivos - Linux Shell Bash]]"
   - "[[MOC 01 - Fundamentos de Linux]]"
+  - "[[Processos e ps]]"
+  - "[[MOC 02 - Terminal e Shell]]"
 ---
 
 # Tudo é arquivo

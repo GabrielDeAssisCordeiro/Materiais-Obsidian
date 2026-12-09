@@ -12,6 +12,8 @@ relacionados:
   - "[[MOC 04 - Bash Fundamentos]]"
   - "[[MOC 07 - Exercícios]]"
   - "[[Exercícios - Bash Avançado - Linux Shell Bash]]"
+  - "[[Exercícios - Processamento de Texto - Linux Shell Bash]]"
+  - "[[Flashcards - Bash Fundamentos]]"
 ---
 
 # Exercícios - Bash Fundamentos - Linux Shell Bash

@@ -11,6 +11,9 @@ relacionados:
   - "[[Redirecionamento]]"
   - "[[Navegação e manipulação de arquivos]]"
   - "[[MOC 02 - Terminal e Shell]]"
+  - "[[Controle de jobs]]"
+  - "[[MOC 03 - Processamento de Texto]]"
+  - "[[Pipes]]"
 ---
 
 # Pipes - Linux Shell Bash

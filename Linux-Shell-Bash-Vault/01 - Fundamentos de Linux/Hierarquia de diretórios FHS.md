@@ -11,6 +11,7 @@ relacionados:
   - "[[Tudo é arquivo]]"
   - "[[Distribuições Linux]]"
   - "[[MOC 01 - Fundamentos de Linux]]"
+  - "[[Permissões de arquivos - Linux Shell Bash]]"
 ---
 
 # Hierarquia de diretórios FHS

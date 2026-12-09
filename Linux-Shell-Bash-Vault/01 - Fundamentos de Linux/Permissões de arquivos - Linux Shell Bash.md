@@ -12,6 +12,8 @@ relacionados:
   - "[[sudo e privilégios]]"
   - "[[Tudo é arquivo]]"
   - "[[MOC 01 - Fundamentos de Linux]]"
+  - "[[Permissões de Arquivos]]"
+  - "[[chmod e chown]]"
 ---
 
 # Permissões de arquivos - Linux Shell Bash

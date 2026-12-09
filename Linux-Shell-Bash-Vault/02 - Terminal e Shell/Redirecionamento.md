@@ -10,6 +10,7 @@ relacionados:
   - "[[Pipes - Linux Shell Bash]]"
   - "[[Globbing]]"
   - "[[MOC 02 - Terminal e Shell]]"
+  - "[[Variáveis de ambiente]]"
 ---
 
 # Redirecionamento

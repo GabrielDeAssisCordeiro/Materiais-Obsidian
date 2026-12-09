@@ -11,6 +11,7 @@ relacionados:
   - "[[Processos e ps]]"
   - "[[Sinais e kill]]"
   - "[[MOC 01 - Fundamentos de Linux]]"
+  - "[[MOC 02 - Terminal e Shell]]"
 ---
 
 # Controle de jobs

@@ -12,6 +12,7 @@ relacionados:
   - "[[Histórico e atalhos]]"
   - "[[MOC 09 - Cheat Sheets]]"
   - "[[Cheat Sheet - Bash]]"
+  - "[[Controle de jobs]]"
 ---
 
 # Cheat Sheet - Atalhos

@@ -12,6 +12,7 @@ relacionados:
   - "[[MOC 02 - Terminal e Shell]]"
   - "[[MOC 10 - Flashcards]]"
   - "[[Exercícios - Terminal e Shell - Linux Shell Bash]]"
+  - "[[Cheat Sheet - Atalhos]]"
 ---
 
 # Flashcards - Terminal e Shell

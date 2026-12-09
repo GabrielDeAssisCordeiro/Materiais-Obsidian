@@ -12,6 +12,7 @@ relacionados:
   - "[[MOC 03 - Processamento de Texto]]"
   - "[[MOC 10 - Flashcards]]"
   - "[[Exercícios - Processamento de Texto - Linux Shell Bash]]"
+  - "[[Cheat Sheet - grep, sed e awk]]"
 ---
 
 # Flashcards - Processamento de Texto

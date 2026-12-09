@@ -10,6 +10,8 @@ relacionados:
   - "[[Parâmetros posicionais e shift]]"
   - "[[Padrões de scripts robustos]]"
   - "[[MOC 05 - Bash Avançado]]"
+  - "[[if e case]]"
+  - "[[Guia de estilo]]"
 ---
 
 # getopts

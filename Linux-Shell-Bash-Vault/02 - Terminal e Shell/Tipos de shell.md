@@ -11,6 +11,8 @@ relacionados:
   - "[[Terminal vs shell vs console]]"
   - "[[Arquivos de inicialização]]"
   - "[[MOC 02 - Terminal e Shell]]"
+  - "[[Distribuições Linux]]"
+  - "[[MOC 04 - Bash Fundamentos]]"
 ---
 
 # Tipos de shell

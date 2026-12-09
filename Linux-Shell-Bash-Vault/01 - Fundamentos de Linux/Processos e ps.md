@@ -11,6 +11,9 @@ relacionados:
   - "[[Sinais e kill]]"
   - "[[Controle de jobs]]"
   - "[[MOC 01 - Fundamentos de Linux]]"
+  - "[[Usuários e grupos]]"
+  - "[[Processos]]"
+  - "[[ps]]"
 ---
 
 # Processos e ps

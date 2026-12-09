@@ -1,0 +1,100 @@
+# Proposta de renomeação (Fase 4, .pos.yml, campo renomear). Nome atual (sem acento) -> nome final. Gerada na Fase 3 para aprovação (decisões A e B).
+# Os laboratórios aparecem com o nome de origem; o script já aplica "Laboratório NN - " e a Fase 4 ajusta a chave do .pos.yml conforme o dry-run.
+renomear:
+  "Home": "Home - Redes de Computadores"
+  "Roteiro de estudos": "Trilha de aprendizado - Redes de Computadores"
+  "Comutacao de circuitos e de pacotes": "Comutação de circuitos e de pacotes"
+  "Encapsulamento - visao geral": "Encapsulamento - visão geral"
+  "Historia e evolucao da Internet": "História e evolução da Internet"
+  "Meios de transmissao": "Meios de transmissão"
+  "O que e uma rede": "O que é uma rede"
+  "Padronizacao - IETF IEEE ITU e RFCs": "Padronização - IETF IEEE ITU e RFCs"
+  "_MOC - Fundamentos": "MOC 01 - Fundamentos - Redes de Computadores"
+  "Comparacao OSI vs TCP-IP": "Comparação OSI vs TCP-IP"
+  "Requisicao web atravessando as camadas": "Requisição web atravessando as camadas"
+  "_MOC - Modelos de Referencia": "MOC 02 - Modelos de Referência"
+  "Agregacao de links LACP": "Agregação de links LACP"
+  "Deteccao e correcao de erros": "Detecção e correção de erros"
+  "Enderecamento MAC": "Endereçamento MAC"
+  "Padroes Ethernet": "Padrões Ethernet"
+  "Sinais e codificacao": "Sinais e codificação"
+  "_MOC - Camada Fisica e Enlace": "MOC 03 - Camada Física e Enlace"
+  "Exercicios resolvidos de subnetting": "Exercícios resolvidos de subnetting"
+  "Fragmentacao e MTU": "Fragmentação e MTU"
+  "IPv4 cabecalho": "IPv4 cabeçalho"
+  "IPv4 classes CIDR e mascaras": "IPv4 classes CIDR e máscaras"
+  "IPv6 formato e tipos de endereco": "IPv6 formato e tipos de endereço"
+  "NAT e PAT e enderecos privados": "NAT e PAT e endereços privados"
+  "SLAAC e transicao para IPv6": "SLAAC e transição para IPv6"
+  "_MOC - Camada de Rede e Enderecamento": "MOC 04 - Camada de Rede e Endereçamento"
+  "BGP e sistemas autonomos": "BGP e sistemas autônomos"
+  "Distancia administrativa e metricas": "Distância administrativa e métricas"
+  "Redistribuicao de rotas": "Redistribuição de rotas"
+  "Rotas estaticas e rota padrao": "Rotas estáticas e rota padrão"
+  "Roteamento dinamico - vetor de distancia e estado de enlace": "Roteamento dinâmico - vetor de distância e estado de enlace"
+  "_MOC - Roteamento e Comutacao": "MOC 05 - Roteamento e Comutação"
+  "TCP cabecalho": "TCP cabeçalho"
+  "TCP handshake e encerramento de conexao": "TCP handshake e encerramento de conexão"
+  "TCP sequencia ACK e janela deslizante": "TCP sequência ACK e janela deslizante"
+  "_MOC - Camada de Transporte": "MOC 06 - Camada de Transporte"
+  "DHCP como servico de aplicacao": "DHCP como serviço de aplicação"
+  "DNS resolucao e cache": "DNS resolução e cache"
+  "_MOC - Camada de Aplicacao e Servicos": "MOC 07 - Camada de Aplicação e Serviços"
+  "Padroes IEEE 802.11": "Padrões IEEE 802.11"
+  "Seguranca Wi-Fi": "Segurança Wi-Fi"
+  "_MOC - Redes Sem Fio e Moveis": "MOC 08 - Redes Sem Fio e Móveis"
+  "Principios de seguranca CIA e ameacas": "Princípios de segurança CIA e ameaças"
+  "Segmentacao e Zero Trust": "Segmentação e Zero Trust"
+  "Seguranca de camada 2": "Segurança de camada 2"
+  "_MOC - Seguranca de Redes": "MOC 09 - Segurança de Redes"
+  "Comandos de interface e resolucao": "Comandos de interface e resolução"
+  "Documentacao de rede": "Documentação de rede"
+  "Gestao de mudancas": "Gestão de mudanças"
+  "_MOC - Gerenciamento e Troubleshooting": "MOC 10 - Gerenciamento e Troubleshooting"
+  "Automacao de redes": "Automação de redes"
+  "IPv6 em producao": "IPv6 em produção"
+  "Virtualizacao de redes": "Virtualização de redes"
+  "_MOC - Redes Modernas": "MOC 11 - Redes Modernas"
+  "Lab 01 - VLANs e trunk": "Laboratório 01 - VLANs e trunk"
+  "Lab 02 - Subnetting e plano de enderecamento": "Laboratório 02 - Subnetting e plano de endereçamento"
+  "Lab 03 - Roteamento estatico e OSPF": "Laboratório 03 - Roteamento estático e OSPF"
+  "Lab 04 - DHCP e NAT": "Laboratório 04 - DHCP e NAT"
+  "Lab 05 - DNS local com dnsmasq e BIND": "Laboratório 05 - DNS local com dnsmasq e BIND"
+  "Lab 06 - Captura do handshake TCP no Wireshark": "Laboratório 06 - Captura do handshake TCP no Wireshark"
+  "Lab 07 - Firewall e ACLs": "Laboratório 07 - Firewall e ACLs"
+  "Lab 08 - VPN site-to-site com WireGuard": "Laboratório 08 - VPN site-to-site com WireGuard"
+  "_MOC - Laboratorios Praticos": "MOC 12 - Laboratórios Práticos"
+  "Flashcards - Rede e Enderecamento": "Flashcards - Rede e Endereçamento"
+  "Flashcards - Transporte e Aplicacao": "Flashcards - Transporte e Aplicação"
+  "Flashcards - Wireless e Seguranca": "Flashcards - Wireless e Segurança"
+  "Questoes - Aplicacao e Wireless": "Questões - Aplicação e Wireless"
+  "Questoes - Enlace e Switching": "Questões - Enlace e Switching"
+  "Questoes - Fundamentos e Modelos": "Questões - Fundamentos e Modelos"
+  "Questoes - Redes Modernas": "Questões - Redes Modernas"
+  "Questoes - Roteamento e Transporte": "Questões - Roteamento e Transporte"
+  "Questoes - Seguranca e Gerenciamento": "Questões - Segurança e Gerenciamento"
+  "Questoes - Subnetting e Enderecamento": "Questões - Subnetting e Endereçamento"
+  "_MOC - Revisao": "MOC 13 - Revisão"
+
+templates_renomear:
+  "Template - Conceito": "Template - Conceito - Redes de Computadores"
+  "Template - Laboratorio": "Template - Laboratório - Redes de Computadores"
+  "Template - Nota diaria de estudo": "Template - Nota diária de estudo"
+
+tipos:
+  "Comandos de interface e resolução": ferramenta
+  "Wireshark e tcpdump": ferramenta
+  "nmap em uso defensivo": ferramenta
+  "ping e traceroute": ferramenta
+  "Monitoramento com Zabbix Nagios e Grafana": ferramenta
+  "Exercícios resolvidos de subnetting": exercicio
+  "Questões - Aplicação e Wireless": exercicio
+  "Questões - Enlace e Switching": exercicio
+  "Questões - Fundamentos e Modelos": exercicio
+  "Questões - Redes Modernas": exercicio
+  "Questões - Roteamento e Transporte": exercicio
+  "Questões - Segurança e Gerenciamento": exercicio
+  "Questões - Subnetting e Endereçamento": exercicio
+  "Comparação OSI vs TCP-IP": comparacao
+  "TCP vs UDP": comparacao
+  "Trilha de aprendizado - Redes de Computadores": trilha

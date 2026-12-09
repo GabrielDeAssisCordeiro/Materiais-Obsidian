@@ -10,6 +10,7 @@ relacionados:
   - "[[Kernel vs distribuição]]"
   - "[[Tudo é arquivo]]"
   - "[[MOC 01 - Fundamentos de Linux]]"
+  - "[[Distribuições Linux]]"
 ---
 
 # História e filosofia Unix

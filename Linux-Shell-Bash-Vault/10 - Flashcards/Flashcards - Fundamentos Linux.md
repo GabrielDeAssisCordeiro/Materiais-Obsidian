@@ -12,6 +12,7 @@ relacionados:
   - "[[MOC 01 - Fundamentos de Linux]]"
   - "[[MOC 10 - Flashcards]]"
   - "[[Exercícios - Fundamentos Linux - Linux Shell Bash]]"
+  - "[[Cheat Sheet - Permissões]]"
 ---
 
 # Flashcards - Fundamentos Linux
@@ -20,7 +21,7 @@ relacionados:
 Revisar com repetição espaçada os conceitos de história, estrutura do sistema, usuários, permissões e processos.
 
 ## Conceito
-Cartões no formato `pergunta::resposta`, compatíveis com o plugin comunitário **Spaced Repetition** (veja Como usar este vault). Conteúdo de origem: [[MOC 01 - Fundamentos de Linux]].
+Cartões no formato `pergunta::resposta`, compatíveis com o plugin comunitário **Spaced Repetition**. Conteúdo de origem: [[MOC 01 - Fundamentos de Linux]].
 
 ## Sintaxe / Exemplos comentados
 

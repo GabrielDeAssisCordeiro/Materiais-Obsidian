@@ -11,6 +11,8 @@ relacionados:
   - "[[shellcheck]]"
   - "[[Padrões de scripts robustos]]"
   - "[[MOC 05 - Bash Avançado]]"
+  - "[[Funções - Linux Shell Bash]]"
+  - "[[Portabilidade de scripts]]"
 ---
 
 # Guia de estilo

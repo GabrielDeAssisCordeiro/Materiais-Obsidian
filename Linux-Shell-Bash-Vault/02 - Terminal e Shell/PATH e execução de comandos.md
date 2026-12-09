@@ -11,6 +11,8 @@ relacionados:
   - "[[Variáveis de ambiente]]"
   - "[[Obtendo ajuda man help info type e which]]"
   - "[[MOC 02 - Terminal e Shell]]"
+  - "[[Arquivos de inicialização]]"
+  - "[[Permissões de arquivos - Linux Shell Bash]]"
 ---
 
 # PATH e execução de comandos

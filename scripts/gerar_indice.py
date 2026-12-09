@@ -25,7 +25,7 @@ SKIP = {".obsidian", ".trash", ".git", ".github", "scripts", "_meta", "_entrada"
 MATERIAIS_ORDER = [
     "Assembly-Vault", "Python-Vault", "Rust-Vault", "Cpp-Vault", "Docker-Vault",
     "Obsidian-Vault", "Sandbox-Vault", "OpenClaw-Vault", "SO-Vault",
-    "Jailbreaking-Vault", "Ciberseguranca-Vault", "Git-GitHub-Vault",
+    "Jailbreaking-Vault", "Ciberseguranca-Vault", "Git-GitHub-Vault", "Linux-Shell-Bash-Vault",
     "Arquitetura-de-Computadores-Vault",
 ]
 

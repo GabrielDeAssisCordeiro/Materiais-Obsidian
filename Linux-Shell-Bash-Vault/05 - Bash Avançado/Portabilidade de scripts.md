@@ -11,6 +11,8 @@ relacionados:
   - "[[Tipos de shell]]"
   - "[[shellcheck]]"
   - "[[MOC 05 - Bash Avançado]]"
+  - "[[Guia de estilo]]"
+  - "[[Distribuições Linux]]"
 ---
 
 # Portabilidade de scripts

@@ -11,6 +11,8 @@ relacionados:
   - "[[PATH e execução de comandos]]"
   - "[[Arquivos de inicialização]]"
   - "[[MOC 02 - Terminal e Shell]]"
+  - "[[Aliases - Linux Shell Bash]]"
+  - "[[MOC 04 - Bash Fundamentos]]"
 ---
 
 # Variáveis de ambiente

@@ -12,6 +12,10 @@ relacionados:
   - "[[MOC 06 - Administração]]"
   - "[[MOC 07 - Exercícios]]"
   - "[[MOC 08 - Projetos]]"
+  - "[[Compressão e backup]]"
+  - "[[Logs do sistema]]"
+  - "[[Exercícios - Bash Avançado - Linux Shell Bash]]"
+  - "[[Flashcards - Administração]]"
 ---
 
 # Exercícios - Administração - Linux Shell Bash

@@ -1,7 +1,7 @@
 ---
 titulo: "MOC 07 - Exercícios"
 aliases:
-  - "MOC Exercícios - Linux Shell Bash"
+  - "MOC Exercícios"
 tags:
   - "linuxshellbash"
   - "exercicios"
@@ -12,6 +12,7 @@ relacionados:
   - "[[Trilha de aprendizado - Linux Shell Bash]]"
   - "[[MOC 08 - Projetos]]"
   - "[[MOC 10 - Flashcards]]"
+  - "[[MOC 09 - Cheat Sheets]]"
 ---
 
 # MOC 07 - Exercícios

@@ -10,6 +10,8 @@ relacionados:
   - "[[Kernel vs distribuição]]"
   - "[[Hierarquia de diretórios FHS]]"
   - "[[MOC 01 - Fundamentos de Linux]]"
+  - "[[MOC 06 - Administração]]"
+  - "[[Linux]]"
 ---
 
 # Distribuições Linux

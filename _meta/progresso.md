@@ -57,7 +57,8 @@ Histórico completo: `_meta/RELATORIO-MUDANCAS.md`. Este arquivo só guarda o es
 | ---------- | ---------------- | -------------------------------------------------- | ---------- | ---- |
 | Git-GitHub | Git-GitHub-Vault | Concluída (fases 1–7, 200 notas) | Nenhuma | 2026-12-06 |
 | Arquitetura-de-Computadores | Arquitetura-de-Computadores-Vault | Concluída (fases 1–7, 198 notas) | Nenhuma | 2026-12-08 |
-| Linux-Shell-Bash | Linux-Shell-Bash-Vault | Fase 2 concluída | Fase 3 | 2026-12-08 |
+| Linux-Shell-Bash | Linux-Shell-Bash-Vault | Concluída (fases 1–7, 100 notas) | `criado` ausente em 99 notas (origem sem datas) | 2026-12-09 |
+| Redes-de-Computadores | Redes-de-Computadores-Vault | Fase 3 concluída (Redes-de-Computadores.yml aprovado, decisões A–L) | Fase 4 | 2026-12-09 |
 
 ## Registro
 
@@ -104,3 +105,10 @@ Histórico completo: `_meta/RELATORIO-MUDANCAS.md`. Este arquivo só guarda o es
 | 2026-12-08 | Linux-Shell-Bash, Fase 4: pos_incorporacao.py generalizado (templates_pasta, templates_renomear, renomear_forca_titulo, rótulo) e Linux-Shell-Bash.pos.yml; Índice criado; 17 erros do validador corrigidos | 100 notas em Linux-Shell-Bash-Vault, 3 templates |
 | 2026-12-08 | Arquitetura-de-Computadores, Fase 6: seção do Glossário (70 termos em 9 tópicos) e arquivo de inserção, README, grafo (cor 0xEC4899), MOC - Templates, MOC - Anexos, gerar_indice.py e Índice do material ajustados | 1 nota do vault; 9 arquivos de integração |
 | 2026-12-08 | Incorporação de Arquitetura-de-Computadores concluída: 206 notas de origem, 5 descartadas, 4 templates movidos, MOC 19 - Referências - Arquitetura de Computadores criado, Glossário com 70 termos, validador sem erros; cobertura 100% nas 4 propriedades, 0 órfãs, 0 nomes quase-duplicados; relatorio_cobertura.py e gerar_indice.py incluem o material | 198 incorporadas |
+| 2026-12-08 | Linux-Shell-Bash, Fase 3: Linux-Shell-Bash.yml aprovado com D1–D3 (padrão) | Nenhuma nota alterada |
+| 2026-12-08 | Linux-Shell-Bash, Fase 4: pos_incorporacao.py generalizado e Linux-Shell-Bash.pos.yml; Índice criado; 17 erros do validador corrigidos | 100 notas, 3 templates |
+| 2026-12-08 | Linux-Shell-Bash, Fase 5 (11 pastas): relacionados completados com o "Veja também"; aliases dos MOCs 07 e 09 corrigidos; menção a nota descartada removida | 98 alteradas |
+| 2026-12-09 | Linux-Shell-Bash, Fase 6: README, grafo, MOC - Templates, Glossário (47 verbetes, 6 tópicos), índices; templates com {{title}} restaurado | 100 notas, 3 templates |
+| 2026-12-09 | Linux-Shell-Bash, Fase 7 fechada: validador sem erros do material; cobertura 100% (criado 1%) | 100 notas |
+| 2026-12-09 | Redes-de-Computadores, Fase 3: Redes-de-Computadores.yml e proposta de renomeação rascunhados (161 notas, 161 tags mapeadas, 56 pares de duplicados) | Nenhuma nota alterada |
+| 2026-12-09 | Redes-de-Computadores, Fase 3 fechada: Redes-de-Computadores.yml aprovado com decisões A–L | Nenhuma nota alterada |

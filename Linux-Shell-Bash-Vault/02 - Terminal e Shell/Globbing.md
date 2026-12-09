@@ -10,6 +10,7 @@ relacionados:
   - "[[Navegação e manipulação de arquivos]]"
   - "[[Redirecionamento]]"
   - "[[MOC 02 - Terminal e Shell]]"
+  - "[[MOC 03 - Processamento de Texto]]"
 ---
 
 # Globbing

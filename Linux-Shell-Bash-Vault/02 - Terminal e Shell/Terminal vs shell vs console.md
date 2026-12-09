@@ -10,6 +10,8 @@ relacionados:
   - "[[Tipos de shell]]"
   - "[[Navegação e manipulação de arquivos]]"
   - "[[MOC 02 - Terminal e Shell]]"
+  - "[[Variáveis de ambiente]]"
+  - "[[Controle de jobs]]"
 ---
 
 # Terminal vs shell vs console

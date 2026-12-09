@@ -11,6 +11,8 @@ relacionados:
   - "[[shellcheck]]"
   - "[[set -euo pipefail]]"
   - "[[MOC 05 - Bash Avançado]]"
+  - "[[trap e limpeza]]"
+  - "[[Padrões de scripts robustos]]"
 ---
 
 # Depuração de scripts

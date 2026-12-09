@@ -12,6 +12,8 @@ relacionados:
   - "[[MOC 02 - Terminal e Shell]]"
   - "[[MOC 07 - Exercícios]]"
   - "[[Exercícios - Processamento de Texto - Linux Shell Bash]]"
+  - "[[Exercícios - Fundamentos Linux - Linux Shell Bash]]"
+  - "[[Flashcards - Terminal e Shell]]"
 ---
 
 # Exercícios - Terminal e Shell - Linux Shell Bash

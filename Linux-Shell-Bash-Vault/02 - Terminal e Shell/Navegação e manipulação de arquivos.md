@@ -10,6 +10,8 @@ relacionados:
   - "[[Globbing]]"
   - "[[Hierarquia de diretórios FHS]]"
   - "[[MOC 02 - Terminal e Shell]]"
+  - "[[Redirecionamento]]"
+  - "[[Permissões de arquivos - Linux Shell Bash]]"
 ---
 
 # Navegação e manipulação de arquivos

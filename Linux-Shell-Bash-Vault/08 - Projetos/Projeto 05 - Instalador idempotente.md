@@ -11,6 +11,8 @@ relacionados:
   - "[[Padrões de scripts robustos]]"
   - "[[Gerenciadores de pacotes]]"
   - "[[MOC 08 - Projetos]]"
+  - "[[set -euo pipefail]]"
+  - "[[Permissões de arquivos - Linux Shell Bash]]"
 ---
 
 # Projeto 05 - Instalador idempotente

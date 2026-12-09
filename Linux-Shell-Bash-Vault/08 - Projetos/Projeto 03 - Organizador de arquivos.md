@@ -12,6 +12,9 @@ relacionados:
   - "[[Globbing]]"
   - "[[if e case]]"
   - "[[MOC 08 - Projetos]]"
+  - "[[Expansão de parâmetros]]"
+  - "[[Arrays - Linux Shell Bash]]"
+  - "[[Navegação e manipulação de arquivos]]"
 ---
 
 # Projeto 03 - Organizador de arquivos

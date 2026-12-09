@@ -18,11 +18,11 @@ Repositório: https://github.com/GabrielDeAssisCordeiro/Materiais-Obsidian (bran
 
 ```
 Materiais-Obsidian/
-├── <Nome>-Vault/          # 12 materiais (Assembly-Vault, Python-Vault, …)
+├── <Nome>-Vault/          # 13 materiais (Assembly-Vault, Python-Vault, …)
 │   └── 00 - Início/       # Home - X, Índice - X, Trilha de aprendizado - X (somente esses 3)
 ├── Templates/             # Template - X (todos os materiais)
 ├── Anexos/                # canvases, .base (todos os materiais)
-├── Glossário.md           # 12 seções ## por assunto, ~100 KB
+├── Glossário.md           # 13 seções ## por assunto, ~100 KB
 ├── MOC - Templates.md
 ├── README.md              # convenções, como adicionar material, tabela de materiais
 ├── scripts/               # validate_vault.py, gerar_indice.py, etc.

@@ -11,6 +11,9 @@ relacionados:
   - "[[Rede]]"
   - "[[Compressão e backup]]"
   - "[[MOC 06 - Administração]]"
+  - "[[Cron e systemd timers]]"
+  - "[[Segurança em scripts]]"
+  - "[[Permissões de arquivos - Linux Shell Bash]]"
 ---
 
 # SSH, scp e rsync

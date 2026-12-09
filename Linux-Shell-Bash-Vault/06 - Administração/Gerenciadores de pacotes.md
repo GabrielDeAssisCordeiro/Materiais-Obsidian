@@ -10,6 +10,8 @@ relacionados:
   - "[[Distribuições Linux]]"
   - "[[systemd e journalctl]]"
   - "[[MOC 06 - Administração]]"
+  - "[[sudo e privilégios]]"
+  - "[[Padrões de scripts robustos]]"
 ---
 
 # Gerenciadores de pacotes

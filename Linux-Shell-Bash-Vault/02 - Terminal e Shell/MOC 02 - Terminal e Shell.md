@@ -12,6 +12,7 @@ relacionados:
   - "[[Trilha de aprendizado - Linux Shell Bash]]"
   - "[[MOC 01 - Fundamentos de Linux]]"
   - "[[MOC 03 - Processamento de Texto]]"
+  - "[[MOC 04 - Bash Fundamentos]]"
 ---
 
 # MOC 02 - Terminal e Shell

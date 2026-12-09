@@ -23,7 +23,8 @@ SKIP = {".obsidian", ".trash", ".git", ".github", "scripts", "_meta", "_entrada"
         "Templates", "Anexos"}
 MATERIAIS = ["Assembly-Vault", "Python-Vault", "Rust-Vault", "Cpp-Vault",
              "Docker-Vault", "Obsidian-Vault", "Sandbox-Vault", "OpenClaw-Vault",
-             "SO-Vault", "Jailbreaking-Vault", "Ciberseguranca-Vault", "Git-GitHub-Vault"]
+             "SO-Vault", "Jailbreaking-Vault", "Ciberseguranca-Vault", "Git-GitHub-Vault",
+             "Arquitetura-de-Computadores-Vault"]
 
 
 def norm(s):

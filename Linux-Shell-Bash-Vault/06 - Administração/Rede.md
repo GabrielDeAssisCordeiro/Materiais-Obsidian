@@ -11,6 +11,10 @@ relacionados:
   - "[[SSH scp e rsync]]"
   - "[[Logs do sistema]]"
   - "[[MOC 06 - Administração]]"
+  - "[[Gerenciadores de pacotes]]"
+  - "[[Segurança em scripts]]"
+  - "[[ip]]"
+  - "[[ss]]"
 ---
 
 # Rede

@@ -93,6 +93,12 @@ Mapa de conteúdo dos **templates** de todos os vaults. Os arquivos ficam na pas
 - [[Template - Projeto - Arquitetura de Computadores]] — projeto prático
 - [[Template - Resumo]] — resumo de uma pasta, capítulo ou prova
 
+## Linux Shell Bash
+
+- [[Template - Nota - Linux Shell Bash]] — nota de conteúdo (Objetivo, Conceito, Sintaxe, Armadilhas, Exercícios)
+- [[Template - Exercício - Linux Shell Bash]] — exercícios com gabarito recolhível
+- [[Template - Flashcard - Linux Shell Bash]] — cartões `pergunta::resposta` para repetição espaçada
+
 ## Veja também
 
 - [[MOC - Referência - Sandbox]]

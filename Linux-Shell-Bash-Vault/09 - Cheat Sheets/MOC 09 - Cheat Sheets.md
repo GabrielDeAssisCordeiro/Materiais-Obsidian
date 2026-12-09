@@ -1,7 +1,7 @@
 ---
 titulo: "MOC 09 - Cheat Sheets"
 aliases:
-  - "MOC Cheat Sheets - Linux Shell Bash"
+  - "MOC Cheat Sheets"
 tags:
   - "linuxshellbash"
   - "cheat-sheet"
@@ -12,6 +12,7 @@ relacionados:
   - "[[Trilha de aprendizado - Linux Shell Bash]]"
   - "[[MOC 07 - Exercícios]]"
   - "[[MOC 10 - Flashcards]]"
+  - "[[MOC 08 - Projetos]]"
 ---
 
 # MOC 09 - Cheat Sheets

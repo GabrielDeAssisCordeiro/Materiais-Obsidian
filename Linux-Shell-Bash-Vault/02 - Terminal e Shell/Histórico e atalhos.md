@@ -10,6 +10,7 @@ relacionados:
   - "[[Aliases - Linux Shell Bash]]"
   - "[[Arquivos de inicialização]]"
   - "[[MOC 02 - Terminal e Shell]]"
+  - "[[Terminal vs shell vs console]]"
 ---
 
 # Histórico e atalhos

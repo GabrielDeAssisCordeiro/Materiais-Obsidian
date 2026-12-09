@@ -11,6 +11,8 @@ relacionados:
   - "[[Sinais e kill]]"
   - "[[set -euo pipefail]]"
   - "[[MOC 05 - Bash Avançado]]"
+  - "[[Padrões de scripts robustos]]"
+  - "[[Depuração de scripts]]"
 ---
 
 # trap e limpeza

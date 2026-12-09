@@ -11,6 +11,8 @@ relacionados:
   - "[[Discos e sistemas de arquivos]]"
   - "[[Cron e systemd timers]]"
   - "[[MOC 08 - Projetos]]"
+  - "[[Logs do sistema]]"
+  - "[[Códigos de saída]]"
 ---
 
 # Projeto 02 - Monitor de disco

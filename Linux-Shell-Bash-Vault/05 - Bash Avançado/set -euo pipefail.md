@@ -11,6 +11,7 @@ relacionados:
   - "[[Códigos de saída]]"
   - "[[Padrões de scripts robustos]]"
   - "[[MOC 05 - Bash Avançado]]"
+  - "[[Depuração de scripts]]"
 ---
 
 # set -euo pipefail

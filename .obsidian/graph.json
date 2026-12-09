@@ -97,6 +97,13 @@
         "a": 1,
         "rgb": 15485081
       }
+    },
+    {
+      "query": "path:\"Linux-Shell-Bash-Vault/\"",
+      "color": {
+        "a": 1,
+        "rgb": 15485081
+      }
     }
   ],
   "collapse-display": true,

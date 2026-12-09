@@ -12,6 +12,7 @@ relacionados:
   - "[[Trilha de aprendizado - Linux Shell Bash]]"
   - "[[MOC 04 - Bash Fundamentos]]"
   - "[[MOC 06 - Administração]]"
+  - "[[MOC 08 - Projetos]]"
 ---
 
 # MOC 05 - Bash Avançado

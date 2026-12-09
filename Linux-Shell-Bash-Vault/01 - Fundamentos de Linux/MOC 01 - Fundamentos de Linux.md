@@ -11,6 +11,7 @@ relacionados:
   - "[[Home - Linux Shell Bash]]"
   - "[[Trilha de aprendizado - Linux Shell Bash]]"
   - "[[MOC 02 - Terminal e Shell]]"
+  - "[[MOC 07 - Exercícios]]"
 ---
 
 # MOC 01 - Fundamentos de Linux

@@ -11,6 +11,8 @@ relacionados:
   - "[[Compressão e backup]]"
   - "[[Padrões de scripts robustos]]"
   - "[[MOC 08 - Projetos]]"
+  - "[[SSH scp e rsync]]"
+  - "[[getopts]]"
 ---
 
 # Projeto 01 - Script de backup

@@ -12,6 +12,8 @@ relacionados:
   - "[[Permissões de arquivos - Linux Shell Bash]]"
   - "[[MOC 09 - Cheat Sheets]]"
   - "[[Usuários e grupos]]"
+  - "[[sudo e privilégios]]"
+  - "[[Segurança em scripts]]"
 ---
 
 # Cheat Sheet - Permissões

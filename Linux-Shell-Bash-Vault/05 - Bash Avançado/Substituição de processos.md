@@ -10,6 +10,8 @@ relacionados:
   - "[[Subshells e escopo]]"
   - "[[Pipes - Linux Shell Bash]]"
   - "[[MOC 05 - Bash Avançado]]"
+  - "[[Here-docs e here-strings]]"
+  - "[[trap e limpeza]]"
 ---
 
 # Substituição de processos

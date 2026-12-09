@@ -10,6 +10,9 @@ relacionados:
   - "[[systemd e journalctl]]"
   - "[[Compressão e backup]]"
   - "[[MOC 06 - Administração]]"
+  - "[[Padrões de scripts robustos]]"
+  - "[[Logs do sistema]]"
+  - "[[cron]]"
 ---
 
 # Cron e systemd timers

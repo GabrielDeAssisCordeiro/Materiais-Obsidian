@@ -11,6 +11,12 @@ relacionados:
   - "[[Cron e systemd timers]]"
   - "[[Logs do sistema]]"
   - "[[MOC 06 - Administração]]"
+  - "[[Processos e ps]]"
+  - "[[Sinais e kill]]"
+  - "[[Gerenciadores de pacotes]]"
+  - "[[Init e systemd]]"
+  - "[[systemctl]]"
+  - "[[journalctl]]"
 ---
 
 # systemd e journalctl

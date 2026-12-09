@@ -12,6 +12,7 @@ relacionados:
   - "[[MOC 01 - Fundamentos de Linux]]"
   - "[[MOC 07 - Exercícios]]"
   - "[[Exercícios - Terminal e Shell - Linux Shell Bash]]"
+  - "[[Flashcards - Fundamentos Linux]]"
 ---
 
 # Exercícios - Fundamentos Linux - Linux Shell Bash
